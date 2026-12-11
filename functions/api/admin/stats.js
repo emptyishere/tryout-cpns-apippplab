@@ -2,21 +2,14 @@ import { verifyJWT, jsonResponse } from "../../_utils/auth.js";
 
 const ADMIN_EMAILS = ["afif.blackberry19@gmail.com"];
 
-function getSessionToken(request) {
-  const cookieHeader = request.headers.get("Cookie") || "";
-  const match = cookieHeader.match(/(?:^|;\s*)session=([^;]+)/);
-  return match ? match[1] : null;
-}
-
 export async function onRequestGet({ request, env }) {
   try {
-    const token = getSessionToken(request);
-    if (!token) {
-      return jsonResponse({ error: "Belum login." }, 401);
+    const payload = await verifyJWT(request, env.JWT_SECRET);
+    if (!payload) {
+      return jsonResponse({ error: "Belum login atau sesi habis." }, 401);
     }
 
-    const payload = await verifyJWT(token, env.JWT_SECRET);
-    if (!payload || !ADMIN_EMAILS.includes((payload.email || "").toLowerCase())) {
+    if (!ADMIN_EMAILS.includes((payload.email || "").toLowerCase())) {
       return jsonResponse({ error: "Akses ditolak. Khusus admin apippp.lab." }, 403);
     }
 
