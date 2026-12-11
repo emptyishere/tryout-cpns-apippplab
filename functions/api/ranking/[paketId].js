@@ -5,7 +5,7 @@ export async function onRequestGet({ params, env }) {
   if (!paketId) return jsonResponse({ error: "Paket tidak valid." }, 400);
 
   const countRow = await env.DB.prepare(
-    "SELECT COUNT(DISTINCT user_id) AS total_peserta FROM riwayat_tryout WHERE paket_id = ?"
+    "SELECT COUNT(DISTINCT user_id) AS total_peserta FROM riwayat_tryout WHERE paket_id = ? AND COALESCE(hide_ranking, 0) = 0"
   )
     .bind(paketId)
     .first();
@@ -26,7 +26,7 @@ export async function onRequestGet({ params, env }) {
            ORDER BY lulus_pg DESC, total_skor DESC, durasi_detik ASC
          ) AS rn
        FROM riwayat_tryout
-       WHERE paket_id = ?
+       WHERE paket_id = ? AND COALESCE(hide_ranking, 0) = 0
      )
      SELECT
        u.nama,

@@ -341,38 +341,45 @@
       );
 
       document.getElementById('tbody-attempts').innerHTML = rows.length
-        ? rows.map(a => `
-       <tr>
-         <td style="color:#71717A; white-space:nowrap;">${esc(a.created_at || '-')}</td>
-         <td><strong>${esc(a.nama)}</strong><br><span style="font-size:0.75rem; color:#71717A;">${esc(a.email)}</span></td>
-         <td>Paket 0${Number(a.paket_id)}</td>
-         <td>${Number(a.skor_twk)} / ${Number(a.skor_tiu)} / ${Number(a.skor_tkp)}</td>
-         <td><strong>${Number(a.total_skor)}</strong></td>
-         <td><span class="badge" style="background:${a.lulus_pg ? 'var(--green-bg)' : '#FEE2E2'}; color:${a.lulus_pg ? 'var(--green-text)' : '#991B1B'};">${a.lulus_pg ? 'LULUS PG' : 'TIDAK PG'}</span></td>
-         <td>
-           <button type="button" onclick="deleteAttempt(${Number(a.id)}, '${esc(a.nama)}')"
-             style="padding:5px 10px; border-radius:7px; border:1px solid #FCA5A5; background:#FEF2F2; color:#991B1B; font-family:inherit; font-size:0.76rem; font-weight:500; cursor:pointer;">
-             Hapus
-           </button>
-         </td>
-       </tr>
-     `).join('')
+        ? rows.map(a => {
+          const isHidden = Number(a.hide_ranking) === 1;
+          return `
+          <tr style="${isHidden ? 'opacity:0.58; background:#FAFAFA;' : ''}">
+            <td style="color:#71717A; white-space:nowrap;">${esc(a.created_at || '-')}</td>
+            <td>
+              <strong>${esc(a.nama)}</strong>
+              ${isHidden ? '<span class="badge" style="background:#F4F4F5; color:#71717A; margin-left:4px;">Disembunyikan</span>' : ''}
+              <br><span style="font-size:0.75rem; color:#71717A;">${esc(a.email)}</span>
+            </td>
+            <td>Paket 0${Number(a.paket_id)}</td>
+            <td>${Number(a.skor_twk)} / ${Number(a.skor_tiu)} / ${Number(a.skor_tkp)}</td>
+            <td><strong>${Number(a.total_skor)}</strong></td>
+            <td><span class="badge" style="background:${a.lulus_pg ? 'var(--green-bg)' : '#FEE2E2'}; color:${a.lulus_pg ? 'var(--green-text)' : '#991B1B'};">${a.lulus_pg ? 'LULUS PG' : 'TIDAK PG'}</span></td>
+            <td>
+              <button type="button" onclick="toggleHideRanking(${Number(a.id)}, ${isHidden ? 0 : 1})"
+                style="padding:5px 10px; border-radius:7px; border:1px solid ${isHidden ? '#86EFAC' : '#D4D4D8'}; background:${isHidden ? '#F0FDF4' : '#FFF'}; color:${isHidden ? '#15803D' : '#18181B'}; font-family:inherit; font-size:0.76rem; font-weight:500; cursor:pointer; white-space:nowrap;">
+                ${isHidden ? 'Tampilkan' : 'Sembunyikan'}
+              </button>
+            </td>
+          </tr>
+        `;}).join('')
         : '<tr><td colspan="7" style="color:#71717A;">Belum ada riwayat tryout.</td></tr>';
     }
-    async function deleteAttempt(id, nama) {
-      if (!confirm(`Hapus riwayat percobaan #${id} milik ${nama}? Data akan hilang permanen dari peringkat.`)) {
-        return;
-      }
+
+    async function toggleHideRanking(id, hide) {
       try {
-        const res = await fetch(`/api/admin/stats?id=${id}`, {method: 'DELETE'});
+        const res = await fetch('/api/admin/stats', {
+          method: 'PATCH',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ id, hide })
+        });
         const data = await res.json();
-        if (!res.ok) throw new Error(data.error || 'Gagal menghapus riwayat.');
+        if (!res.ok) throw new Error(data.error || 'Gagal memperbarui status ranking.');
         loadAdminStats();
       } catch (err) {
         alert(err.message);
       }
     }
-
     window.addEventListener('DOMContentLoaded', loadAdminStats);
   </script>
 </body>
