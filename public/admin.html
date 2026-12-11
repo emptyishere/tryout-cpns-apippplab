@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Monitor — apippp.lab</title>
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111827'/%3E%3Ctext x='13' y='45' font-family='Arial,sans-serif' font-weight='900' font-size='38' fill='%23FFFFFF'%3Ea%3C/text%3E%3Crect x='39' y='36' width='10' height='10' fill='%23EE6036'/%3E%3C/svg%3E">
+  <style>
+    @font-face {
+      font-family: 'Gotham';
+      src: url('/fonts/GothamBook.ttf') format('truetype');
+      font-weight: 400;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'Gotham';
+      src: url('/fonts/GothamMedium.ttf') format('truetype');
+      font-weight: 500;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'Gotham';
+      src: url('/fonts/GothamBold.ttf') format('truetype');
+      font-weight: 700;
+      font-display: swap;
+    }
+    :root {
+      --bg-main: #F9F9F8;
+      --bg-card: #FFFFFF;
+      --text-primary: #18181B;
+      --text-secondary: #52525B;
+      --brand-red: #C81E1E;
+      --brand-orange: #EE6036;
+      --border-subtle: #E4E4E7;
+      --green-bg: #DCFCE7;
+      --green-text: #14532D;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Gotham', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg-main);
+      color: var(--text-primary);
+      line-height: 1.5;
+    }
+    .navbar {
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 12px 16px;
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+    .nav-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 22px 16px 60px;
+    }
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+    .stat-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      padding: 18px;
+    }
+    .stat-label {
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+    .stat-val {
+      font-size: 1.75rem;
+      font-weight: 700;
+      margin-top: 4px;
+    }
+    .panel {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      padding: 18px;
+      margin-bottom: 22px;
+    }
+    .panel-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .search-input {
+      padding: 9px 12px;
+      border: 1px solid #D4D4D8;
+      border-radius: 9px;
+      font-family: inherit;
+      font-size: 0.85rem;
+      min-width: 240px;
+    }
+    .table-scroll {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+    table {
+      width: 100%;
+      min-width: 640px;
+      border-collapse: collapse;
+      font-size: 0.83rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 8px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    th {
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+      font-weight: 500;
+    }
+    .badge {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 6px;
+      font-size: 0.74rem;
+      font-weight: 500;
+      white-space: nowrap;
+    }
+    .btn-sm {
+      padding: 8px 13px;
+      border-radius: 8px;
+      border: 1px solid #D4D4D8;
+      background: #FFF;
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 500;
+      cursor: pointer;
+      text-decoration: none;
+      color: var(--text-primary);
+    }
+    .btn-sm:hover { background: #F4F4F5; }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="/" style="text-decoration:none; font-weight:700; font-size:1.25rem; letter-spacing:-0.03em; color:#111827;">
+        apippp<span style="color:#EE6036;">.lab</span>
+        <span style="font-size:0.75rem; font-weight:500; color:#71717A; margin-left:6px;">Admin Monitor</span>
+      </a>
+      <div style="display:flex; gap:8px;">
+        <button type="button" class="btn-sm" onclick="loadAdminStats()">Refresh Data</button>
+        <a href="/" class="btn-sm">Ke Beranda</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap" id="admin-content" style="display:none;">
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-label">Total Akun Terdaftar</div>
+        <div class="stat-val" id="stat-users">0</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Total Percobaan Tryout</div>
+        <div class="stat-val" id="stat-attempts">0</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Lulus Passing Grade</div>
+        <div class="stat-val" style="color:#15803D;" id="stat-pg">0 (0%)</div>
+      </div>
+    </div>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2 style="font-size:1rem; font-weight:700;">Daftar Peserta Terdaftar</h2>
+        <input type="search" id="filter-user" class="search-input" placeholder="Cari nama, email, atau instansi..." oninput="renderUsersTable()" />
+      </div>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Nama</th>
+              <th>Email</th>
+              <th>Instansi Tujuan</th>
+              <th>Metode</th>
+              <th>Tryout</th>
+              <th>Skor Tertinggi</th>
+            </tr>
+          </thead>
+          <tbody id="tbody-users"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2 style="font-size:1rem; font-weight:700;">Riwayat Pengerjaan Tryout Terbaru</h2>
+        <input type="search" id="filter-attempt" class="search-input" placeholder="Cari nama atau paket..." oninput="renderAttemptsTable()" />
+      </div>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>Waktu</th>
+              <th>Nama Peserta</th>
+              <th>Paket</th>
+              <th>TWK / TIU / TKP</th>
+              <th>Total</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="tbody-attempts"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <div id="admin-status" style="max-width:480px; margin:80px auto; text-align:center; padding:20px; color:#52525B;">
+    Memverifikasi akses admin...
+  </div>
+
+  <script>
+    let allUsers = [];
+    let allAttempts = [];
+
+    function esc(str) {
+      return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    async function loadAdminStats() {
+      const statusBox = document.getElementById('admin-status');
+      try {
+        const res = await fetch('/api/admin/stats');
+        const data = await res.json();
+        if (!res.ok) {
+          statusBox.innerHTML = `<strong>Akses Ditolak</strong><br><span style="font-size:0.85rem;">${esc(data.error || 'Silakan login dengan akun admin terlebih dahulu.')}</span><br><br><a href="/" class="btn-sm">Login di Beranda</a>`;
+          return;
+        }
+
+        statusBox.style.display = 'none';
+        document.getElementById('admin-content').style.display = 'block';
+
+        const s = data.summary;
+        const pct = s.total_attempts > 0 ? Math.round((s.total_lulus_pg / s.total_attempts) * 100) : 0;
+        document.getElementById('stat-users').textContent = Number(s.total_users);
+        document.getElementById('stat-attempts').textContent = Number(s.total_attempts);
+        document.getElementById('stat-pg').textContent = `${Number(s.total_lulus_pg)} (${pct}%)`;
+
+        allUsers = data.users || [];
+        allAttempts = data.attempts || [];
+        renderUsersTable();
+        renderAttemptsTable();
+      } catch (e) {
+        statusBox.textContent = 'Gagal memuat data admin. Periksa koneksi.';
+      }
+    }
+
+    function renderUsersTable() {
+      const q = document.getElementById('filter-user').value.toLowerCase().trim();
+      const rows = allUsers.filter(u =>
+        (u.nama || '').toLowerCase().includes(q) ||
+        (u.email || '').toLowerCase().includes(q) ||
+        (u.instansi_tujuan || '').toLowerCase().includes(q)
+      );
+
+      document.getElementById('tbody-users').innerHTML = rows.length
+        ? rows.map(u => `
+          <tr>
+            <td>#${Number(u.id)}</td>
+            <td><strong>${esc(u.nama)}</strong></td>
+            <td>${esc(u.email)}</td>
+            <td>${esc(u.instansi_tujuan || '-')}</td>
+            <td><span class="badge" style="background:${u.metode_daftar === 'Google' ? '#EFF6FF' : '#F4F4F5'}; color:${u.metode_daftar === 'Google' ? '#1D4ED8' : '#3F3F46'};">${esc(u.metode_daftar)}</span></td>
+            <td>${Number(u.jumlah_tryout)}x</td>
+            <td><strong>${u.skor_tertinggi != null ? Number(u.skor_tertinggi) : '-'}</strong></td>
+          </tr>
+        `).join('')
+        : '<tr><td colspan="7" style="color:#71717A;">Tidak ada data peserta yang cocok.</td></tr>';
+    }
+
+    function renderAttemptsTable() {
+      const q = document.getElementById('filter-attempt').value.toLowerCase().trim();
+      const rows = allAttempts.filter(a =>
+        (a.nama || '').toLowerCase().includes(q) ||
+        (a.email || '').toLowerCase().includes(q) ||
+        `paket 0${a.paket_id}`.includes(q)
+      );
+
+      document.getElementById('tbody-attempts').innerHTML = rows.length
+        ? rows.map(a => `
+          <tr>
+            <td style="color:#71717A; white-space:nowrap;">${esc(a.created_at || '-')}</td>
+            <td><strong>${esc(a.nama)}</strong><br><span style="font-size:0.75rem; color:#71717A;">${esc(a.email)}</span></td>
+            <td>Paket 0${Number(a.paket_id)}</td>
+            <td>${Number(a.skor_twk)} / ${Number(a.skor_tiu)} / ${Number(a.skor_tkp)}</td>
+            <td><strong>${Number(a.total_skor)}</strong></td>
+            <td><span class="badge" style="background:${a.lulus_pg ? 'var(--green-bg)' : '#FEE2E2'}; color:${a.lulus_pg ? 'var(--green-text)' : '#991B1B'};">${a.lulus_pg ? 'LULUS PG' : 'TIDAK PG'}</span></td>
+          </tr>
+        `).join('')
+        : '<tr><td colspan="6" style="color:#71717A;">Belum ada riwayat tryout.</td></tr>';
+    }
+
+    window.addEventListener('DOMContentLoaded', loadAdminStats);
+  </script>
+</body>
+</html>
