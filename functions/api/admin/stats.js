@@ -38,28 +38,31 @@ export async function onRequestGet({ request, env }) {
 
     const attemptsRes = await env.DB.prepare(`
       SELECT
-        r.id,
+        r.*,
         u.nama,
         u.email,
-        u.instansi_tujuan,
-        r.paket_id,
-        r.skor_twk,
-        r.skor_tiu,
-        r.skor_tkp,
-        r.total_skor,
-        r.lulus_pg,
-        r.created_at
+        u.instansi_tujuan
       FROM riwayat_tryout r
       JOIN users u ON u.id = r.user_id
       ORDER BY r.id DESC
       LIMIT 200
     `).all();
 
+    const attempts = (attemptsRes.results || []).map((row) => ({
+      ...row,
+      created_at:
+        row.created_at ||
+        row.waktu_selesai ||
+        row.tanggal ||
+        row.submitted_at ||
+        `Percobaan #${row.id}`,
+    }));
+
     return jsonResponse({
       ok: true,
       summary: summary || { total_users: 0, total_attempts: 0, total_lulus_pg: 0 },
       users: usersRes.results || [],
-      attempts: attemptsRes.results || [],
+      attempts,
     });
   } catch (err) {
     return jsonResponse({ error: "Gagal memuat statistik admin: " + err.message }, 500);
