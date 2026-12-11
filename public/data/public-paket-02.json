@@ -1,0 +1,3234 @@
+{
+  "paket_id": 2,
+  "judul": "Tryout SKD CPNS 2026 — Paket #02",
+  "durasi_menit": 100,
+  "total_soal": 110,
+  "soal": [
+    {
+      "id": "p02-n001",
+      "nomor": 1,
+      "kategori": "TWK",
+      "sub_materi": "Pancasila",
+      "pertanyaan": "Sebuah desa di wilayah pesisir terkena dampak abrasi parah yang mengancam pemukiman warga. Kepala Desa bersama seluruh elemen masyarakat berinisiatif melakukan kerja bakti secara swadaya untuk membangun tanggul pemecah ombak serta membenahi dermaga nelayan. Kegiatan ini bertujuan agar mata pencaharian warga kembali pulih dan roda perekonomian lokal desa tidak terhenti. Tindakan gotong royong warga tersebut paling mencerminkan pengamalan Pancasila, khususnya...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Sila ke-2, karena menunjukkan rasa kemanusiaan dan empati warga terhadap bencana alam yang menimpa lingkungannya."
+        },
+        {
+          "kode": "B",
+          "teks": "Sila ke-3, karena memperlihatkan semangat persatuan seluruh warga desa tanpa membedakan latar belakang suku."
+        },
+        {
+          "kode": "C",
+          "teks": "Sila ke-5, karena gotong royong ditujukan untuk pembangunan fisik/infrastruktur desa demi menjaga kelancaran ekonomi dan kesejahteraan bersama."
+        },
+        {
+          "kode": "D",
+          "teks": "Sila ke-4, karena kerja bakti tersebut merupakan hasil dari kesepakatan musyawarah mufakat tingkat desa."
+        },
+        {
+          "kode": "E",
+          "teks": "Sila ke-1, karena kegiatan tersebut merupakan wujud rasa syukur warga atas keselamatan yang diberikan Tuhan Yang Maha Esa."
+        }
+      ]
+    },
+    {
+      "id": "p02-n002",
+      "nomor": 2,
+      "kategori": "TWK",
+      "sub_materi": "UUD 1945",
+      "pertanyaan": "Pemerintah Kabupaten X mengesahkan Peraturan Daerah (Perda) tentang Retribusi Wisata Baru. Namun, asosiasi pelaku usaha pariwisata menilai Perda tersebut bertentangan dengan Undang-Undang Pariwisata yang berkedudukan lebih tinggi karena menetapkan tarif yang memberatkan pelaku usaha kecil secara sepihak. Berdasarkan UUD 1945, lembaga negara yang berwenang menguji Perda tersebut terhadap Undang-Undang adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Mahkamah Agung (MA), karena berwenang menguji peraturan perundang-undangan di bawah undang-undang terhadap undang-undang."
+        },
+        {
+          "kode": "B",
+          "teks": "Mahkamah Konstitusi (MK), karena berwenang memutus sengketa kewenangan lembaga negara dan pengujian undang-undang."
+        },
+        {
+          "kode": "C",
+          "teks": "Dewan Perwakilan Daerah (DPD), karena memiliki fungsi pengawasan atas pelaksanaan otonomi daerah dan retribusi daerah."
+        },
+        {
+          "kode": "D",
+          "teks": "Komisi Yudisial (KY), karena menjaga keluhuran martabat dan menegakkan penegakan hukum di tingkat daerah."
+        },
+        {
+          "kode": "E",
+          "teks": "Badan Pemeriksa Keuangan (BPK), karena mengawasi penerimaan retribusi yang masuk dalam keuangan daerah."
+        }
+      ]
+    },
+    {
+      "id": "p02-n003",
+      "nomor": 3,
+      "kategori": "TWK",
+      "sub_materi": "Bhinneka Tunggal Ika",
+      "pertanyaan": "Seorang pegawai ASN yang baru dimutasi ke daerah pelosok merasa frustrasi karena proses pengambilan keputusan di unit kerjanya selalu melibatkan musyawarah adat masyarakat setempat yang memakan waktu lama. Pegawai tersebut mengunggah keluhannya di media sosial dan menganggap tradisi lokal tersebut membuang waktu serta tertinggal dibandingkan dengan budaya kerja di kota asalnya. Sikap pegawai tersebut mencerminkan hambatan kebhinekaan, yaitu...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Stereotip, karena melakukan pelabelan negatif terhadap kelompok suku tertentu tanpa dasar fakta."
+        },
+        {
+          "kode": "B",
+          "teks": "Primordialisme, karena pegawainya memiliki ikatan batin yang sangat kuat sejak lahir terhadap daerah asalnya."
+        },
+        {
+          "kode": "C",
+          "teks": "Politik Identitas, karena memanfaatkan isu SARA untuk menggalang dukungan opini di media sosial."
+        },
+        {
+          "kode": "D",
+          "teks": "Etnosentrisme, karena menilai budaya/tradisi masyarakat setempat berdasarkan standar budayanya sendiri dan menganggap budayanya lebih superior."
+        },
+        {
+          "kode": "E",
+          "teks": "Eksklusivisme, karena membatasi diri dari pergaulan sosial dengan masyarakat adat setempat."
+        }
+      ]
+    },
+    {
+      "id": "p02-n004",
+      "nomor": 4,
+      "kategori": "TWK",
+      "sub_materi": "NKRI",
+      "pertanyaan": "Dalam rangka meningkatkan pertumbuhan ekonomi dan investasi asing, Pemerintah Kota B merencanakan dua kebijakan baru, yaitu: (1) Menjalin hubungan perwakilan diplomatik mandiri dengan negara asing, dan (2) Menerbitkan mata uang khusus destinasi wisata daerah. Berdasarkan UU No. 23 Tahun 2014 tentang Pemerintahan Daerah, rencana kebijakan Pemkot B tersebut terhalang oleh ketentuan...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Tugas pembantuan yang belum disetujui oleh Gubernur sebagai wakil Pemerintah Pusat di daerah."
+        },
+        {
+          "kode": "B",
+          "teks": "Politik luar negeri dan moneter/fiskal merupakan 2 dari 6 urusan pemerintahan absolut yang sepenuhnya menjadi kewenangan Pemerintah Pusat."
+        },
+        {
+          "kode": "C",
+          "teks": "Asas dekonsentrasi yang membatasi kepala daerah dalam mengambil keputusan investasi internasional."
+        },
+        {
+          "kode": "D",
+          "teks": "Wawasan Nusantara yang melarang kerja sama ekonomi tanpa persetujuan dari dewan perwakilan rakyat daerah."
+        },
+        {
+          "kode": "E",
+          "teks": "Prinsip desentralisasi fiskal yang mewajibkan seluruh transaksi ekonomi daerah menggunakan rupiah."
+        }
+      ]
+    },
+    {
+      "id": "p02-n005",
+      "nomor": 5,
+      "kategori": "TWK",
+      "sub_materi": "Nasionalisme",
+      "pertanyaan": "Arus globalisasi membuat tren budaya asing diminati secara masif oleh generasi muda di Indonesia. Menyikapi situasi ini, seorang perancang busana muda berinisiatif menggabungkan kain tenun tradisional nusantara dengan gaya busana kasual modern. Karyanya berhasil menembus pasar internasional dan membuat generasi muda bangga mengenakan produk lokal. Tindakan perancang busana tersebut merupakan wujud nasionalisme modern yang berfokus pada...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Menolak secara mutlak seluruh bentuk budaya asing demi menjaga kemurnian warisan leluhur."
+        },
+        {
+          "kode": "B",
+          "teks": "Memperjuangkan kemerdekaan ekonomi dengan menghentikan impor kain sintetis dari luar negeri."
+        },
+        {
+          "kode": "C",
+          "teks": "Mengutamakan kerja sama antarnegara untuk mempromosikan pariwisata Indonesia."
+        },
+        {
+          "kode": "D",
+          "teks": "Menunjukkan jiwa primordialisme positif terhadap kebudayaan lokal daerah asalnya."
+        },
+        {
+          "kode": "E",
+          "teks": "Mengembangkan budaya lokal secara kreatif dan adaptif untuk memperkuat identitas serta daya saing bangsa di tingkat global."
+        }
+      ]
+    },
+    {
+      "id": "p02-n006",
+      "nomor": 6,
+      "kategori": "TWK",
+      "sub_materi": "Integritas",
+      "pertanyaan": "Sebagai Pejabat Pembuat Komitmen (PPK) di instansi pemerintah, Anda menemukan fakta bahwa fisik pengerjaan gedung kantor baru menjelang akhir tahun anggaran baru selesai 85%. Rekan kontraktor memohon agar Anda menandatangani Berita Acara Serah Terima (BAST) 100% agar pencairan dana tidak hangus, dengan janji sisa 15% pekerjaan akan diselesaikan dalam kurun 5 hari ke depan. Sikap berintegritas yang wajib Anda ambil adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Menandatangani BAST 100% dengan syarat kontraktor memberikan surat jaminan pribadi di atas bermaterai."
+        },
+        {
+          "kode": "B",
+          "teks": "Menolak menandatangani BAST 100%, mencatat progres riil 85%, dan memberlakukan ketentuan adendum/denda sesuai regulasi pengadaan barang/jasa."
+        },
+        {
+          "kode": "C",
+          "teks": "Melaporkan kejadian tersebut kepada Kepala Dinas untuk meminta petunjuk agar Anda terhindar dari tanggung jawab hukum."
+        },
+        {
+          "kode": "D",
+          "teks": "Menyetujui pencairan dana 85% saja dan membiarkan sisa anggaran 15% dikembalikan tanpa memberikan sanksi keterlambatan."
+        },
+        {
+          "kode": "E",
+          "teks": "Meminta kompensasi finansial tambahan dari kontraktor atas risiko hukum yang Anda tanggung jika menyetujui BAST tersebut."
+        }
+      ]
+    },
+    {
+      "id": "p02-n007",
+      "nomor": 7,
+      "kategori": "TWK",
+      "sub_materi": "Bela Negara",
+      "pertanyaan": "Seorang spesialis sistem keamanan siber di Kementerian Luar Negeri menemukan celah kerentanan serius (cyber vulnerability) pada peladen (server) data diplomasi Indonesia yang berpotensi diakses peretas asing. Meski tugas utamanya telah selesai hari itu, ia rela bekerja lembur hingga larut malam tanpa menuntut kompensasi demi menutup celah tersebut. Tindakan ASN tersebut merupakan pengamalan Nilai Dasar Bela Negara, yaitu...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Rela berkorban untuk bangsa dan negara serta pemanfaatan kemampuan awal bela negara sesuai keahlian profesi."
+        },
+        {
+          "kode": "B",
+          "teks": "Sadar berbangsa dan bernegara dengan cara mematuhi jam kerja serta perintah atasan."
+        },
+        {
+          "kode": "C",
+          "teks": "Cinta tanah air yang diwujudkan melalui penjagaan simbol-simbol kedaulatan di ruang publik."
+        },
+        {
+          "kode": "D",
+          "teks": "Setia pada Pancasila sebagai ideologi negara dengan mengutamakan kerukunan antarpegawai."
+        },
+        {
+          "kode": "E",
+          "teks": "Kemampuan awal bela negara yang ditunjukkan dengan ketahanan fisik pekerja selama lembur."
+        }
+      ]
+    },
+    {
+      "id": "p02-n008",
+      "nomor": 8,
+      "kategori": "TWK",
+      "sub_materi": "Bahasa Indonesia",
+      "pertanyaan": "Cermati kalimat berikut:\n\"Dalam rangka menindaklanjuti permohonan ijin pengoperasian apotik di wilayah Kabupaten Manggarai Barat, tim teknis telah melakukan analisa mendalam terhadap berkas persyaratan dan menyimpulkan bahwa kwalitas pelayanan di fasiltas tersebut telah memenuhi standar.\"\n\nPerbaikan kalimat di atas agar sesuai dengan kaidah EYD V dan ejaan kata baku KBBI yang tepat adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Mengubah kata \"ijin\" menjadi \"izin\", \"apotik\" menjadi \"apotek\", \"analisa\" menjadi \"analisa\", dan \"kwalitas\" menjadi \"kualitas\"."
+        },
+        {
+          "kode": "B",
+          "teks": "Mengubah kata \"ijin\" menjadi \"ijin\", \"apotik\" menjadi \"apotek\", \"analisa\" menjadi \"analisis\", dan \"kwalitas\" menjadi \"kwalitet\"."
+        },
+        {
+          "kode": "C",
+          "teks": "Mengubah kata \"ijin\" menjadi \"izin\", \"apotik\" menjadi \"apotik\", \"analisa\" menjadi \"analisis\", dan \"kwalitas\" menjadi \"kualitas\"."
+        },
+        {
+          "kode": "D",
+          "teks": "Mengubah kata \"ijin\" menjadi \"izin\", \"apotik\" menjadi \"apotek\", \"analisa\" menjadi \"analisis\", dan \"kwalitas\" menjadi \"kualitas\"."
+        },
+        {
+          "kode": "E",
+          "teks": "Mengubah kata \"ijin\" menjadi \"izin\", \"apotik\" menjadi \"apotek\", \"analisa\" mebjadi \"analis\", dan \"kwalitas\" menjadi \"kualitatif\"."
+        }
+      ]
+    },
+    {
+      "id": "p02-n009",
+      "nomor": 9,
+      "kategori": "TWK",
+      "sub_materi": "Bahasa Indonesia",
+      "pertanyaan": "Bacalah paragraf berikut secara seksama!\n(1) Penerapan sistem merit dalam manajemen Aparatur Sipil Negara (ASN) terbukti meningkatkan efisiensi dan transparansi pelayanan publik. (2) Berdasarkan data Kementerian PANRB tahun 2024, indeks reformasi birokrasi pada instansi yang menerapkan sistem merit secara penuh meningkat sebesar 14,5%. (3) Oleh karena itu, seluruh pemerintah daerah diimbau untuk segera mengoptimalkan digitalisasi rekrutmen jabatan secara terbuka. (4) Diperkirakan pada tahun 2029 seluruh birokrasi di Indonesia akan terbebas dari praktik korupsi, kolusi, dan nepotisme. (5) Langkah ini diharapkan mampu mempercepat terwujudnya visi Indonesia Emas 2045.\n\nKalimat yang berisi fakta objektif dalam paragraf tersebut ditunjukkan oleh nomor...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "(1)"
+        },
+        {
+          "kode": "B",
+          "teks": "(2)"
+        },
+        {
+          "kode": "C",
+          "teks": "(3)"
+        },
+        {
+          "kode": "D",
+          "teks": "(4)"
+        },
+        {
+          "kode": "E",
+          "teks": "(5)"
+        }
+      ]
+    },
+    {
+      "id": "p02-n010",
+      "nomor": 10,
+      "kategori": "TWK",
+      "sub_materi": "Integritas",
+      "pertanyaan": "Menjelang pemilihan kepala daerah (Pilkada) serentak, seorang ASN di Dinas Sosial membagikan (share) infografis kampanye milik salah satu pasangan calon kepala daerah ke dalam grup WhatsApp warga perumahannya. ASN tersebut beralasan bahwa ia menyukai visi-misi calon tersebut terkait program penuntasan kemiskinan dan tidak bermaksud mengajak warga memilih. Menurut UU No. 20 Tahun 2023 tentang ASN dan nilai integritas, penilaian atas tindakan ASN tersebut adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Dapat dibenarkan karena tindakan tersebut dilakukan di akun/grup perumahan pribadi luar jam kerja."
+        },
+        {
+          "kode": "B",
+          "teks": "Dapat dibenarkan selama ASN tersebut tidak terdaftar sebagai anggota atau pengurus resmi partai politik."
+        },
+        {
+          "kode": "C",
+          "teks": "Dapat dimaklumi karena mensosialisasikan visi-misi program kemiskinan sejalan dengan tugas pokok instansinya."
+        },
+        {
+          "kode": "D",
+          "teks": "Tidak masalah sepanjang ASN tidak menerima imbalan uang atau fasilitas dari tim sukses pasangan calon."
+        },
+        {
+          "kode": "E",
+          "teks": "Melanggar asas netralitas ASN karena terlibat dalam aktivitas menyebarluaskan konten dukungan terhadap pasangan calon di media sosial."
+        }
+      ]
+    },
+    {
+      "id": "p02-n011",
+      "nomor": 11,
+      "kategori": "TWK",
+      "sub_materi": "Pancasila",
+      "pertanyaan": "Pemerintah daerah merencanakan pembangunan bendungan raksasa guna mengairi puluhan ribu hektare sawah warga demi mendukung ketahanan pangan nasional. Namun, proyek tersebut mengharuskan pembebasan lahan dan relokasi 50 kepala keluarga yang telah tinggal turun-temurun di wilayah tersebut. Pemerintah memberikan ganti rugi di atas harga pasar, menyediakan pemukiman baru yang layak, serta memfasilitasi program pemberdayaan ekonomi bagi warga terdampak. Ditinjau dari intisari pengamalan Pancasila, tindakan pemerintah tersebut mencerminkan...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Penerapan Sila ke-3 karena mengutamakan keutuhan wilayah negara di atas hak kepemilikan tanah warga lokal."
+        },
+        {
+          "kode": "B",
+          "teks": "Pelanggaran Sila ke-2 karena mengorbankan hak hidup warga lokal demi kepentingan publik yang lebih luas."
+        },
+        {
+          "kode": "C",
+          "teks": "Penerapan Keadilan Sosial (Sila ke-5) untuk kesejahteraan umum yang tetap menjunjung tinggi martabat kemanusiaan (Sila ke-2) melalui ganti rugi dan relokasi yang layak."
+        },
+        {
+          "kode": "D",
+          "teks": "Dominasi Sila ke-4 dalam mengambil keputusan sepihak demi mempercepat realisasi proyek strategis nasional."
+        },
+        {
+          "kode": "E",
+          "teks": "Pelaksanaaan Sila ke-1 sebagai bentuk wujud syukur atas kekayaan sumber daya air yang diberikan Tuhan."
+        }
+      ]
+    },
+    {
+      "id": "p02-n012",
+      "nomor": 12,
+      "kategori": "TWK",
+      "sub_materi": "UUD 1945",
+      "pertanyaan": "Sekelompok pelaku Usaha Mikro, Kecil, dan Menengah (UMKM) merasa dirugikan oleh sebuah Peraturan Daerah (Perda) tentang retribusi pasar yang dinilai bertentangan dengan Undang-Undang UMKM. Di saat yang sama, sebuah lembaga swadaya masyarakat berencana menguji Undang-Undang UMKM tersebut karena dinilai bertentangan dengan Pasal 33 UUD 1945. Berdasarkan kewenangan lembaga peradilan dalam UUD 1945, mekanisme hukum yang tepat untuk kedua kasus tersebut secara berurutan adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Mengajukan uji materi Perda ke Mahkamah Konstitusi dan uji materi Undang-Undang ke Mahkamah Agung."
+        },
+        {
+          "kode": "B",
+          "teks": "Mengajukan uji materi Perda terhadap Undang-Undang ke Mahkamah Agung dan uji materi Undang-Undang terhadap UUD 1945 ke Mahkamah Konstitusi."
+        },
+        {
+          "kode": "C",
+          "teks": "Mengajukan kedua permohonan pengujian peraturan tersebut kepada Mahkamah Konstitusi sebagai peradilan tingkat pertama dan terakhir."
+        },
+        {
+          "kode": "D",
+          "teks": "Mengajukan kedua permohonan pengujian peraturan tersebut kepada Mahkamah Agung melalui tingkat kasasi."
+        },
+        {
+          "kode": "E",
+          "teks": "Mengajukan sengketa peraturan daerah dan undang-undang tersebut kepada Komisi Yudisial untuk dievaluasi."
+        }
+      ]
+    },
+    {
+      "id": "p02-n013",
+      "nomor": 13,
+      "kategori": "TWK",
+      "sub_materi": "Bhinneka Tunggal Ika",
+      "pertanyaan": "Seorang pegawai ASN yang baru dipindahtugaskan ke daerah pelosok menemukan bahwa warga setempat memiliki tradisi musyawarah adat yang memakan waktu lama, sehingga sering dianggap memperlambat efisiensi birokrasi oleh pegawai luar daerah. Pegawai baru tersebut tidak memaksakan standar kerja daerah asalnya, melainkan mempelajari tradisi tersebut dan mencari titik temu agar mekanisme kerja birokrasi dapat berakomodasi dengan nilai adat setempat. Sikap pegawai tersebut mencerminkan penerapan prinsip Bhinneka Tunggal Ika, yaitu...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Sektarianisme kultural dalam menjaga kemurnian budaya daerah tempat tugas."
+        },
+        {
+          "kode": "B",
+          "teks": "Formalisme hukum untuk mematuhi aturan birokrasi daerah tanpa syarat."
+        },
+        {
+          "kode": "C",
+          "teks": "Etnosentrisme positif dalam mempromosikan kebudayaan lokal ke tingkat nasional."
+        },
+        {
+          "kode": "D",
+          "teks": "Primordialisme adaptif yang mengutamakan kepentingan kelompok suku asal."
+        },
+        {
+          "kode": "E",
+          "teks": "Common Denominator dan bersifat konvergen dengan mencari titik temu antara kearifan lokal dan kebutuhan pelayanan publik."
+        }
+      ]
+    },
+    {
+      "id": "p02-n014",
+      "nomor": 14,
+      "kategori": "TWK",
+      "sub_materi": "NKRI",
+      "pertanyaan": "Pemerintah Kabupaten X menerbitkan kebijakan untuk mengedarkan mata uang lokal khusus di area destinasi wisata daerahnya guna meningkatkan pendapatan asli daerah. Selain itu, pemerintah daerah tersebut berencana membuka kantor representatif diplomatik di negara tetangga untuk menarik investor secara langsung. Ditinjau dari prinsip penyelenggaraan negara dalam NKRI sesuai regulasi otonomi daerah, kebijakan tersebut tidak sah karena...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Urusan moneter/fiskal nasional dan politik luar negeri merupakan urusan pemerintahan absolut yang sepenuhnya menjadi kewenangan Pemerintah Pusat."
+        },
+        {
+          "kode": "B",
+          "teks": "Kebijakan tersebut melanggar asas dekonsentrasi yang dilimpahkan kepada gubernur selaku wakil pusat."
+        },
+        {
+          "kode": "C",
+          "teks": "Pemerintah daerah belum mendapatkan persetujuan tertulis dari DPRD Kabupaten X."
+        },
+        {
+          "kode": "D",
+          "teks": "Setiap perizinan wisata internasional harus mendapatkan sertifikasi dari Mahkamah Agung."
+        },
+        {
+          "kode": "E",
+          "teks": "Pemerintah daerah hanya berhak mengurus masalah pertahanan dan keamanan di wilayahnya."
+        }
+      ]
+    },
+    {
+      "id": "p02-n015",
+      "nomor": 15,
+      "kategori": "TWK",
+      "sub_materi": "Bela Negara",
+      "pertanyaan": "Seorang analis data kependudukan di sebuah kementerian menemukan celah keamanan (*vulnerability*) serius pada server basis data nasional yang berpotensi dimanfaatkan oleh pihak asing untuk mencuri data pribadi puluhan juta warga. Meskipun bukan tugas utamanya, ia rela meluangkan waktu di luar jam kerja untuk menutup celah tersebut dan membuat laporan mitigasi secara gratis demi mencegah kebocoran data negara. Tindakan analis tersebut merupakan wujud Bela Negara berupa...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Penegakan hukum mutlak terhadap pelaku kejahatan siber internasional."
+        },
+        {
+          "kode": "B",
+          "teks": "Bentuk pelaksanaan tugas kedinasan rutin yang wajib dilakukan setiap ASN tanpa terkecuali."
+        },
+        {
+          "kode": "C",
+          "teks": "Upaya militer partisipatif dalam menjaga keutuhan wilayah darat dan laut NKRI."
+        },
+        {
+          "kode": "D",
+          "teks": "Implementasi nilai Rela Berkorban dan Kemampuan Awal Bela Negara melalui kesiapsiagaan serta literasi digital untuk menangkal ancaman nirmiliter."
+        },
+        {
+          "kode": "E",
+          "teks": "Penjelmaan dari prinsip kebebasan berpendapat di ruang digital sesuai asas demokrasi."
+        }
+      ]
+    },
+    {
+      "id": "p02-n016",
+      "nomor": 16,
+      "kategori": "TWK",
+      "sub_materi": "Integritas",
+      "pertanyaan": "Setelah seluruh prosedur perizinan usaha diselesaikan tepat waktu tanpa pungutan liar sedikit pun, seorang pemilik perusahaan mengirimkan sebuah parcel mewah berisi laptop terbaru ke rumah kediaman pejabat penanggung jawab perizinan sebagai wujud ucapan terima kasih atas pelayanan prima. Pemilik usaha menegaskan tidak ada maksud untuk meminta kemudahan di masa depan. Tindakan terbaik yang harus dilakukan pejabat tersebut berdasarkan nilai integritas ASN adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Menerima barang tersebut karena perizinan telah selesai dan tidak memengaruhi keputusan yang sudah berlalu."
+        },
+        {
+          "kode": "B",
+          "teks": "Menerima barang tersebut lalu melelangnya secara pribadi dan menyumbangkan seluruh hasilnya ke panti asuhan."
+        },
+        {
+          "kode": "C",
+          "teks": "Menolak barang tersebut atau melaporkannya kepada Unit Pengendalian Gratifikasi (UPG) / KPK dalam jangka waktu maksimal 30 hari kerja."
+        },
+        {
+          "kode": "D",
+          "teks": "Menyimpan barang tersebut di kantor untuk digunakan secara bersama-sama oleh seluruh staf perizinan."
+        },
+        {
+          "kode": "E",
+          "teks": "Mengembalikan barang tersebut secara langsung tanpa perlu mencatat atau melaporkannya ke atasan."
+        }
+      ]
+    },
+    {
+      "id": "p02-n017",
+      "nomor": 17,
+      "kategori": "TWK",
+      "sub_materi": "Nasionalisme",
+      "pertanyaan": "Sebelum tahun 1908, perlawanan rakyat Indonesia terhadap penjajah kolonial senantiasa kandas dan mudah dipatahkan. Didirikannya Budi Utomo pada 20 Mei 1908 menjadi tonggak Kebangkitan Nasional karena mengubah strategi perjuangan bangsa. Titik tekan perubahan strategi nasionalisme tersebut terletak pada...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Penggunaan senjata modern hasil impor untuk menandingi kekuatan militer Belanda."
+        },
+        {
+          "kode": "B",
+          "teks": "Perubahan bentuk perjuangan dari bersifat kedaerahan dan fisik menjadi gerakan terorganisasi, modern, berwawasan nasional, dan berbasis pendidikan."
+        },
+        {
+          "kode": "C",
+          "teks": "Pemanfaatan kerja sama diplomatik penuh dengan negara-negara penjajah lainnya di Asia."
+        },
+        {
+          "kode": "D",
+          "teks": "Pembentukan partai politik radikal yang melakukan aksi pemberontakan serentak."
+        },
+        {
+          "kode": "E",
+          "teks": "Penyerahan seluruh kepemimpinan perjuangan kepada kaum bangsawan dan raja-raja lokal."
+        }
+      ]
+    },
+    {
+      "id": "p02-n018",
+      "nomor": 18,
+      "kategori": "TWK",
+      "sub_materi": "UUD 1945",
+      "pertanyaan": "DPR menemukan indikasi penyimpangan serius dalam pelaksanaan kebijakan penyaluran subsidi energi oleh pemerintah yang berdampak pada kerugian keuangan negara serta bertentangan dengan Undang-Undang APBN. DPR memutuskan untuk membentuk Panitia Khusus guna melakukan penyelidikan mendalam atas pelaksanaan kebijakan pemerintah tersebut. Hak DPR yang sedang dilaksanakan adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Hak Angket"
+        },
+        {
+          "kode": "B",
+          "teks": "Hak Interpelasi"
+        },
+        {
+          "kode": "C",
+          "teks": "Hak Menyatakan Pendapat"
+        },
+        {
+          "kode": "D",
+          "teks": "Hak Imunitas"
+        },
+        {
+          "kode": "E",
+          "teks": "Hak Budgeting"
+        }
+      ]
+    },
+    {
+      "id": "p02-n019",
+      "nomor": 19,
+      "kategori": "TWK",
+      "sub_materi": "Bahasa Indonesia",
+      "pertanyaan": "Pilihlah kalimat di bawah ini yang sepenuhnya memenuhi kaidah penulisan EYD V dan efektivitas kalimat dalam konteks laporan kedinasan!",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Bagi seluruh peserta sosialisasi diwajibkan untuk mendaftarkan diri secara *online* di sub bagian kepegawaian."
+        },
+        {
+          "kode": "B",
+          "teks": "Para pejabat-pejabat kementerian menghadiri rapat evaluasi pasca panen di provinsi Jawa Timur."
+        },
+        {
+          "kode": "C",
+          "teks": "Untuk merespon perubahan iklim, kita harus menyebarluaskan informasi mengenai teknik pertanian modern."
+        },
+        {
+          "kode": "D",
+          "teks": "Tim analisis telah mempertanggungjawabkan laporan evaluasi kinerja pelayanan publik kepada Gubernur Nusa Tenggara Timur."
+        },
+        {
+          "kode": "E",
+          "teks": "Pimpinan memberikan nasehat agar supaya kita berhati-hati terhadap resiko kegagalan sistem."
+        }
+      ]
+    },
+    {
+      "id": "p02-n020",
+      "nomor": 20,
+      "kategori": "TWK",
+      "sub_materi": "Bahasa Indonesia",
+      "pertanyaan": "Cermati paragraf berikut!\n\"Penerapan sistem kerja fleksibel (*flexible working arrangement*) bagi Aparatur Sipil Negara (ASN) dinilai mampu meningkatkan produktivitas dan kepuasan kerja. Berdasarkan data Kementerian PANRB, 78% instansi yang menerapkan sistem ini melaporkan penurunan tingkat stres pegawai. Namun, efektivitas sistem ini sangat bergantung pada kesiapan infrastruktur digital dan kultur akuntabilitas. Tanpa pengawasan berbasis kinerja yang terukur, fleksibilitas berpotensi menurunkan kualitas pelayanan publik.\"\n\nEvaluasi kritis yang tepat terhadap isi teks di atas adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Sistem kerja fleksibel pasti gagal diterapkan di Indonesia karena kultur ASN yang belum mandiri."
+        },
+        {
+          "kode": "B",
+          "teks": "Teks tersebut mengandung kontradiksi karena menyatakan bahwa produktivitas ASN menurun akibat infrastruktur digital."
+        },
+        {
+          "kode": "C",
+          "teks": "Seluruh angka dalam teks merupakan opini subjektif penulis tanpa didukung data yang valid."
+        },
+        {
+          "kode": "D",
+          "teks": "Teks menyaratkan bahwa jaminan kenaikan gaji ASN adalah syarat utama keberhasilan sistem kerja fleksibel."
+        },
+        {
+          "kode": "E",
+          "teks": "Keberhasilan sistem kerja fleksibel ASN tidak hanya ditentukan oleh kebebasan waktu, melainkan membutuhkan daya dukung sistem digital dan indikator kinerja yang terukur."
+        }
+      ]
+    },
+    {
+      "id": "p02-n021",
+      "nomor": 21,
+      "kategori": "TWK",
+      "sub_materi": "Pancasila",
+      "pertanyaan": "Pemerintah sedang melaksanakan proyek nasional pembangunan waduk strategis yang dirancang untuk mengaliri ribuan hektare sawah warga. Namun, proyek tersebut menuntut relokasi permukiman puluhan keluarga yang telah tinggal di sana secara turun-temurun. Dalam prosesnya, pemerintah memastikan penyediaan hunian baru yang layak, ganti rugi adil, serta pendampingan psikososial agar martabat warga terdampak tetap terangkat. Tindakan pemerintah dalam memperlakukan dan memperhatikan martabat warga terdampak secara individual tersebut paling tepat mencerminkan pengamalan...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Sila kedua Pancasila, karena berfokus pada penghormatan terhadap hak asasi, empati, dan pemuliaan martabat individu yang terdampak."
+        },
+        {
+          "kode": "B",
+          "teks": "Sila kelima Pancasila, karena waduk tersebut dibangun untuk pemerataan kesejahteraan dan pengairan fasilitas umum masyarakat."
+        },
+        {
+          "kode": "C",
+          "teks": "Sila ketiga Pancasila, karena warga bersedia mengorbankan tanah tempat tinggalnya demi keutuhan pembangunan nasional."
+        },
+        {
+          "kode": "D",
+          "teks": "Sila keempat Pancasila, karena proyek waduk nasional telah disetujui melalui mekanisme rapat dewan perwakilan rakyat."
+        },
+        {
+          "kode": "E",
+          "teks": "Sila pertama Pancasila, karena wujud syukur atas kekayaan alam berupa air yang dikelola untuk kemakmuran bersama."
+        }
+      ]
+    },
+    {
+      "id": "p02-n022",
+      "nomor": 22,
+      "kategori": "TWK",
+      "sub_materi": "Empat Konsensus Kebangsaan (UUD 1945)",
+      "pertanyaan": "Sekelompok warga masyarakat merasa dirugikan oleh keberadaan Peraturan Daerah (Perda) Kabupaten yang dinilai bertentangan dengan Undang-Undang Pengelolaan Lingkungan Hidup. Pada saat yang sama, kelompok lain ingin mengajukan uji materi terhadap sebuah Undang-Undang yang dianggap melanggar hak konstitusional warga dalam UUD 1945. Berdasarkan ketentuan UUD 1945 pasca-amandemen, lembaga negara yang berwenang menguji Perda terhadap Undang-Undang tersebut adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Mahkamah Konstitusi, karena berwenang menguji seluruh peraturan perundang-undangan di Indonesia."
+        },
+        {
+          "kode": "B",
+          "teks": "Komisi Yudisial, karena bertugas menegakkan keluhuran martabat dan etika penegakan hukum."
+        },
+        {
+          "kode": "C",
+          "teks": "Mahkamah Agung, karena berwenang menguji peraturan perundang-undangan di bawah undang-undang terhadap undang-undang."
+        },
+        {
+          "kode": "D",
+          "teks": "Dewan Perwakilan Daerah, karena Perda berkaitan langsung dengan otonomi daerah setempat."
+        },
+        {
+          "kode": "E",
+          "teks": "Majelis Permusyawaratan Rakyat, sebagai lembaga pemegang kedaulatan tertinggi dalam mengubah undang-undang."
+        }
+      ]
+    },
+    {
+      "id": "p02-n023",
+      "nomor": 23,
+      "kategori": "TWK",
+      "sub_materi": "Bhinneka Tunggal Ika",
+      "pertanyaan": "Rian, seorang ASN yang baru dipindahtugaskan ke wilayah pedalaman Indonesia Timur, mengeluhkan tradisi musyawarah adat masyarakat setempat yang membutuhkan waktu lama. Dalam percakapan dengan rekan sejawatnya, Rian terus membandingkan tradisi tersebut dengan budaya daerah asalnya di kota besar yang ia anggap jauh lebih efektif, serba cepat, dan modern. Sikap Rian yang menilai budaya masyarakat lain berdasarkan standar budayanya sendiri dan menganggap budayanya lebih unggul dinamakan...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Primordialisme"
+        },
+        {
+          "kode": "B",
+          "teks": "Stereotip sosial"
+        },
+        {
+          "kode": "C",
+          "teks": "Sektarianisme"
+        },
+        {
+          "kode": "D",
+          "teks": "Eksklusivisme"
+        },
+        {
+          "kode": "E",
+          "teks": "Etnosentrisme"
+        }
+      ]
+    },
+    {
+      "id": "p02-n024",
+      "nomor": 24,
+      "kategori": "TWK",
+      "sub_materi": "NKRI",
+      "pertanyaan": "Dalam rangka meningkatkan pertumbuhan ekonomi daerah, Pemerintah Kabupaten X menerbitkan kebijakan untuk mengedarkan mata uang digital khusus daerah yang berlaku dalam transaksi pariwisata. Selain itu, Pemkab X juga berencana membuka perwakilan diplomatik mandiri di luar negeri untuk menarik investor asing secara langsung. Ditinjau dari konsep NKRI dan Pembagian Kewenangan Pemerintah berdasarkan UU No. 23 Tahun 2014, kebijakan Pemkab X tersebut tergolong pelanggaran karena...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Pemerintah daerah hanya berhak mengurus masalah kebudayaan dan fasilitas pendidikan dasar."
+        },
+        {
+          "kode": "B",
+          "teks": "Penerbitan mata uang lokal dan pembukaan perwakilan diplomatik harus melalui persetujuan Dewan Perwakilan Daerah."
+        },
+        {
+          "kode": "C",
+          "teks": "Kebijakan tersebut merugikan devisa negara dan menghambat pelaksanaan asas tugas pembantuan di daerah."
+        },
+        {
+          "kode": "D",
+          "teks": "Urusan moneter/fiskal nasional dan politik luar negeri merupakan kewenangan absolut Pemerintah Pusat yang tidak dapat diotonomikan."
+        },
+        {
+          "kode": "E",
+          "teks": "Setiap perwakilan diplomatik daerah wajib berada di bawah kendali komando Markas Besar TNI."
+        }
+      ]
+    },
+    {
+      "id": "p02-n025",
+      "nomor": 25,
+      "kategori": "TWK",
+      "sub_materi": "Integritas",
+      "pertanyaan": "Budi adalah seorang petugas bagian perizinan di sebuah instansi pemerintah. Setelah menyelesaikan proses perizinan usaha milik seorang pengusaha tepat waktu tanpa pungutan liar, pengusaha tersebut merasa sangat puas. Dua hari kemudian, pengusaha itu mengirimi Budi sebuah laptop baru sebagai bentuk ucapan terima kasih atas pelayanan yang ramah dan cepat. Budi tidak pernah meminta atau menjanjikan apa pun sebelumnya. Tindakan Budi yang paling mencerminkan nilai integritas ASN adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Menolak barang tersebut secara sopan dan menjelaskan bahwa pemberian itu merupakan gratifikasi yang berkaitan dengan jabatannya."
+        },
+        {
+          "kode": "B",
+          "teks": "Menerima barang tersebut karena menganggapnya sebagai bentuk apresiasi spontan yang tidak memengaruhi keputusan yang sudah berlalu."
+        },
+        {
+          "kode": "C",
+          "teks": "Menerima barang tersebut lalu menyerahkannya ke panti asuhan agar lebih bermanfaat bagi masyarakat membutuhkan."
+        },
+        {
+          "kode": "D",
+          "teks": "Menerima barang tersebut dan menggunakannya sebagai inventaris unit pelayanan agar dapat dipakai oleh rekan-rekan kerja lain."
+        },
+        {
+          "kode": "E",
+          "teks": "Melaporkan pemberian tersebut kepada pimpinan instansi untuk meminta izin memakai barang tersebut demi menunjang pekerjaan."
+        }
+      ]
+    },
+    {
+      "id": "p02-n026",
+      "nomor": 26,
+      "kategori": "TWK",
+      "sub_materi": "Bela Negara",
+      "pertanyaan": "Andi, seorang programmer di institusi pemerintah, secara tidak sengaja menemukan adanya kerentanan siber serius pada server pusat data kependudukan yang berpotensi dimanfaatkan oleh pihak asing untuk meretas jutaan identitas warga. Tanpa menunggu perintah atau mengabaikan jam kerja yang sudah usai, Andi secara sukarela menggunakan keahliannya untuk menutup celah keamanan tersebut dan membuat sistem benteng berlapis. Sikap Andi merupakan bentuk pengamalan nilai dasar bela negara, yaitu...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Cinta tanah air, melalui kebanggaan terhadap penggunaan teknologi buatan anak bangsa."
+        },
+        {
+          "kode": "B",
+          "teks": "Rela berkorban untuk bangsa dan negara, dengan menyumbangkan keahlian, waktu, dan tenaganya demi mengamankan kepentingan publik."
+        },
+        {
+          "kode": "C",
+          "teks": "Sadar berbangsa dan bernegara, dengan mematuhi instruksi tertulis dan hierarki kepemimpinan kantor."
+        },
+        {
+          "kode": "D",
+          "teks": "Setia pada Pancasila, melalui penerapannya sebagai ideologi terbuka dalam ranah teknologi informasi."
+        },
+        {
+          "kode": "E",
+          "teks": "Kemampuan awal bela negara, melalui kestabilan mental dan kebugaran fisik dalam menangani masalah siber."
+        }
+      ]
+    },
+    {
+      "id": "p02-n027",
+      "nomor": 27,
+      "kategori": "TWK",
+      "sub_materi": "Nasionalisme",
+      "pertanyaan": "Pendirian organisasi Budi Utomo pada 20 Mei 1908 diakui sebagai titik awal Kebangkitan Nasional Indonesia. Sebelum tahun 1908, perjuangan bangsa Indonesia melawan penjajah kerap mengalami kegagalan. Perubahan pergeseran strategi perjuangan kemerdekaan yang paling mendasar setelah berdirinya Budi Utomo adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Perjuangan mulai memfokuskan serangan fisik bersenjata secara gerilya di pedalaman pulau-pulau luar Jawa."
+        },
+        {
+          "kode": "B",
+          "teks": "Perjuangan mengandalkan bantuan diplomasi internasional dan kekuatan militer dari negara tetangga."
+        },
+        {
+          "kode": "C",
+          "teks": "Beralihnya bentuk perlawanan fisik yang bersifat lokal/kedaerahan menjadi gerakan organisasi modern berskala nasional."
+        },
+        {
+          "kode": "D",
+          "teks": "Perjuangan dipimpin sepenuhnya oleh tokoh keagamaan dengan mengorbankan harta benda pribadi secara total."
+        },
+        {
+          "kode": "E",
+          "teks": "Penggunaan bahasa Belanda secara masif dalam setiap rapat pergerakan untuk mengelabui pemerintah kolonial."
+        }
+      ]
+    },
+    {
+      "id": "p02-n028",
+      "nomor": 28,
+      "kategori": "TWK",
+      "sub_materi": "Bahasa Indonesia",
+      "pertanyaan": "Bacalah kalimat berikut dengan cermat:\n\"Bagi para ASN yang mana ingin mengajukan ijin cuti tahunan, agar supaya menyerahkan daptar analisa kebutuhan unit ke sub bagian tata usaha.\"\n\nPerbaikan kalimat di atas agar menjadi kalimat efektif dan sesuai dengan kaidah EYD V adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Bagi ASN yang ingin mengajukan ijin cuti tahunan harus menyerahkan daftar analisa kebutuhan sub bagian tata usaha."
+        },
+        {
+          "kode": "B",
+          "teks": "Para ASN yang mana hendak mengajukan izin cuti tahunan wajib menyerahkan daptar analisis kebutuhan subbagian tata usaha."
+        },
+        {
+          "kode": "C",
+          "teks": "Untuk para ASN yang mengajukan ijin cuti tahunan supaya menyerahkan daftar analisa kebutuhan sub bagian tata usaha."
+        },
+        {
+          "kode": "D",
+          "teks": "ASN yang ingin mengajukan ijin cuti tahunan agar supaya menyerahkan daftar analisis kebutuhan subbagian tata usaha."
+        },
+        {
+          "kode": "E",
+          "teks": "ASN yang ingin mengajukan izin cuti tahunan harus menyerahkan daftar analisis kebutuhan subbagian tata usaha."
+        }
+      ]
+    },
+    {
+      "id": "p02-n029",
+      "nomor": 29,
+      "kategori": "TWK",
+      "sub_materi": "Bahasa Indonesia",
+      "pertanyaan": "Bacalah paragraf berikut!\n(1) Korupsi skala kecil atau petty corruption masih sering diabaikan oleh sebagian masyarakat karena dinilai tidak berdampak langsung pada perekonomian makro. (2) Padahal, akumulasi dari praktik tidak jujur ini secara perlahan merusak tatanan integritas pelayanan publik. (3) Data Komisi Pemogokan Pungli tahun 2023 mencatat adanya peningkatan 12% aduan masyarakat terkait layanan administrasi desa. (4) Oleh karena itu, penguatan sistem pengaduan publik yang akuntabel sangat diperlukan. (5) Menurut penilaian saya, seluruh pejabat yang terbukti melakukan transaksi sekecil apa pun harus langsung dipecat tanpa proses persidangan.\n\nKalimat yang mengandung opini subjektif pada paragraf di atas ditunjukkan oleh nomor...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "(2)"
+        },
+        {
+          "kode": "B",
+          "teks": "(3)"
+        },
+        {
+          "kode": "C",
+          "teks": "(4)"
+        },
+        {
+          "kode": "D",
+          "teks": "(5)"
+        },
+        {
+          "kode": "E",
+          "teks": "(1)"
+        }
+      ]
+    },
+    {
+      "id": "p02-n030",
+      "nomor": 30,
+      "kategori": "TWK",
+      "sub_materi": "Integritas",
+      "pertanyaan": "Menjelang pelaksanaan Pemilihan Kepala Daerah (Pilkada), Arya (seorang ASN) membagikan ulang (share) infografis berupa statistik keberhasilan pembangunan dari salah satu pasangan calon kepala daerah di grup WhatsApp warga kompas rumahnya. Arya berdalih bahwa yang ia bagikan murni data fakta kinerja pembangunan daerah dan ia tidak terdaftar sebagai tim sukses pasangan calon mana pun. Ditinjau dari regulasi Netralitas ASN (UU No. 20 Tahun 2023), tindakan Arya tergolong...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Tindakan yang wajar dan dapat dibenarkan karena informasi yang dibagikan berupa fakta data statistik resmi."
+        },
+        {
+          "kode": "B",
+          "teks": "Pelanggaran prinsip Netralitas ASN karena ASN dilarang menunjukkan dukungan, mengunggah, atau menyebarluaskan konten yang menguntungkan paslon tertentu di media sosial."
+        },
+        {
+          "kode": "C",
+          "teks": "Tindakan kebebasan berpendapat yang dilindungi penuh oleh pasal Hak Asasi Manusia dalam UUD 1945."
+        },
+        {
+          "kode": "D",
+          "teks": "Pelanggaran berat pidana pemilu yang ancaman hukumannya setara dengan tindak pidana korupsi."
+        },
+        {
+          "kode": "E",
+          "teks": "Dapat dimaklumi selama aktivitas tersebut dilakukan di luar jam kerja kantor dan tanpa seragam dinas."
+        }
+      ]
+    },
+    {
+      "id": "p02-n031",
+      "nomor": 31,
+      "kategori": "TIU",
+      "sub_materi": "Numerik - Deret Angka",
+      "pertanyaan": "Tentukan dua angka selanjutnya dari deret berikut: 11, 13, 18, 26, 37, ..., ...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "55, 72"
+        },
+        {
+          "kode": "B",
+          "teks": "51, 66"
+        },
+        {
+          "kode": "C",
+          "teks": "50, 71"
+        },
+        {
+          "kode": "D",
+          "teks": "51, 68"
+        },
+        {
+          "kode": "E",
+          "teks": "53, 68"
+        }
+      ]
+    },
+    {
+      "id": "p02-n032",
+      "nomor": 32,
+      "kategori": "TIU",
+      "sub_materi": "Numerik - Deret Angka",
+      "pertanyaan": "Tentukan dua angka selanjutnya dari deret berikut: 13, 18, 25, 34, 45, ..., ...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "58, 73"
+        },
+        {
+          "kode": "B",
+          "teks": "60, 73"
+        },
+        {
+          "kode": "C",
+          "teks": "58, 71"
+        },
+        {
+          "kode": "D",
+          "teks": "62, 77"
+        },
+        {
+          "kode": "E",
+          "teks": "57, 76"
+        }
+      ]
+    },
+    {
+      "id": "p02-n033",
+      "nomor": 33,
+      "kategori": "TIU",
+      "sub_materi": "Numerik - Deret Angka",
+      "pertanyaan": "Tentukan dua angka selanjutnya dari deret berikut: 6, 11, 18, 27, 38, ..., ...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "51, 66"
+        },
+        {
+          "kode": "B",
+          "teks": "50, 69"
+        },
+        {
+          "kode": "C",
+          "teks": "55, 70"
+        },
+        {
+          "kode": "D",
+          "teks": "53, 66"
+        },
+        {
+          "kode": "E",
+          "teks": "51, 64"
+        }
+      ]
+    },
+    {
+      "id": "p02-n034",
+      "nomor": 34,
+      "kategori": "TIU",
+      "sub_materi": "Numerik - Berhitung",
+      "pertanyaan": "Hasil dari (35% × 140) + (3/4 × 56) adalah ...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "91"
+        },
+        {
+          "kode": "B",
+          "teks": "96"
+        },
+        {
+          "kode": "C",
+          "teks": "83"
+        },
+        {
+          "kode": "D",
+          "teks": "101"
+        },
+        {
+          "kode": "E",
+          "teks": "86"
+        }
+      ]
+    },
+    {
+      "id": "p02-n035",
+      "nomor": 35,
+      "kategori": "TIU",
+      "sub_materi": "Numerik - Berhitung",
+      "pertanyaan": "Hasil dari (15% × 140) + (3/4 × 24) adalah ...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "44"
+        },
+        {
+          "kode": "B",
+          "teks": "39"
+        },
+        {
+          "kode": "C",
+          "teks": "34"
+        },
+        {
+          "kode": "D",
+          "teks": "49"
+        },
+        {
+          "kode": "E",
+          "teks": "31"
+        }
+      ]
+    },
+    {
+      "id": "p02-n036",
+      "nomor": 36,
+      "kategori": "TIU",
+      "sub_materi": "Numerik - Berhitung",
+      "pertanyaan": "Hasil dari (40% × 300) + (2/5 × 65) adalah ...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "146"
+        },
+        {
+          "kode": "B",
+          "teks": "151"
+        },
+        {
+          "kode": "C",
+          "teks": "141"
+        },
+        {
+          "kode": "D",
+          "teks": "156"
+        },
+        {
+          "kode": "E",
+          "teks": "138"
+        }
+      ]
+    },
+    {
+      "id": "p02-n037",
+      "nomor": 37,
+      "kategori": "TIU",
+      "sub_materi": "Numerik - Perbandingan Kuantitatif",
+      "pertanyaan": "Diketahui tiga besaran kuantitatif:\nX = 13² - 24\nY = 25% dari 92\nZ = 24 × 7\nHubungan yang tepat antara X, Y, dan Z adalah ...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Z > X > Y"
+        },
+        {
+          "kode": "B",
+          "teks": "X > Y > Z"
+        },
+        {
+          "kode": "C",
+          "teks": "X > Z > Y"
+        },
+        {
+          "kode": "D",
+          "teks": "Y > X > Z"
+        },
+        {
+          "kode": "E",
+          "teks": "Y > Z > X"
+        }
+      ]
+    },
+    {
+      "id": "p02-n038",
+      "nomor": 38,
+      "kategori": "TIU",
+      "sub_materi": "Numerik - Perbandingan Kuantitatif",
+      "pertanyaan": "Diketahui tiga besaran kuantitatif:\nX = 16² - 13\nY = 25% dari 88\nZ = 270 \nHubungan yang tepat antara X, Y, dan Z adalah ...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Y > X > Z"
+        },
+        {
+          "kode": "B",
+          "teks": "X > Z > Y"
+        },
+        {
+          "kode": "C",
+          "teks": "X > Y > Z"
+        },
+        {
+          "kode": "D",
+          "teks": "Y > Z > X"
+        },
+        {
+          "kode": "E",
+          "teks": "Z > X > Y"
+        }
+      ]
+    },
+    {
+      "id": "p02-n039",
+      "nomor": 39,
+      "kategori": "TIU",
+      "sub_materi": "Numerik - Perbandingan Kuantitatif",
+      "pertanyaan": "Diketahui tiga besaran kuantitatif:\nX = 20² - 15\nY = 25% dari 68\nZ = 20 × 7\nHubungan yang tepat antara X, Y, dan Z adalah ...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Y > Z > X"
+        },
+        {
+          "kode": "B",
+          "teks": "X > Z > Y"
+        },
+        {
+          "kode": "C",
+          "teks": "X > Y > Z"
+        },
+        {
+          "kode": "D",
+          "teks": "Y > X > Z"
+        },
+        {
+          "kode": "E",
+          "teks": "Z > X > Y"
+        }
+      ]
+    },
+    {
+      "id": "p02-n040",
+      "nomor": 40,
+      "kategori": "TIU",
+      "sub_materi": "Numerik - Soal Cerita",
+      "pertanyaan": "Suatu proyek perbaikan jaringan transmisi dapat diselesaikan oleh 20 teknisi dalam waktu 15 hari. Jika proyek tersebut harus selesai dalam waktu 30 hari, berapa banyak teknisi yang dibutuhkan?",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "40 teknisi"
+        },
+        {
+          "kode": "B",
+          "teks": "14 teknisi"
+        },
+        {
+          "kode": "C",
+          "teks": "8 teknisi"
+        },
+        {
+          "kode": "D",
+          "teks": "12 teknisi"
+        },
+        {
+          "kode": "E",
+          "teks": "10 teknisi"
+        }
+      ]
+    },
+    {
+      "id": "p02-n041",
+      "nomor": 41,
+      "kategori": "TIU",
+      "sub_materi": "Numerik - Soal Cerita",
+      "pertanyaan": "Suatu proyek perbaikan jaringan transmisi dapat diselesaikan oleh 20 teknisi dalam waktu 10 hari. Jika proyek tersebut harus selesai dalam waktu 5 hari, berapa banyak teknisi yang dibutuhkan?",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "40 teknisi"
+        },
+        {
+          "kode": "B",
+          "teks": "44 teknisi"
+        },
+        {
+          "kode": "C",
+          "teks": "10 teknisi"
+        },
+        {
+          "kode": "D",
+          "teks": "38 teknisi"
+        },
+        {
+          "kode": "E",
+          "teks": "42 teknisi"
+        }
+      ]
+    },
+    {
+      "id": "p02-n042",
+      "nomor": 42,
+      "kategori": "TIU",
+      "sub_materi": "Numerik - Soal Cerita",
+      "pertanyaan": "Sebuah kendaraan dinas menempuh jarak 250 km dari kota A menuju kota B dengan kecepatan rata-rata 50 km/jam. Jika kendaraan tersebut berangkat pukul 07.00 tanpa berhenti, pada pukul berapakah kendaraan tiba di kota B?",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "12.00"
+        },
+        {
+          "kode": "B",
+          "teks": "11.00"
+        },
+        {
+          "kode": "C",
+          "teks": "13.00"
+        },
+        {
+          "kode": "D",
+          "teks": "11.30"
+        },
+        {
+          "kode": "E",
+          "teks": "12.30"
+        }
+      ]
+    },
+    {
+      "id": "p02-n043",
+      "nomor": 43,
+      "kategori": "TIU",
+      "sub_materi": "Figural - Serial",
+      "pertanyaan": "Perhatikan pola perubahan gambar berikut. Gambar yang paling tepat untuk mengisi kotak bertanda tanya (?) adalah ...",
+      "gambar_svg": "<svg viewBox=\"0 0 435 100\" width=\"100%\" style=\"max-width:460px\"><rect x=\"10\" y=\"10\" width=\"75\" height=\"80\" rx=\"6\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1.5\" /><polygon points=\"47.5,24 27.5,60 67.5,60\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(0 47.5 45)\" /><circle cx=\"47.5\" cy=\"72\" r=\"2.5\" fill=\"#dc2626\" /><rect x=\"95\" y=\"10\" width=\"75\" height=\"80\" rx=\"6\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1.5\" /><polygon points=\"132.5,24 112.5,60 152.5,60\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(45 132.5 45)\" /><circle cx=\"128.5\" cy=\"72\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"136.5\" cy=\"72\" r=\"2.5\" fill=\"#dc2626\" /><rect x=\"180\" y=\"10\" width=\"75\" height=\"80\" rx=\"6\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1.5\" /><polygon points=\"217.5,24 197.5,60 237.5,60\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(90 217.5 45)\" /><circle cx=\"209.5\" cy=\"72\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"217.5\" cy=\"72\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"225.5\" cy=\"72\" r=\"2.5\" fill=\"#dc2626\" /><rect x=\"265\" y=\"10\" width=\"75\" height=\"80\" rx=\"6\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1.5\" /><polygon points=\"302.5,24 282.5,60 322.5,60\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(135 302.5 45)\" /><circle cx=\"302.5\" cy=\"72\" r=\"2.5\" fill=\"#dc2626\" /><rect x=\"350\" y=\"10\" width=\"75\" height=\"80\" rx=\"6\" fill=\"#f1f5f9\" stroke=\"#0f172a\" stroke-dasharray=\"4\" stroke-width=\"1.5\" /><text x=\"387.5\" y=\"56\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">?</text></svg>",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Gambar A",
+          "gambar_svg": "<svg viewBox=\"0 0 80 85\" width=\"70\" height=\"75\"><rect x=\"2\" y=\"2\" width=\"76\" height=\"81\" rx=\"6\" fill=\"#fff\" stroke=\"#cbd5e1\"/><g><polygon points=\"40,17 20,53 60,53\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(270 40 38)\" /><circle cx=\"40\" cy=\"65\" r=\"2.5\" fill=\"#dc2626\" /></g></svg>"
+        },
+        {
+          "kode": "B",
+          "teks": "Gambar B",
+          "gambar_svg": "<svg viewBox=\"0 0 80 85\" width=\"70\" height=\"75\"><rect x=\"2\" y=\"2\" width=\"76\" height=\"81\" rx=\"6\" fill=\"#fff\" stroke=\"#cbd5e1\"/><g><polygon points=\"40,17 20,53 60,53\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(180 40 38)\" /><circle cx=\"36\" cy=\"65\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"44\" cy=\"65\" r=\"2.5\" fill=\"#dc2626\" /></g></svg>"
+        },
+        {
+          "kode": "C",
+          "teks": "Gambar C",
+          "gambar_svg": "<svg viewBox=\"0 0 80 85\" width=\"70\" height=\"75\"><rect x=\"2\" y=\"2\" width=\"76\" height=\"81\" rx=\"6\" fill=\"#fff\" stroke=\"#cbd5e1\"/><g><rect x=\"22\" y=\"20\" width=\"36\" height=\"36\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(180 40 38)\" /><circle cx=\"36\" cy=\"65\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"44\" cy=\"65\" r=\"2.5\" fill=\"#dc2626\" /></g></svg>"
+        },
+        {
+          "kode": "D",
+          "teks": "Gambar D",
+          "gambar_svg": "<svg viewBox=\"0 0 80 85\" width=\"70\" height=\"75\"><rect x=\"2\" y=\"2\" width=\"76\" height=\"81\" rx=\"6\" fill=\"#fff\" stroke=\"#cbd5e1\"/><g><polygon points=\"40,17 20,53 60,53\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(225 40 38)\" /><circle cx=\"36\" cy=\"65\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"44\" cy=\"65\" r=\"2.5\" fill=\"#dc2626\" /></g></svg>"
+        },
+        {
+          "kode": "E",
+          "teks": "Gambar E",
+          "gambar_svg": "<svg viewBox=\"0 0 80 85\" width=\"70\" height=\"75\"><rect x=\"2\" y=\"2\" width=\"76\" height=\"81\" rx=\"6\" fill=\"#fff\" stroke=\"#cbd5e1\"/><g><polygon points=\"40,17 20,53 60,53\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(180 40 38)\" /><circle cx=\"32\" cy=\"65\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"40\" cy=\"65\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"48\" cy=\"65\" r=\"2.5\" fill=\"#dc2626\" /></g></svg>"
+        }
+      ]
+    },
+    {
+      "id": "p02-n044",
+      "nomor": 44,
+      "kategori": "TIU",
+      "sub_materi": "Figural - Serial",
+      "pertanyaan": "Perhatikan pola perubahan gambar berikut. Gambar yang paling tepat untuk mengisi kotak bertanda tanya (?) adalah ...",
+      "gambar_svg": "<svg viewBox=\"0 0 435 100\" width=\"100%\" style=\"max-width:460px\"><rect x=\"10\" y=\"10\" width=\"75\" height=\"80\" rx=\"6\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1.5\" /><rect x=\"29.5\" y=\"27\" width=\"36\" height=\"36\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(0 47.5 45)\" /><circle cx=\"47.5\" cy=\"72\" r=\"2.5\" fill=\"#dc2626\" /><rect x=\"95\" y=\"10\" width=\"75\" height=\"80\" rx=\"6\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1.5\" /><rect x=\"114.5\" y=\"27\" width=\"36\" height=\"36\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(45 132.5 45)\" /><circle cx=\"128.5\" cy=\"72\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"136.5\" cy=\"72\" r=\"2.5\" fill=\"#dc2626\" /><rect x=\"180\" y=\"10\" width=\"75\" height=\"80\" rx=\"6\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1.5\" /><rect x=\"199.5\" y=\"27\" width=\"36\" height=\"36\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(90 217.5 45)\" /><circle cx=\"209.5\" cy=\"72\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"217.5\" cy=\"72\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"225.5\" cy=\"72\" r=\"2.5\" fill=\"#dc2626\" /><rect x=\"265\" y=\"10\" width=\"75\" height=\"80\" rx=\"6\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1.5\" /><rect x=\"284.5\" y=\"27\" width=\"36\" height=\"36\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(135 302.5 45)\" /><circle cx=\"302.5\" cy=\"72\" r=\"2.5\" fill=\"#dc2626\" /><rect x=\"350\" y=\"10\" width=\"75\" height=\"80\" rx=\"6\" fill=\"#f1f5f9\" stroke=\"#0f172a\" stroke-dasharray=\"4\" stroke-width=\"1.5\" /><text x=\"387.5\" y=\"56\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">?</text></svg>",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Gambar A",
+          "gambar_svg": "<svg viewBox=\"0 0 80 85\" width=\"70\" height=\"75\"><rect x=\"2\" y=\"2\" width=\"76\" height=\"81\" rx=\"6\" fill=\"#fff\" stroke=\"#cbd5e1\"/><g><rect x=\"22\" y=\"20\" width=\"36\" height=\"36\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(180 40 38)\" /><circle cx=\"32\" cy=\"65\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"40\" cy=\"65\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"48\" cy=\"65\" r=\"2.5\" fill=\"#dc2626\" /></g></svg>"
+        },
+        {
+          "kode": "B",
+          "teks": "Gambar B",
+          "gambar_svg": "<svg viewBox=\"0 0 80 85\" width=\"70\" height=\"75\"><rect x=\"2\" y=\"2\" width=\"76\" height=\"81\" rx=\"6\" fill=\"#fff\" stroke=\"#cbd5e1\"/><g><rect x=\"22\" y=\"20\" width=\"36\" height=\"36\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(270 40 38)\" /><circle cx=\"40\" cy=\"65\" r=\"2.5\" fill=\"#dc2626\" /></g></svg>"
+        },
+        {
+          "kode": "C",
+          "teks": "Gambar C",
+          "gambar_svg": "<svg viewBox=\"0 0 80 85\" width=\"70\" height=\"75\"><rect x=\"2\" y=\"2\" width=\"76\" height=\"81\" rx=\"6\" fill=\"#fff\" stroke=\"#cbd5e1\"/><g><polygon points=\"40,17 20,53 60,53\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(180 40 38)\" /><circle cx=\"36\" cy=\"65\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"44\" cy=\"65\" r=\"2.5\" fill=\"#dc2626\" /></g></svg>"
+        },
+        {
+          "kode": "D",
+          "teks": "Gambar D",
+          "gambar_svg": "<svg viewBox=\"0 0 80 85\" width=\"70\" height=\"75\"><rect x=\"2\" y=\"2\" width=\"76\" height=\"81\" rx=\"6\" fill=\"#fff\" stroke=\"#cbd5e1\"/><g><rect x=\"22\" y=\"20\" width=\"36\" height=\"36\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(180 40 38)\" /><circle cx=\"36\" cy=\"65\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"44\" cy=\"65\" r=\"2.5\" fill=\"#dc2626\" /></g></svg>"
+        },
+        {
+          "kode": "E",
+          "teks": "Gambar E",
+          "gambar_svg": "<svg viewBox=\"0 0 80 85\" width=\"70\" height=\"75\"><rect x=\"2\" y=\"2\" width=\"76\" height=\"81\" rx=\"6\" fill=\"#fff\" stroke=\"#cbd5e1\"/><g><rect x=\"22\" y=\"20\" width=\"36\" height=\"36\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(225 40 38)\" /><circle cx=\"36\" cy=\"65\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"44\" cy=\"65\" r=\"2.5\" fill=\"#dc2626\" /></g></svg>"
+        }
+      ]
+    },
+    {
+      "id": "p02-n045",
+      "nomor": 45,
+      "kategori": "TIU",
+      "sub_materi": "Figural - Penalaran Matriks",
+      "pertanyaan": "Tentukan gambar yang paling tepat untuk melengkapi matriks 3×3 berikut:",
+      "gambar_svg": "<svg viewBox=\"0 0 255 255\" width=\"240\" height=\"240\"><rect x=\"10\" y=\"10\" width=\"75\" height=\"75\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\" /><rect x=\"29.5\" y=\"26\" width=\"36\" height=\"36\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(0 47.5 44)\" /><circle cx=\"47.5\" cy=\"71\" r=\"2.5\" fill=\"#dc2626\" /><rect x=\"90\" y=\"10\" width=\"75\" height=\"75\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\" /><rect x=\"109.5\" y=\"26\" width=\"36\" height=\"36\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(0 127.5 44)\" /><circle cx=\"123.5\" cy=\"71\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"131.5\" cy=\"71\" r=\"2.5\" fill=\"#dc2626\" /><rect x=\"170\" y=\"10\" width=\"75\" height=\"75\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\" /><rect x=\"189.5\" y=\"26\" width=\"36\" height=\"36\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(0 207.5 44)\" /><circle cx=\"199.5\" cy=\"71\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"207.5\" cy=\"71\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"215.5\" cy=\"71\" r=\"2.5\" fill=\"#dc2626\" /><rect x=\"10\" y=\"90\" width=\"75\" height=\"75\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\" /><circle cx=\"47.5\" cy=\"124\" r=\"18\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"2\" /><circle cx=\"43.5\" cy=\"151\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"51.5\" cy=\"151\" r=\"2.5\" fill=\"#dc2626\" /><rect x=\"90\" y=\"90\" width=\"75\" height=\"75\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\" /><circle cx=\"127.5\" cy=\"124\" r=\"18\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\" /><circle cx=\"119.5\" cy=\"151\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"127.5\" cy=\"151\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"135.5\" cy=\"151\" r=\"2.5\" fill=\"#dc2626\" /><rect x=\"170\" y=\"90\" width=\"75\" height=\"75\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\" /><circle cx=\"207.5\" cy=\"124\" r=\"18\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"2\" /><circle cx=\"207.5\" cy=\"151\" r=\"2.5\" fill=\"#dc2626\" /><rect x=\"10\" y=\"170\" width=\"75\" height=\"75\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\" /><polygon points=\"47.5,183 27.5,219 67.5,219\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(0 47.5 204)\" /><circle cx=\"39.5\" cy=\"231\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"47.5\" cy=\"231\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"55.5\" cy=\"231\" r=\"2.5\" fill=\"#dc2626\" /><rect x=\"90\" y=\"170\" width=\"75\" height=\"75\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\" /><polygon points=\"127.5,183 107.5,219 147.5,219\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(0 127.5 204)\" /><circle cx=\"127.5\" cy=\"231\" r=\"2.5\" fill=\"#dc2626\" /><rect x=\"170\" y=\"170\" width=\"75\" height=\"75\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\" /><text x=\"207.5\" y=\"215\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#dc2626\">?</text></svg>",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Gambar A",
+          "gambar_svg": "<svg viewBox=\"0 0 80 80\" width=\"70\" height=\"70\"><rect x=\"2\" y=\"2\" width=\"76\" height=\"76\" rx=\"6\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"40,15 20,51 60,51\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(0 40 36)\" /><circle cx=\"32\" cy=\"63\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"40\" cy=\"63\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"48\" cy=\"63\" r=\"2.5\" fill=\"#dc2626\" /></svg>"
+        },
+        {
+          "kode": "B",
+          "teks": "Gambar B",
+          "gambar_svg": "<svg viewBox=\"0 0 80 80\" width=\"70\" height=\"70\"><rect x=\"2\" y=\"2\" width=\"76\" height=\"76\" rx=\"6\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"40,15 20,51 60,51\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(0 40 36)\" /><circle cx=\"36\" cy=\"63\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"44\" cy=\"63\" r=\"2.5\" fill=\"#dc2626\" /></svg>"
+        },
+        {
+          "kode": "C",
+          "teks": "Gambar C",
+          "gambar_svg": "<svg viewBox=\"0 0 80 80\" width=\"70\" height=\"70\"><rect x=\"2\" y=\"2\" width=\"76\" height=\"76\" rx=\"6\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"22\" y=\"18\" width=\"36\" height=\"36\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(0 40 36)\" /><circle cx=\"36\" cy=\"63\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"44\" cy=\"63\" r=\"2.5\" fill=\"#dc2626\" /></svg>"
+        },
+        {
+          "kode": "D",
+          "teks": "Gambar D",
+          "gambar_svg": "<svg viewBox=\"0 0 80 80\" width=\"70\" height=\"70\"><rect x=\"2\" y=\"2\" width=\"76\" height=\"76\" rx=\"6\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"40,15 20,51 60,51\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(0 40 36)\" /><circle cx=\"36\" cy=\"63\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"44\" cy=\"63\" r=\"2.5\" fill=\"#dc2626\" /></svg>"
+        },
+        {
+          "kode": "E",
+          "teks": "Gambar E",
+          "gambar_svg": "<svg viewBox=\"0 0 80 80\" width=\"70\" height=\"70\"><rect x=\"2\" y=\"2\" width=\"76\" height=\"76\" rx=\"6\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"40\" cy=\"36\" r=\"18\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\" /><circle cx=\"40\" cy=\"63\" r=\"2.5\" fill=\"#dc2626\" /></svg>"
+        }
+      ]
+    },
+    {
+      "id": "p02-n046",
+      "nomor": 46,
+      "kategori": "TIU",
+      "sub_materi": "Figural - Penalaran Matriks",
+      "pertanyaan": "Tentukan gambar yang paling tepat untuk melengkapi matriks 3×3 berikut:",
+      "gambar_svg": "<svg viewBox=\"0 0 255 255\" width=\"240\" height=\"240\"><rect x=\"10\" y=\"10\" width=\"75\" height=\"75\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\" /><polygon points=\"47.5,23 27.5,59 67.5,59\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(0 47.5 44)\" /><circle cx=\"47.5\" cy=\"71\" r=\"2.5\" fill=\"#dc2626\" /><rect x=\"90\" y=\"10\" width=\"75\" height=\"75\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\" /><polygon points=\"127.5,23 107.5,59 147.5,59\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(0 127.5 44)\" /><circle cx=\"123.5\" cy=\"71\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"131.5\" cy=\"71\" r=\"2.5\" fill=\"#dc2626\" /><rect x=\"170\" y=\"10\" width=\"75\" height=\"75\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\" /><polygon points=\"207.5,23 187.5,59 227.5,59\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(0 207.5 44)\" /><circle cx=\"199.5\" cy=\"71\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"207.5\" cy=\"71\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"215.5\" cy=\"71\" r=\"2.5\" fill=\"#dc2626\" /><rect x=\"10\" y=\"90\" width=\"75\" height=\"75\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\" /><circle cx=\"47.5\" cy=\"124\" r=\"18\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"2\" /><circle cx=\"43.5\" cy=\"151\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"51.5\" cy=\"151\" r=\"2.5\" fill=\"#dc2626\" /><rect x=\"90\" y=\"90\" width=\"75\" height=\"75\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\" /><circle cx=\"127.5\" cy=\"124\" r=\"18\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\" /><circle cx=\"119.5\" cy=\"151\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"127.5\" cy=\"151\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"135.5\" cy=\"151\" r=\"2.5\" fill=\"#dc2626\" /><rect x=\"170\" y=\"90\" width=\"75\" height=\"75\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\" /><circle cx=\"207.5\" cy=\"124\" r=\"18\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"2\" /><circle cx=\"207.5\" cy=\"151\" r=\"2.5\" fill=\"#dc2626\" /><rect x=\"10\" y=\"170\" width=\"75\" height=\"75\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\" /><rect x=\"29.5\" y=\"186\" width=\"36\" height=\"36\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(0 47.5 204)\" /><circle cx=\"39.5\" cy=\"231\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"47.5\" cy=\"231\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"55.5\" cy=\"231\" r=\"2.5\" fill=\"#dc2626\" /><rect x=\"90\" y=\"170\" width=\"75\" height=\"75\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\" /><rect x=\"109.5\" y=\"186\" width=\"36\" height=\"36\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(0 127.5 204)\" /><circle cx=\"127.5\" cy=\"231\" r=\"2.5\" fill=\"#dc2626\" /><rect x=\"170\" y=\"170\" width=\"75\" height=\"75\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\" /><text x=\"207.5\" y=\"215\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#dc2626\">?</text></svg>",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Gambar A",
+          "gambar_svg": "<svg viewBox=\"0 0 80 80\" width=\"70\" height=\"70\"><rect x=\"2\" y=\"2\" width=\"76\" height=\"76\" rx=\"6\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"22\" y=\"18\" width=\"36\" height=\"36\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(0 40 36)\" /><circle cx=\"32\" cy=\"63\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"40\" cy=\"63\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"48\" cy=\"63\" r=\"2.5\" fill=\"#dc2626\" /></svg>"
+        },
+        {
+          "kode": "B",
+          "teks": "Gambar B",
+          "gambar_svg": "<svg viewBox=\"0 0 80 80\" width=\"70\" height=\"70\"><rect x=\"2\" y=\"2\" width=\"76\" height=\"76\" rx=\"6\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"40,15 20,51 60,51\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(0 40 36)\" /><circle cx=\"36\" cy=\"63\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"44\" cy=\"63\" r=\"2.5\" fill=\"#dc2626\" /></svg>"
+        },
+        {
+          "kode": "C",
+          "teks": "Gambar C",
+          "gambar_svg": "<svg viewBox=\"0 0 80 80\" width=\"70\" height=\"70\"><rect x=\"2\" y=\"2\" width=\"76\" height=\"76\" rx=\"6\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"22\" y=\"18\" width=\"36\" height=\"36\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(0 40 36)\" /><circle cx=\"36\" cy=\"63\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"44\" cy=\"63\" r=\"2.5\" fill=\"#dc2626\" /></svg>"
+        },
+        {
+          "kode": "D",
+          "teks": "Gambar D",
+          "gambar_svg": "<svg viewBox=\"0 0 80 80\" width=\"70\" height=\"70\"><rect x=\"2\" y=\"2\" width=\"76\" height=\"76\" rx=\"6\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"22\" y=\"18\" width=\"36\" height=\"36\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(0 40 36)\" /><circle cx=\"36\" cy=\"63\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"44\" cy=\"63\" r=\"2.5\" fill=\"#dc2626\" /></svg>"
+        },
+        {
+          "kode": "E",
+          "teks": "Gambar E",
+          "gambar_svg": "<svg viewBox=\"0 0 80 80\" width=\"70\" height=\"70\"><rect x=\"2\" y=\"2\" width=\"76\" height=\"76\" rx=\"6\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"40\" cy=\"36\" r=\"18\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\" /><circle cx=\"40\" cy=\"63\" r=\"2.5\" fill=\"#dc2626\" /></svg>"
+        }
+      ]
+    },
+    {
+      "id": "p02-n047",
+      "nomor": 47,
+      "kategori": "TIU",
+      "sub_materi": "Figural - Analogi Gambar",
+      "pertanyaan": "Perhatikan hubungan perubahan pada pasangan gambar pertama, lalu tentukan gambar yang tepat untuk melengkapi pasangan kedua:",
+      "gambar_svg": "\n  <svg viewBox=\"0 0 420 100\" width=\"100%\" style=\"max-width:450px\">\n    <rect x=\"8\" y=\"10\" width=\"75\" height=\"80\" rx=\"6\" fill=\"#fff\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/>\n    <circle cx=\"45\" cy=\"45\" r=\"18\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\" /><circle cx=\"45\" cy=\"72\" r=\"2.5\" fill=\"#dc2626\" />\n    <text x=\"95\" y=\"55\" font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\">→</text>\n    <rect x=\"108\" y=\"10\" width=\"75\" height=\"80\" rx=\"6\" fill=\"#fff\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/>\n    <circle cx=\"145\" cy=\"45\" r=\"18\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"2\" /><circle cx=\"141\" cy=\"72\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"149\" cy=\"72\" r=\"2.5\" fill=\"#dc2626\" />\n    <text x=\"205\" y=\"55\" font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\">::</text>\n    <rect x=\"228\" y=\"10\" width=\"75\" height=\"80\" rx=\"6\" fill=\"#fff\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/>\n    <polygon points=\"265,24 245,60 285,60\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(0 265 45)\" /><circle cx=\"265\" cy=\"72\" r=\"2.5\" fill=\"#dc2626\" />\n    <text x=\"315\" y=\"55\" font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\">→</text>\n    <rect x=\"328\" y=\"10\" width=\"75\" height=\"80\" rx=\"6\" fill=\"#f1f5f9\" stroke=\"#0f172a\" stroke-dasharray=\"4\" stroke-width=\"1.5\"/>\n    <text x=\"365.5\" y=\"56\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#dc2626\">?</text>\n  </svg>",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Gambar A",
+          "gambar_svg": "<svg viewBox=\"0 0 80 85\" width=\"70\" height=\"75\"><rect x=\"2\" y=\"2\" width=\"76\" height=\"81\" rx=\"6\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"40,17 20,53 60,53\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(90 40 38)\" /><circle cx=\"40\" cy=\"65\" r=\"2.5\" fill=\"#dc2626\" /></svg>"
+        },
+        {
+          "kode": "B",
+          "teks": "Gambar B",
+          "gambar_svg": "<svg viewBox=\"0 0 80 85\" width=\"70\" height=\"75\"><rect x=\"2\" y=\"2\" width=\"76\" height=\"81\" rx=\"6\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"40,17 20,53 60,53\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(90 40 38)\" /><circle cx=\"36\" cy=\"65\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"44\" cy=\"65\" r=\"2.5\" fill=\"#dc2626\" /></svg>"
+        },
+        {
+          "kode": "C",
+          "teks": "Gambar C",
+          "gambar_svg": "<svg viewBox=\"0 0 80 85\" width=\"70\" height=\"75\"><rect x=\"2\" y=\"2\" width=\"76\" height=\"81\" rx=\"6\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"40,17 20,53 60,53\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(0 40 38)\" /><circle cx=\"36\" cy=\"65\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"44\" cy=\"65\" r=\"2.5\" fill=\"#dc2626\" /></svg>"
+        },
+        {
+          "kode": "D",
+          "teks": "Gambar D",
+          "gambar_svg": "<svg viewBox=\"0 0 80 85\" width=\"70\" height=\"75\"><rect x=\"2\" y=\"2\" width=\"76\" height=\"81\" rx=\"6\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"40,17 20,53 60,53\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(90 40 38)\" /><circle cx=\"36\" cy=\"65\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"44\" cy=\"65\" r=\"2.5\" fill=\"#dc2626\" /></svg>"
+        },
+        {
+          "kode": "E",
+          "teks": "Gambar E",
+          "gambar_svg": "<svg viewBox=\"0 0 80 85\" width=\"70\" height=\"75\"><rect x=\"2\" y=\"2\" width=\"76\" height=\"81\" rx=\"6\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"40\" cy=\"38\" r=\"18\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"2\" /><circle cx=\"36\" cy=\"65\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"44\" cy=\"65\" r=\"2.5\" fill=\"#dc2626\" /></svg>"
+        }
+      ]
+    },
+    {
+      "id": "p02-n048",
+      "nomor": 48,
+      "kategori": "TIU",
+      "sub_materi": "Figural - Analogi Gambar",
+      "pertanyaan": "Perhatikan hubungan perubahan pada pasangan gambar pertama, lalu tentukan gambar yang tepat untuk melengkapi pasangan kedua:",
+      "gambar_svg": "\n  <svg viewBox=\"0 0 420 100\" width=\"100%\" style=\"max-width:450px\">\n    <rect x=\"8\" y=\"10\" width=\"75\" height=\"80\" rx=\"6\" fill=\"#fff\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/>\n    <circle cx=\"45\" cy=\"45\" r=\"18\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\" /><circle cx=\"45\" cy=\"72\" r=\"2.5\" fill=\"#dc2626\" />\n    <text x=\"95\" y=\"55\" font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\">→</text>\n    <rect x=\"108\" y=\"10\" width=\"75\" height=\"80\" rx=\"6\" fill=\"#fff\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/>\n    <circle cx=\"145\" cy=\"45\" r=\"18\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"2\" /><circle cx=\"141\" cy=\"72\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"149\" cy=\"72\" r=\"2.5\" fill=\"#dc2626\" />\n    <text x=\"205\" y=\"55\" font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\">::</text>\n    <rect x=\"228\" y=\"10\" width=\"75\" height=\"80\" rx=\"6\" fill=\"#fff\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/>\n    <polygon points=\"265,24 245,60 285,60\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(0 265 45)\" /><circle cx=\"265\" cy=\"72\" r=\"2.5\" fill=\"#dc2626\" />\n    <text x=\"315\" y=\"55\" font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\">→</text>\n    <rect x=\"328\" y=\"10\" width=\"75\" height=\"80\" rx=\"6\" fill=\"#f1f5f9\" stroke=\"#0f172a\" stroke-dasharray=\"4\" stroke-width=\"1.5\"/>\n    <text x=\"365.5\" y=\"56\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#dc2626\">?</text>\n  </svg>",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Gambar A",
+          "gambar_svg": "<svg viewBox=\"0 0 80 85\" width=\"70\" height=\"75\"><rect x=\"2\" y=\"2\" width=\"76\" height=\"81\" rx=\"6\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"40,17 20,53 60,53\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(90 40 38)\" /><circle cx=\"36\" cy=\"65\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"44\" cy=\"65\" r=\"2.5\" fill=\"#dc2626\" /></svg>"
+        },
+        {
+          "kode": "B",
+          "teks": "Gambar B",
+          "gambar_svg": "<svg viewBox=\"0 0 80 85\" width=\"70\" height=\"75\"><rect x=\"2\" y=\"2\" width=\"76\" height=\"81\" rx=\"6\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"40,17 20,53 60,53\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(90 40 38)\" /><circle cx=\"40\" cy=\"65\" r=\"2.5\" fill=\"#dc2626\" /></svg>"
+        },
+        {
+          "kode": "C",
+          "teks": "Gambar C",
+          "gambar_svg": "<svg viewBox=\"0 0 80 85\" width=\"70\" height=\"75\"><rect x=\"2\" y=\"2\" width=\"76\" height=\"81\" rx=\"6\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"40,17 20,53 60,53\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(0 40 38)\" /><circle cx=\"36\" cy=\"65\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"44\" cy=\"65\" r=\"2.5\" fill=\"#dc2626\" /></svg>"
+        },
+        {
+          "kode": "D",
+          "teks": "Gambar D",
+          "gambar_svg": "<svg viewBox=\"0 0 80 85\" width=\"70\" height=\"75\"><rect x=\"2\" y=\"2\" width=\"76\" height=\"81\" rx=\"6\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"40,17 20,53 60,53\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\" transform=\"rotate(90 40 38)\" /><circle cx=\"36\" cy=\"65\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"44\" cy=\"65\" r=\"2.5\" fill=\"#dc2626\" /></svg>"
+        },
+        {
+          "kode": "E",
+          "teks": "Gambar E",
+          "gambar_svg": "<svg viewBox=\"0 0 80 85\" width=\"70\" height=\"75\"><rect x=\"2\" y=\"2\" width=\"76\" height=\"81\" rx=\"6\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"40\" cy=\"38\" r=\"18\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"2\" /><circle cx=\"36\" cy=\"65\" r=\"2.5\" fill=\"#dc2626\" /><circle cx=\"44\" cy=\"65\" r=\"2.5\" fill=\"#dc2626\" /></svg>"
+        }
+      ]
+    },
+    {
+      "id": "p02-n049",
+      "nomor": 49,
+      "kategori": "TIU",
+      "sub_materi": "Penalaran Induktif",
+      "pertanyaan": "Data peserta diklat CPNS Angkatan I sampai IV mencatat tingkat kelulusan evaluasi kepemimpinan berturut-turut: 65% (Angkatan I), 72% (Angkatan II), 78% (Angkatan III), dan 84% (Angkatan IV). Peningkatan kelulusan ini terjadi seiring dengan bertambahnya alokasi durasi simulasi studi kasus interaktif pada tiap angkatan. Kesimpulan yang paling tepat adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Penambahan alokasi durasi simulasi pasti menjadi satu-satunya faktor penyebab kenaikan kelulusan peserta."
+        },
+        {
+          "kode": "B",
+          "teks": "Tingkat kelulusan peserta diklat pada Angkatan V dipastikan mencapai 90%."
+        },
+        {
+          "kode": "C",
+          "teks": "Penerapan simulasi studi kasus interaktif berpotensi meningkatkan efektivitas evaluasi kepemimpinan peserta diklat."
+        },
+        {
+          "kode": "D",
+          "teks": "Peserta diklat Angkatan I memiliki kemampuan kepemimpinan yang lebih rendah dibanding angkatan lainnya."
+        },
+        {
+          "kode": "E",
+          "teks": "Tingkat kelulusan evaluasi kepemimpinan akan selalu meningkat pada angkatan berikutnya tanpa batas."
+        }
+      ]
+    },
+    {
+      "id": "p02-n050",
+      "nomor": 50,
+      "kategori": "TIU",
+      "sub_materi": "Penalaran Induktif",
+      "pertanyaan": "Tim audit internal mengamati 10 proyek pengadaan barang dan jasa. Pada 8 proyek yang menggunakan sistem e-procurement terbaru, rata-rata efisiensi penggunaan anggaran mencapai 12%. Sementara pada 2 proyek yang masih menggunakan sistem manual, tidak ditemukan efisiensi anggaran. Generalisasi yang paling masuk akal berdasarkan data observasi tersebut adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Penggunaan sistem e-procurement terbaru cenderung berkorelasi dengan tingkat efisiensi anggaran pengadaan proyek."
+        },
+        {
+          "kode": "B",
+          "teks": "Semua proyek pengadaan yang menggunakan sistem manual dipastikan mengalami penyelewengan anggaran."
+        },
+        {
+          "kode": "C",
+          "teks": "Sistem e-procurement terbaru mutlak selalu menghemat anggaran sebesar 12% di seluruh instansi pemerintah."
+        },
+        {
+          "kode": "D",
+          "teks": "Proyek yang diproses secara manual tidak akan pernah dapat diselesaikan tepat waktu."
+        },
+        {
+          "kode": "E",
+          "teks": "Efisiensi anggaran proyek sebesar 12% hanya bergantung pada faktor sistem e-procurement."
+        }
+      ]
+    },
+    {
+      "id": "p02-n051",
+      "nomor": 51,
+      "kategori": "TIU",
+      "sub_materi": "Penalaran Induktif",
+      "pertanyaan": "Catatan harian Pos Pelayanan Publik menunjukkan jumlah aduan masyarakat terkait kelambatan pembuatan izin usaha: Senin 40 aduan, Selasa 32 aduan, Rabu 25 aduan, dan Kamis 18 aduan. Pada rentang hari yang sama, dilakukan penambahan loket pelayanan dari 2 loket menjadi 4 loket. Kesimpulan induktif yang paling kuat adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Jumlah aduan masyarakat pada hari Jumat pasti berkurang menjadi 0 aduan."
+        },
+        {
+          "kode": "B",
+          "teks": "Penambahan loket pelayanan secara mutlak menghilangkan seluruh keluhan kelambatan izin."
+        },
+        {
+          "kode": "C",
+          "teks": "Jumlah aduan kelambatan perizinan tidak mungkin mengalami peningkatan kembali pada masa mendatang."
+        },
+        {
+          "kode": "D",
+          "teks": "Penambahan loket pelayanan berindikasi membantu menurunkan jumlah aduan kelambatan izin usaha secara bertahap."
+        },
+        {
+          "kode": "E",
+          "teks": "Petugas loket pada hari Senin kurang berkompeten dibanding petugas loket pada hari Kamis."
+        }
+      ]
+    },
+    {
+      "id": "p02-n052",
+      "nomor": 52,
+      "kategori": "TIU",
+      "sub_materi": "Silogisme",
+      "pertanyaan": "Semua PNS di Kementerian X yang lulus ujian sertifikasi wajib mengikuti pelatihan manajemen risiko. Sebagian PNS yang mengikuti pelatihan manajemen risiko ditugaskan ke luar daerah. Kesimpulan yang paling tepat adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Semua PNS di Kementerian X ditugaskan ke luar daerah."
+        },
+        {
+          "kode": "B",
+          "teks": "Sebagian PNS di Kementerian X yang lulus ujian sertifikasi mungkin ditugaskan ke luar daerah."
+        },
+        {
+          "kode": "C",
+          "teks": "Semua PNS yang ditugaskan ke luar daerah pasti telah lulus ujian sertifikasi."
+        },
+        {
+          "kode": "D",
+          "teks": "Tidak ada PNS di Kementerian X yang lulus ujian sertifikasi ditugaskan ke luar daerah."
+        },
+        {
+          "kode": "E",
+          "teks": "Semua PNS yang mengikuti pelatihan manajemen risiko dipastikan lulus ujian sertifikasi."
+        }
+      ]
+    },
+    {
+      "id": "p02-n053",
+      "nomor": 53,
+      "kategori": "TIU",
+      "sub_materi": "Silogisme",
+      "pertanyaan": "Jika instansi mengimplementasikan digitalisasi arsip, maka ruang penyimpanan fisik menjadi efisien. Jika ruang penyimpanan fisik efisien, maka biaya operasional gedung dapat ditekan. Saat ini, biaya operasional gedung di Kementerian Y tidak dapat ditekan. Kesimpulan yang valid adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Ruang penyimpanan fisik di Kementerian Y sudah efisien."
+        },
+        {
+          "kode": "B",
+          "teks": "Kementerian Y telah berhasil mengimplementasikan digitalisasi arsip."
+        },
+        {
+          "kode": "C",
+          "teks": "Digitalisasi arsip tidak memiliki kaitan dengan biaya operasional gedung."
+        },
+        {
+          "kode": "D",
+          "teks": "Kementerian Y memilih untuk menaikkan anggaran operasional gedung."
+        },
+        {
+          "kode": "E",
+          "teks": "Kementerian Y tidak atau belum mengimplementasikan digitalisasi arsip."
+        }
+      ]
+    },
+    {
+      "id": "p02-n054",
+      "nomor": 54,
+      "kategori": "TIU",
+      "sub_materi": "Silogisme",
+      "pertanyaan": "Semua aparatur sipil negara yang berprestasi menerima penghargaan dari menteri. Sebagian penerima penghargaan dari menteri mendapat beasiswa studi lanjut. Pak Danu adalah seorang aparatur sipil negara yang berprestasi. Kesimpulan yang paling tepat adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Pak Danu dipastikan mendapat beasiswa studi lanjut dari menteri."
+        },
+        {
+          "kode": "B",
+          "teks": "Pak Danu menerima penghargaan dari menteri, namun belum tentu mendapat beasiswa studi lanjut."
+        },
+        {
+          "kode": "C",
+          "teks": "Pak Danu tidak menerima penghargaan dari menteri."
+        },
+        {
+          "kode": "D",
+          "teks": "Pak Danu tidak memenuhi syarat untuk mengajukan beasiswa studi lanjut."
+        },
+        {
+          "kode": "E",
+          "teks": "Semua ASN yang mendapat beasiswa studi lanjut pasti berprestasi seperti Pak Danu."
+        }
+      ]
+    },
+    {
+      "id": "p02-n055",
+      "nomor": 55,
+      "kategori": "TIU",
+      "sub_materi": "Penalaran Analitis",
+      "pertanyaan": "Lima orang pemohon paspor (Ahmad, Budi, Cici, Dedi, dan Erna) mengantre di loket imigrasi.\n- Ahmad dilayani sebelum Budi.\n- Cici dilayani tepat setelah Erna.\n- Dedi dilayani sebelum Ahmad, namun setelah Cici.\nUrutan pelayanan paspor dari yang paling pertama hingga yang terakhir adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Erna, Cici, Dedi, Ahmad, Budi"
+        },
+        {
+          "kode": "B",
+          "teks": "Cici, Erna, Dedi, Ahmad, Budi"
+        },
+        {
+          "kode": "C",
+          "teks": "Ahmad, Budi, Dedi, Erna, Cici"
+        },
+        {
+          "kode": "D",
+          "teks": "Dedi, Erna, Cici, Ahmad, Budi"
+        },
+        {
+          "kode": "E",
+          "teks": "Erna, Cici, Ahmad, Dedi, Budi"
+        }
+      ]
+    },
+    {
+      "id": "p02-n056",
+      "nomor": 56,
+      "kategori": "TIU",
+      "sub_materi": "Penalaran Analitis",
+      "pertanyaan": "Enam pegawai (P, Q, R, S, T, U) dijadwalkan piket malam dari Senin sampai Sabtu, masing-masing satu hari satu orang.\n- P piket pada hari Rabu.\n- U piket pada hari Sabtu.\n- R piket tepat sehari sebelum S, dan keduanya piket sebelum P.\n- Q piket setelah T.\nSiapakah yang bertugas piket pada hari Senin?",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "P"
+        },
+        {
+          "kode": "B",
+          "teks": "Q"
+        },
+        {
+          "kode": "C",
+          "teks": "S"
+        },
+        {
+          "kode": "D",
+          "teks": "R"
+        },
+        {
+          "kode": "E",
+          "teks": "T"
+        }
+      ]
+    },
+    {
+      "id": "p02-n057",
+      "nomor": 57,
+      "kategori": "TIU",
+      "sub_materi": "Penalaran Analitis",
+      "pertanyaan": "Lima staf (Fajar, Gita, Hadi, Indah, dan Joko) akan ditempatkan di dua ruangan kerja: Ruang A (kapasitas 3 orang) dan Ruang B (kapasitas 2 orang). Syarat penempatan:\n- Gita dan Indah harus ditempatkan di ruangan yang sama.\n- Jika Fajar ditempatkan di Ruang A, maka Hadi harus ditempatkan di Ruang B.\n- Joko ditempatkan di Ruang B.\nJika Fajar ditempatkan di Ruang A, siapakah dua staf yang berada di Ruang B?",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Fajar dan Gita"
+        },
+        {
+          "kode": "B",
+          "teks": "Gita dan Indah"
+        },
+        {
+          "kode": "C",
+          "teks": "Hadi dan Joko"
+        },
+        {
+          "kode": "D",
+          "teks": "Fajar dan Indah"
+        },
+        {
+          "kode": "E",
+          "teks": "Gita dan Joko"
+        }
+      ]
+    },
+    {
+      "id": "p02-n058",
+      "nomor": 58,
+      "kategori": "TIU",
+      "sub_materi": "Penalaran Induktif",
+      "pertanyaan": "Sebuah instansi pemerintah mencatat evaluasi tingkat kepuasan masyarakat terhadap layanan publik digital selama empat triwulan berturut-turut: Triwulan I sebesar 65%, Triwulan II 72%, Triwulan III 79%, dan Triwulan IV 85%. Pada periode tersebut, instansi melakukan pembaruan antarmuka dan penambahan fitur secara bertahap. Kesimpulan induktif manakah yang paling kuat dan berpeluang paling besar benar berdasarkan data tersebut?",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Pembaruan antarmuka pasti membuat tingkat kepuasan masyarakat mencapai 100% pada triwulan berikutnya."
+        },
+        {
+          "kode": "B",
+          "teks": "Hanya pembaruan fitur yang menjadi satu-satunya penyebab peningkatan kepuasan masyarakat."
+        },
+        {
+          "kode": "C",
+          "teks": "Tingkat kepuasan masyarakat terhadap layanan publik digital cenderung mengalami peningkatan dalam empat triwulan terakhir."
+        },
+        {
+          "kode": "D",
+          "teks": "Tingkat kepuasan masyarakat akan selalu naik tanpa batas pada periode-periode selanjutnya."
+        },
+        {
+          "kode": "E",
+          "teks": "Layanan publik digital di instansi lain dipastikan akan mengalami peningkatan kepuasan yang sama."
+        }
+      ]
+    },
+    {
+      "id": "p02-n059",
+      "nomor": 59,
+      "kategori": "TIU",
+      "sub_materi": "Silogisme",
+      "pertanyaan": "Semua pegawai negeri yang bertugas di daerah 3T (Terdepan, Terluar, Tertinggal) menerima insentif khusus dan fasilitas tempat tinggal.\nBeberapa pegawai negeri di Kementerian X bertugas di daerah 3T.\n\nKesimpulan yang paling tepat adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Semua pegawai negeri di Kementerian X menerima insentif khusus dan fasilitas tempat tinggal."
+        },
+        {
+          "kode": "B",
+          "teks": "Beberapa pegawai negeri di Kementerian X menerima insentif khusus dan fasilitas tempat tinggal."
+        },
+        {
+          "kode": "C",
+          "teks": "Pegawai negeri yang tidak bertugas di daerah 3T tidak menerima insentif khusus maupun fasilitas tempat tinggal."
+        },
+        {
+          "kode": "D",
+          "teks": "Semua pegawai yang menerima insentif khusus adalah pegawai negeri di Kementerian X."
+        },
+        {
+          "kode": "E",
+          "teks": "Tidak ada pegawai negeri di Kementerian X yang menerima fasilitas tempat tinggal."
+        }
+      ]
+    },
+    {
+      "id": "p02-n060",
+      "nomor": 60,
+      "kategori": "TIU",
+      "sub_materi": "Penalaran Analitis",
+      "pertanyaan": "Lima calon pejabat fungsional (Arik, Bima, Candra, Dodi, Eko) mengikuti ujian wawancara satu per satu dengan aturan berikut:\n1. Dodi diwawancarai pada urutan kedua.\n2. Eko diwawancarai pada urutan terakhir (kelima).\n3. Bima diwawancarai tepat setelah Arik.\n4. Candra diwawancarai sebelum Arik.\n\nUrutan wawancara dari pertama hingga kelima yang memenuhi semua aturan tersebut adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Candra, Dodi, Arik, Bima, Eko"
+        },
+        {
+          "kode": "B",
+          "teks": "Arik, Dodi, Bima, Candra, Eko"
+        },
+        {
+          "kode": "C",
+          "teks": "Candra, Dodi, Bima, Arik, Eko"
+        },
+        {
+          "kode": "D",
+          "teks": "Dodi, Candra, Arik, Bima, Eko"
+        },
+        {
+          "kode": "E",
+          "teks": "Candra, Arik, Dodi, Bima, Eko"
+        }
+      ]
+    },
+    {
+      "id": "p02-n061",
+      "nomor": 61,
+      "kategori": "TIU",
+      "sub_materi": "Penalaran Induktif",
+      "pertanyaan": "Tim audit internal mencatat tingkat efisiensi penggunaan anggaran operasional pada lima unit kerja setelah menerapkan sistem persetujuan digital secara bertahap:\n- Unit A: penghematan 10%\n- Unit B: penghematan 14%\n- Unit C: penghematan 18%\n- Unit D: penghematan 22%\n- Unit E: penghematan 25%\n\nGeneralisasi paling tepat dan berpeluang paling besar benar berdasarkan observasi tersebut adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Sistem persetujuan digital pasti menghemat anggaran operasional hingga 100% di semua unit."
+        },
+        {
+          "kode": "B",
+          "teks": "Hanya sistem persetujuan digital yang mampu menekan pengeluaran operasional instansi."
+        },
+        {
+          "kode": "C",
+          "teks": "Unit F yang akan menerapkan sistem ini dipastikan menghemat anggaran tepat sebesar 30%."
+        },
+        {
+          "kode": "D",
+          "teks": "Seluruh instansi pemerintah selalu berhasil menghemat anggaran jika menerapkan sistem digital."
+        },
+        {
+          "kode": "E",
+          "teks": "Penerapan sistem persetujuan digital berpotensi mendukung peningkatan efisiensi anggaran operasional."
+        }
+      ]
+    },
+    {
+      "id": "p02-n062",
+      "nomor": 62,
+      "kategori": "TIU",
+      "sub_materi": "Silogisme",
+      "pertanyaan": "Jika seorang PNS meraih predikat kinerja 'Sangat Baik' selama dua tahun berturut-turut, maka ia berhak mengajukan kenaikan pangkat pilihan atau mengikuti seleksi beasiswa pendidikan.\nPak Rahmat adalah PNS yang meraih predikat kinerja 'Sangat Baik' dua tahun berturut-turut, namun ia tidak dapat mengikuti seleksi beasiswa pendidikan karena telah melewati batas usia maksimal.\n\nKesimpulan yang paling tepat adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Pak Rahmat pasti tidak berhak mengajukan kenaikan pangkat pilihan."
+        },
+        {
+          "kode": "B",
+          "teks": "Pak Rahmat tidak memenuhi kualifikasi predikat kinerja 'Sangat Baik'."
+        },
+        {
+          "kode": "C",
+          "teks": "Pak Rahmat tidak dapat mengajukan kenaikan pangkat pilihan maupun seleksi beasiswa."
+        },
+        {
+          "kode": "D",
+          "teks": "Pak Rahmat berhak mengajukan kenaikan pangkat pilihan."
+        },
+        {
+          "kode": "E",
+          "teks": "Semua PNS yang tidak mengikuti seleksi beasiswa tidak meraih predikat kinerja 'Sangat Baik'."
+        }
+      ]
+    },
+    {
+      "id": "p02-n063",
+      "nomor": 63,
+      "kategori": "TIU",
+      "sub_materi": "Penalaran Analitis",
+      "pertanyaan": "Enam pegawai (Fahri, Gita, Hendra, Indah, Joko, Kiki) akan ditempatkan pada tiga ruangan kerja berurutan (Ruang 101, Ruang 102, Ruang 103). Setiap ruangan wajib diisi oleh tepat dua orang pegawai dengan ketentuan:\n1. Hendra berada di Ruang 101 bersama Indah.\n2. Fahri tidak boleh ditempatkan di ruangan yang sama dengan Gita.\n3. Joko tidak ditempatkan di Ruang 103.\n\nSiapakah yang pasti ditempatkan di Ruang 103 bersama Kiki?",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Hendra"
+        },
+        {
+          "kode": "B",
+          "teks": "Indah"
+        },
+        {
+          "kode": "C",
+          "teks": "Joko"
+        },
+        {
+          "kode": "D",
+          "teks": "Fahri atau Gita"
+        },
+        {
+          "kode": "E",
+          "teks": "Gita dan Joko"
+        }
+      ]
+    },
+    {
+      "id": "p02-n064",
+      "nomor": 64,
+      "kategori": "TIU",
+      "sub_materi": "Penalaran Induktif",
+      "pertanyaan": "Data pemantauan jumlah keterlambatan pegawai pada Unit X selama lima bulan berturut-turut setelah dilakukannya penerapan jam kerja fleksibel (flexitime) adalah sebagai berikut:\n- Bulan 1: 50 kasus keterlambatan\n- Bulan 2: 41 kasus keterlambatan\n- Bulan 3: 33 kasus keterlambatan\n- Bulan 4: 26 kasus keterlambatan\n- Bulan 5: 18 kasus keterlambatan\n\nKesimpulan induktif manakah yang paling logis dan sahih?",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Kebijakan flexitime dipastikan menghilangkan 100% keterlambatan pegawai pada bulan ke-7."
+        },
+        {
+          "kode": "B",
+          "teks": "Penerapan flexitime merupakan faktor tunggal yang menyebabkan penurunan keterlambatan pegawai."
+        },
+        {
+          "kode": "C",
+          "teks": "Tingkat keterlambatan pegawai cenderung mengalami penurunan berturut-turut selama lima bulan penerapan flexitime."
+        },
+        {
+          "kode": "D",
+          "teks": "Semua unit kerja yang menerapkan flexitime pasti terbebas dari masalah keterlambatan."
+        },
+        {
+          "kode": "E",
+          "teks": "Tingkat keterlambatan pegawai pada bulan ke-6 pasti berjumlah tepat 10 kasus."
+        }
+      ]
+    },
+    {
+      "id": "p02-n065",
+      "nomor": 65,
+      "kategori": "TIU",
+      "sub_materi": "Silogisme",
+      "pertanyaan": "Semua analis kebijakan yang profesional memiliki pemahaman analisis data yang mendalam.\nSebagian fasilitator diklat adalah analis kebijakan yang profesional.\n\nKesimpulan yang tepat adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Semua fasilitator diklat memiliki pemahaman analisis data yang mendalam."
+        },
+        {
+          "kode": "B",
+          "teks": "Semua orang yang memiliki pemahaman analisis data yang mendalam adalah fasilitator diklat."
+        },
+        {
+          "kode": "C",
+          "teks": "Sebagian analis kebijakan yang profesional tidak memiliki pemahaman analisis data yang mendalam."
+        },
+        {
+          "kode": "D",
+          "teks": "Tidak ada fasilitator diklat yang memiliki pemahaman analisis data yang mendalam."
+        },
+        {
+          "kode": "E",
+          "teks": "Sebagian fasilitator diklat memiliki pemahaman analisis data yang mendalam."
+        }
+      ]
+    },
+    {
+      "id": "p02-n066",
+      "nomor": 66,
+      "kategori": "TKP",
+      "sub_materi": "Pelayanan Publik",
+      "pertanyaan": "Ketika Anda sedang bertugas di loket pelayanan terpadu, tiba-tiba terjadi gangguan jaringan internet pusat yang menyebabkan sistem antrean elektronik dan verifikasi berkas mati total. Antrean warga sudah sangat panjang dan beberapa warga mulai tampak tidak sabar serta marah-marah. Apa yang akan Anda lakukan?",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Meminta warga untuk pulang dan datang kembali esok hari sampai jaringan internet pulih sepenuhnya."
+        },
+        {
+          "kode": "B",
+          "teks": "Menjelaskan situasi secara sopan dan ramah, lalu berinisiatif mencatat berkas secara manual dan memberi opsi solusi alternatif agar berkas dapat diproses sementara tanpa melanggar SOP."
+        },
+        {
+          "kode": "C",
+          "teks": "Menutup loket sementara waktu dan menunggu sampai tim IT menyelesaikan perbaikan jaringan internet."
+        },
+        {
+          "kode": "D",
+          "teks": "Menghubungi atasan dan menyerahkan penanganan kemarahan warga sepenuhnya kepada atasan."
+        },
+        {
+          "kode": "E",
+          "teks": "Mencoba menenangkan warga dan meminta mereka terus menunggu di ruang tunggu dengan sabar hingga sistem kembali normal."
+        }
+      ]
+    },
+    {
+      "id": "p02-n067",
+      "nomor": 67,
+      "kategori": "TKP",
+      "sub_materi": "Pelayanan Publik",
+      "pertanyaan": "Seorang warga lansia datang ke kantor Anda untuk mengurus dokumen kependudukan. Namun, ia tidak membawa salah satu syarat administrasi yang diwajibkan karena kurang memahami informasi online. Ia mendesak agar dokumennya tetap diselesaikan hari itu juga karena rumahnya sangat jauh. Tindakan Anda adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Menolak berkas tersebut dengan tegas sesuai aturan yang berlaku agar tidak menciptakan preseden buruk."
+        },
+        {
+          "kode": "B",
+          "teks": "Menyambut warga tersebut dengan ramah, mendengarkan kendalanya, membantu memverifikasi opsi dokumen pengganti jika ada, serta membantunya menghubungi keluarga untuk mengirimkan dokumen yang kurang secara digital agar tetap dapat diproses hari ini."
+        },
+        {
+          "kode": "C",
+          "teks": "Membuatkan pengecualian khusus tanpa memeriksa kelengkapan berkas karena merasa kasihan dengan usianya."
+        },
+        {
+          "kode": "D",
+          "teks": "Menjelaskan aturan secara sopan dan menyarankannya untuk melengkapi syarat tersebut esok hari."
+        },
+        {
+          "kode": "E",
+          "teks": "Melaporkan kejadian ini kepada atasan untuk meminta pertimbangan apakah boleh diproses atau tidak."
+        }
+      ]
+    },
+    {
+      "id": "p02-n068",
+      "nomor": 68,
+      "kategori": "TKP",
+      "sub_materi": "Pelayanan Publik",
+      "pertanyaan": "Seorang masyarakat pengguna layanan datang ke meja Anda dengan nada bicara tinggi, marah-marah karena dokumen izin usaha yang diproses minggu lalu salah cetak oleh petugas shift sebelumnya. Respons terbaik Anda adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Mendengarkan keluhannya dengan empati, meminta maaf atas ketidaknyamanan yang dialami atas nama instansi, serta segera memperbaiki dokumen tersebut saat itu juga secara prioritasi."
+        },
+        {
+          "kode": "B",
+          "teks": "Menjelaskan bahwa kesalahan tersebut bukan dilakukan oleh Anda melainkan oleh rekan kerja shift sebelumnya."
+        },
+        {
+          "kode": "C",
+          "teks": "Meminta warga tersebut untuk tenang terlebih dahulu dan berbicara dengan sopan jika ingin dibantu."
+        },
+        {
+          "kode": "D",
+          "teks": "Segera memproses perbaikan dokumen tanpa perlu menanggapi kemarahannya."
+        },
+        {
+          "kode": "E",
+          "teks": "Memanggil petugas yang bersangkutan agar menyelesaikan sendiri masalah perbaikan dokumen warga tersebut."
+        }
+      ]
+    },
+    {
+      "id": "p02-n069",
+      "nomor": 69,
+      "kategori": "TKP",
+      "sub_materi": "Jejaring Kerja",
+      "pertanyaan": "Instansi Anda ditunjuk sebagai koordinator dalam proyek lintas instansi dengan tenggat waktu yang sangat ketat. Namun, tim dari instansi mitra memiliki budaya kerja dan komunikasi yang berbeda sehingga sering terjadi miskomunikasi dan kelambatan progres. Sebagai anggota tim, sikap Anda adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Bekerja secara independen fokus pada bagian tugas sendiri agar target pribadi selesai tepat waktu."
+        },
+        {
+          "kode": "B",
+          "teks": "Mengajukan inisiatif dialog terbuka untuk menyelaraskan alur komunikasi, berbagi keahlian, dan menyepakati sarana kolaborasi digital demi mencapai target bersama."
+        },
+        {
+          "kode": "C",
+          "teks": "Melaporkan lambatnya kinerja tim mitra kepada atasan agar instansi mereka ditegur."
+        },
+        {
+          "kode": "D",
+          "teks": "Mengikuti gaya kerja tim mitra agar tidak terjadi konflik internal."
+        },
+        {
+          "kode": "E",
+          "teks": "Aktif membangun komunikasi personal dan rutin berkoordinasi untuk memantau perkembangan tugas antar-tim."
+        }
+      ]
+    },
+    {
+      "id": "p02-n070",
+      "nomor": 70,
+      "kategori": "TKP",
+      "sub_materi": "Jejaring Kerja",
+      "pertanyaan": "Unit kerja lain di kantor Anda sedang mengalami kesulitan teknis dalam menyusun laporan keuangan berbasis aplikasi baru, padahal Anda telah menguasai aplikasi tersebut. Di saat yang sama, Anda juga memiliki beban kerja rutin. Tindakan Anda adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Menolak membantu secara halus karena fokus pada pekerjaan rutin sendiri."
+        },
+        {
+          "kode": "B",
+          "teks": "Membantu mengerjakan seluruh laporan unit kerja lain tersebut hingga selesai setelah tugas sendiri rampung."
+        },
+        {
+          "kode": "C",
+          "teks": "Menyediakan waktu khusus untuk berbagi pengetahuan dan memberikan panduan teknis ringkas kepada mereka agar mereka bisa mandiri."
+        },
+        {
+          "kode": "D",
+          "teks": "Menyarankan unit tersebut untuk meminta bantuan kepada bagian IT kantor."
+        },
+        {
+          "kode": "E",
+          "teks": "Memberikan modul tutorial yang Anda miliki kepada mereka tanpa mendampingi secara langsung."
+        }
+      ]
+    },
+    {
+      "id": "p02-n071",
+      "nomor": 71,
+      "kategori": "TKP",
+      "sub_materi": "Sosial Budaya",
+      "pertanyaan": "Anda baru saja dipindahtugaskan ke daerah terpencil yang memiliki norma, bahasa, dan kearifan lokal yang belum pernah Anda ketahui sebelumnya. Masyarakat setempat cenderung tertutup terhadap program sosialisasi kesehatan dari pemerintah yang Anda usung. Bagaimana Anda menyikapi hal ini?",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Tetap melaksanakan sosialisasi sesuai standar operasional baku dari pusat tanpa mengubah pendekatan."
+        },
+        {
+          "kode": "B",
+          "teks": "Mempelajari bahasa dan adat setempat, serta merangkul tokoh masyarakat lokal untuk berdiskusi agar sosialisasi disampaikan dengan pendekatan yang menghormati budaya setempat."
+        },
+        {
+          "kode": "C",
+          "teks": "Meminta bantuan kepolisian lokal untuk mendampingi agar masyarakat mau mendengarkan program pemerintah."
+        },
+        {
+          "kode": "D",
+          "teks": "Berusaha menyesuaikan diri secara bertahap sambil tetap mengamati situasi masyarakat sekitar."
+        },
+        {
+          "kode": "E",
+          "teks": "Mengadakan pertemuan santai dengan pemuda desa untuk menyampaikan program kesehatan secara informal."
+        }
+      ]
+    },
+    {
+      "id": "p02-n072",
+      "nomor": 72,
+      "kategori": "TKP",
+      "sub_materi": "Sosial Budaya",
+      "pertanyaan": "Dalam sebuah rapat penetapan panitia kegiatan kantor, terjadi perbedaan pendapat yang tajam karena beberapa rekan kerja membuat lelucon yang menyindir latar belakang suku salah seorang anggota tim. Suasana menjadi tidak kondusif. Sikap Anda adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Diam saja karena tidak ingin terlibat dalam pertengkaran rekan kerja."
+        },
+        {
+          "kode": "B",
+          "teks": "Mengalihkan pembicaraan rapat ke topik agenda kerja utama tanpa menegur lelucon tersebut."
+        },
+        {
+          "kode": "C",
+          "teks": "Menegur rekan yang membuat lelucon secara sopan namun tegas bahwa hal tersebut tidak menghargai keberagaman, lalu mengingatkan kembali tujuan bersama rapat."
+        },
+        {
+          "kode": "D",
+          "teks": "Membela anggota tim yang disindir dengan melontarkan sindiran balasan kepada pembuat lelucon."
+        },
+        {
+          "kode": "E",
+          "teks": "Mencoba menenangkan iklim rapat dan mengajak semua anggota untuk saling menghormati latar belakang masing-masing."
+        }
+      ]
+    },
+    {
+      "id": "p02-n073",
+      "nomor": 73,
+      "kategori": "TKP",
+      "sub_materi": "Profesionalisme",
+      "pertanyaan": "Hari ini merupakan batas akhir pengunggahan laporan kinerja tahunan instansi yang menjadi tanggung jawab utama Anda. Namun, sejak pagi Anda menerima kabar bahwa salah satu anggota keluarga terdekat Anda sakit. Di saat yang sama, berkas laporan masih membutuhkan verifikasi akhir. Sikap Anda adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Izin tidak masuk kerja sepenuhnya dan menyerahkan berkas yang belum selesai begitu saja kepada rekan kerja."
+        },
+        {
+          "kode": "B",
+          "teks": "Menuntaskan verifikasi dan pengunggahan laporan secara terstruktur dan cepat, baru kemudian mengajukan izin resmi untuk mendampingi keluarga."
+        },
+        {
+          "kode": "C",
+          "teks": "Mengerjakan laporan seadanya agar cepat selesai lalu segera pergi menemui keluarga."
+        },
+        {
+          "kode": "D",
+          "teks": "Berkoordinasi dengan rekan kerja terpercaya, memberikan arahan rinci terkait verifikasi laporan agar diproses, sambil memantau secara online saat mendampingi keluarga."
+        },
+        {
+          "kode": "E",
+          "teks": "Meminta penundaan batas waktu pengunggahan laporan kepada pimpinan demi alasan kemanusiaan."
+        }
+      ]
+    },
+    {
+      "id": "p02-n074",
+      "nomor": 74,
+      "kategori": "TKP",
+      "sub_materi": "Profesionalisme",
+      "pertanyaan": "Pimpinan memberikan tambahan tugas mendadak yang memiliki tingkat kesulitan tinggi dan tenggat waktu berhimpitan dengan tugas rutin Anda. Anda merasa beban kerja saat ini sudah sangat membendung. Bagaimana tindakan Anda?",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Menerima tugas tersebut, lalu menyusun skala prioritas, mengorganisasi alokasi waktu, serta fokus menuntaskan seluruh target sesuai standar kualitas yang diharapkan."
+        },
+        {
+          "kode": "B",
+          "teks": "Menolak tugas tambahan tersebut secara langsung karena beban kerja yang ada sudah maksimal."
+        },
+        {
+          "kode": "C",
+          "teks": "Menerima tugas tersebut namun mengeluh di media sosial tentang tumpukan pekerjaan kantor."
+        },
+        {
+          "kode": "D",
+          "teks": "Menerima tugas tersebut dan mencoba membagikannya kepada rekan kerja lain tanpa seizin atasan."
+        },
+        {
+          "kode": "E",
+          "teks": "Berdiskusi dengan pimpinan untuk memetakan ulang prioritas tugas rutin yang bisa digeser agar tugas baru berfokus maksimal."
+        }
+      ]
+    },
+    {
+      "id": "p02-n075",
+      "nomor": 75,
+      "kategori": "TKP",
+      "sub_materi": "Profesionalisme",
+      "pertanyaan": "Beberapa menit sebelum Anda melakukan presentasi hasil evaluasi di depan dewan direksi/pimpinan tinggi, Anda menyadari terdapat kesalahan analisis data numerik pada slide utama akibat kelalaian Anda semalam. Apa yang akan Anda lakukan?",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Melanjutkan presentasi sesuai materi slide dan berharap pimpinan tidak menyadari kesalahan angka tersebut."
+        },
+        {
+          "kode": "B",
+          "teks": "Mengakui kesalahan tersebut di awal/saat bagian slide terkait, menyampaikan koreksi data yang akurat, serta bertanggung jawab penuh atas kekeliruan tersebut."
+        },
+        {
+          "kode": "C",
+          "teks": "Menyalahkan staf bawahan yang membantu menyiapkan bahan pengolahan data awal."
+        },
+        {
+          "kode": "D",
+          "teks": "Membawa catatan koreksi manual dan mengklarifikasi data yang benar saat mempresentasikan slide tersebut secara tenang."
+        },
+        {
+          "kode": "E",
+          "teks": "Meminta izin menunda presentasi beberapa jam untuk memperbaiki seluruh dokumen slide."
+        }
+      ]
+    },
+    {
+      "id": "p02-n076",
+      "nomor": 76,
+      "kategori": "TKP",
+      "sub_materi": "Anti Radikalisme",
+      "pertanyaan": "Dalam grup obrolan WhatsApp internal kantor, salah seorang rekan kerja rutin membagikan tautan berita berisi ujaran kebencian, naskah provokatif berbau intoleransi terhadap kelompok agama lain, dan ajakan untuk menolak kebijakan pemerintah secara mufakat jahat. Respons Anda adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Keluar dari grup obrolan kantor agar pikiran Anda tidak terpengaruh oleh konten tersebut."
+        },
+        {
+          "kode": "B",
+          "teks": "Mendiamkan pesan tersebut demi menjaga kedamaian dan tidak memicu pertengkaran di grup."
+        },
+        {
+          "kode": "C",
+          "teks": "Melakukan tabayyun/klarifikasi berbasis fakta secara santun di grup, mengingatkan etika berkomunikasi ASN, serta melaporkan indikasinya kepada pengelola kepegawaian jika terus berulang."
+        },
+        {
+          "kode": "D",
+          "teks": "Membalas pesan tersebut dengan amarah dan memaki rekan kerja yang menyebarkannya."
+        },
+        {
+          "kode": "E",
+          "teks": "Menghubungi rekan tersebut secara pribadi (japri) untuk menanyakan alasannya menyebarkan konten provokatif."
+        }
+      ]
+    },
+    {
+      "id": "p02-n077",
+      "nomor": 77,
+      "kategori": "TKP",
+      "sub_materi": "Anti Radikalisme",
+      "pertanyaan": "Anda mengamati seorang rekan kerja satu unit yang belakangan ini mengalami perubahan sikap secara drastis. Ia menjadi sangat eksklusif, sering mengafirkan rekan lain yang berbeda pandangan, dan kedapatan mengunggah simbol-simbol organisasi terlarang yang mengusung paham radikal di media sosialnya. Langkah yang paling tepat adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Melaporkan bukti indikasi tersebut kepada atasan langsung atau unit kepegawaian/keamanan instansi sesuai prosedur untuk ditindaklanjuti secara berwenang."
+        },
+        {
+          "kode": "B",
+          "teks": "Mengajaknya berdiskusi secara damai dari hati ke hati untuk memahami alur pikirnya dan mengarahkannya kembali pada semangat kebangsaan."
+        },
+        {
+          "kode": "C",
+          "teks": "Menjauhi dan mengajak semua rekan kerja satu divisi untuk mengucilkannya dari pergaulan kantor."
+        },
+        {
+          "kode": "D",
+          "teks": "Melaporkan yang bersangkutan secara langsung ke pihak kepolisian/aparat keamanan tanpa berkoordinasi internal."
+        },
+        {
+          "kode": "E",
+          "teks": "Membiarkan hal tersebut selama yang bersangkutan tidak mengganggu kinerja operasional kantor."
+        }
+      ]
+    },
+    {
+      "id": "p02-n078",
+      "nomor": 78,
+      "kategori": "TKP",
+      "sub_materi": "Adaptasi terhadap Perkembangan Teknologi Informasi dan Komunikasi",
+      "pertanyaan": "Instansi Anda memberlakukan aplikasi sistem monitoring lapangan berbasis cloud baru yang diwajibkan untuk seluruh tim teknis. Namun, beberapa senior di tim Anda merasa kesulitan menggunakan smartphone dan enggan beralih dari pencatatan berbasis kertas. Sikap Anda adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Fokus mengoperasikan aplikasi untuk pekerjaan sendiri agar target individu Anda tercapai tepat waktu."
+        },
+        {
+          "kode": "B",
+          "teks": "Dengan antusias menguasai aplikasi baru tersebut, lalu secara sabar mendampingi dan mengajari rekan senior agar mereka paham serta mampu memanfaatkannya secara etis dan aman."
+        },
+        {
+          "kode": "C",
+          "teks": "Membantu mengisikan data aplikasi milik rekan-rekan senior setiap hari agar tugas tim selesai."
+        },
+        {
+          "kode": "D",
+          "teks": "Mengusulkan kepada pimpinan agar pegawai senior diberi kelonggaran tetap menggunakan pencatatan manual."
+        },
+        {
+          "kode": "E",
+          "teks": "Membuatkan panduan petunjuk penggunaan visual yang sederhana untuk memudahkan rekan senior mempelajari aplikasi."
+        }
+      ]
+    },
+    {
+      "id": "p02-n079",
+      "nomor": 79,
+      "kategori": "TKP",
+      "sub_materi": "Adaptasi terhadap Perkembangan Teknologi Informasi dan Komunikasi",
+      "pertanyaan": "Untuk mempercepat penyusunan draf ringkasan eksekutif, Anda berniat menggunakan perangkat Kecerdasan Buatan (Generative AI) publik. Namun, draf tersebut memuat data internal instansi yang berstatus terbatas. Tindakan Anda yang paling tepat adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Mengunggah seluruh data internal ke aplikasi AI publik agar hasil draf ringkasan cepat dan maksimal."
+        },
+        {
+          "kode": "B",
+          "teks": "Memanfaatkan AI untuk menyusun struktur kerangka tulisan, tetapi secara ketat menyamarkan/mengosongkan data sensitif internal sesuai prinsip etika keamanan data digital."
+        },
+        {
+          "kode": "C",
+          "teks": "Menolak sama sekali penggunaan teknologi AI dan mengerjakan seluruhnya secara manual."
+        },
+        {
+          "kode": "D",
+          "teks": "Menggunakan AI publik hanya jika pimpinan memberikan izin secara lisan."
+        },
+        {
+          "kode": "E",
+          "teks": "Menggunakan aplikasi AI internal yang telah tersertifikasi aman oleh instansi untuk mengolah data tersebut."
+        }
+      ]
+    },
+    {
+      "id": "p02-n080",
+      "nomor": 80,
+      "kategori": "TKP",
+      "sub_materi": "Adaptasi terhadap Perkembangan Teknologi Informasi dan Komunikasi",
+      "pertanyaan": "Instansi meluncurkan platform digital baru untuk integrasi seluruh laporan harian pegawai. Di minggu pertama penerapan, platform tersebut sering mengalami kendala teknis (lagging/error) yang membuat banyak rekan kerja frustrasi dan ingin kembali ke cara manual. Sikap Anda adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Ikut menggunakan sistem manual sementara waktu sampai platform digital benar-benar stabil."
+        },
+        {
+          "kode": "B",
+          "teks": "Tetap optimis dan giat mengeksplorasi platform, mencatat rincian bug/error yang ditemui, serta memberikan umpan balik konstruktif kepada tim IT demi perbaikan sistem."
+        },
+        {
+          "kode": "C",
+          "teks": "Menunggu panduan resmi dari atasan sebelum melanjutkan penggunaan platform digital tersebut."
+        },
+        {
+          "kode": "D",
+          "teks": "Membantu rekan-rekan untuk tetap bersabar dan mencoba mengisi laporan digital saat lalu lintas server senggang."
+        },
+        {
+          "kode": "E",
+          "teks": "Menyampaikan keluhan secara terbuka di media sosial agar tim pengembang platform segera memperbaiki kendala."
+        }
+      ]
+    },
+    {
+      "id": "p02-n081",
+      "nomor": 81,
+      "kategori": "TKP",
+      "sub_materi": "Pelayanan Publik",
+      "pertanyaan": "Saat Anda bertugas di loket pelayanan terpadu, sistem jaringan antrean digital tiba-tiba mengalami server down sehingga puluhan warga mulai gelisah dan antrean menumpuk. Apa reaksi dan tindakan Anda?",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Meminta warga untuk tetap duduk tenang dan menunggu hingga tim IT selesai memperbaiki server."
+        },
+        {
+          "kode": "B",
+          "teks": "Segera keluar menemui warga, menyampaikan permohonan maaf atas kendala teknis, serta beralih ke pencatatan manual secara proaktif dengan mendahulukan kelompok rentan."
+        },
+        {
+          "kode": "C",
+          "teks": "Melakukan pencatatan manual untuk semua warga sesuai nomor urut kedatangan sambil berkoordinasi dengan tim IT."
+        },
+        {
+          "kode": "D",
+          "teks": "Mengarahkan warga untuk kembali lagi besok hari karena sistem digital merupakan SOP utama pelayanan."
+        },
+        {
+          "kode": "E",
+          "teks": "Melaporkan kejadian kepada atasan dan menunggu petunjuk lebih lanjut di dalam ruangan loket."
+        }
+      ]
+    },
+    {
+      "id": "p02-n082",
+      "nomor": 82,
+      "kategori": "TKP",
+      "sub_materi": "Adaptasi terhadap Perkembangan Teknologi Informasi dan Komunikasi",
+      "pertanyaan": "Instansi Anda menerapkan aplikasi pelaporan berbasis cloud baru untuk tim teknis lapangan. Beberapa senior merasa kesulitan mengoperasikannya dan lebih memilih laporan fisik manual. Sikap Anda sebagai bagian dari tim adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Mempelajari aplikasi tersebut hingga mahir dan fokus mengunggah laporan pribadi agar target kinerja tepat waktu."
+        },
+        {
+          "kode": "B",
+          "teks": "Mengusulkan ke pimpinan agar penggunaan aplikasi ditunda sampai seluruh pegawai mendapatkan pelatihan resmi."
+        },
+        {
+          "kode": "C",
+          "teks": "Antusias menguasai aplikasi cloud baru tersebut, mendampingi rekan senior yang kesulitan secara sabar, serta memastikan keamanan data laporan sesuai aturan."
+        },
+        {
+          "kode": "D",
+          "teks": "Membantu membuatkan panduan ringkas penggunaan aplikasi untuk dibagikan di grup tim."
+        },
+        {
+          "kode": "E",
+          "teks": "Menerima laporan fisik dari senior dan memasukkannya ke aplikasi menggunakan akun pribadi Anda."
+        }
+      ]
+    },
+    {
+      "id": "p02-n083",
+      "nomor": 83,
+      "kategori": "TKP",
+      "sub_materi": "Sosial Budaya",
+      "pertanyaan": "Anda baru saja dipindahtugaskan ke daerah terpencil yang memiliki adat istiadat dan bahasa lokal yang sangat berbeda. Pada minggu pertama, ada tradisi lokal yang mewajibkan warga berkumpul, sementara Anda memiliki tenggat laporan kantor. Tindakan Anda adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Fokus menyelesaikan laporan kantor di kediaman Anda dan meminta izin tidak hadir melalui tokoh adat setempat."
+        },
+        {
+          "kode": "B",
+          "teks": "Menghadiri acara adat sebentar sekadar formalitas, lalu segera pulang untuk melanjutkan pekerjaan kantor."
+        },
+        {
+          "kode": "C",
+          "teks": "Menolak hadir karena menganggap tugas negara jauh lebih penting daripada kegiatan adat istiadat."
+        },
+        {
+          "kode": "D",
+          "teks": "Mengatur waktu kerja secara akurat untuk menghadiri acara adat sebagai wujud menghormati kearifan lokal, lalu menuntaskan laporan kantor hingga selesai tepat waktu."
+        },
+        {
+          "kode": "E",
+          "teks": "Ikut serta dalam acara adat hingga selesai dan mengajukan permohonan dispensasi keterlambatan laporan ke atasan."
+        }
+      ]
+    },
+    {
+      "id": "p02-n084",
+      "nomor": 84,
+      "kategori": "TKP",
+      "sub_materi": "Anti Radikalisme",
+      "pertanyaan": "Di grup komunikasi WhatsApp internal kantor, seorang rekan kerja mengunggah pesan berantai yang mendiskreditkan kelompok agama tertentu dan memuat seruan intoleran. Sikap Anda adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Melakukan tabayyun/klarifikasi secara pribadi kepada rekan tersebut, mengingatkan etika ASN dan keberagaman, serta melaporkan ke admin/atasan jika pesan provokatif berlanjut."
+        },
+        {
+          "kode": "B",
+          "teks": "Langsung menegur secara tegas di dalam grup agar anggota lain tidak terpengaruh oleh isu radikal."
+        },
+        {
+          "kode": "C",
+          "teks": "Melaporkan tangkapan layar pesan tersebut langsung kepada pimpinan atau pihak berwenang tanpa berdialog lebih dulu."
+        },
+        {
+          "kode": "D",
+          "teks": "Memilih diam dan tidak merespons agar tidak menimbulkan konflik berkepanjangan antaranggota grup."
+        },
+        {
+          "kode": "E",
+          "teks": "Meneruskan pesan tersebut ke grup lain untuk menanyakan apakah informasi itu benar atau hoaks."
+        }
+      ]
+    },
+    {
+      "id": "p02-n085",
+      "nomor": 85,
+      "kategori": "TKP",
+      "sub_materi": "Jejaring Kerja",
+      "pertanyaan": "Anda ditunjuk menjadi ketua tim dalam proyek kolaborasi lintas instansi dengan tenggat waktu yang sangat ketat. Namun, antar-anggota tim dari instansi lain memiliki perbedaan gaya kerja dan komunikasi yang memicu kesalahpahaman. Tindakan Anda...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Membagi tugas secara tegas berdasarkan job description masing-masing dan meminta mereka mengirimkan hasilnya tanpa perlu banyak rapat."
+        },
+        {
+          "kode": "B",
+          "teks": "Mengadakan sesi koordinasi awal untuk menyamakan persepsi, membangun komunikasi terbuka, menyepakati alur kerja bersama, serta memfasilitasi transparansi informasi."
+        },
+        {
+          "kode": "C",
+          "teks": "Mengambil alih sebagian besar pekerjaan vital agar target tenggat waktu tetap tercapai tepat pada waktunya."
+        },
+        {
+          "kode": "D",
+          "teks": "Mendorong tiap anggota untuk bekerja sesuai gaya masing-masing asal hasil akhirnya dikumpulkan tepat waktu."
+        },
+        {
+          "kode": "E",
+          "teks": "Melaporkan dinamika ketidakcocokan tersebut kepada pimpinan masing-masing instansi agar anggota dibina."
+        }
+      ]
+    },
+    {
+      "id": "p02-n086",
+      "nomor": 86,
+      "kategori": "TKP",
+      "sub_materi": "Profesionalisme",
+      "pertanyaan": "Hari ini adalah batas akhir penyerahan laporan evaluasi tahunan yang menjadi tanggung jawab Anda. Pada saat yang sama, Anda menerima kabar bahwa kendaraan pribadi Anda mogok di jalan saat perjalanan ke kantor. Apa yang akan Anda lakukan?",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Mengurus kendaraan terlebih dahulu ke bengkel, lalu meminta perpanjangan waktu pengumpulan laporan kepada pimpinan."
+        },
+        {
+          "kode": "B",
+          "teks": "Mencari transportasi umum/online dengan cepat menuju kantor atau memanfaatkan ruang kerja digital untuk merampungkan dan mengunggah laporan sesuai tenggat."
+        },
+        {
+          "kode": "C",
+          "teks": "Meminta bantuan rekan kerja untuk mengetik dan menyelesaikan laporan tersebut menggunakan data Anda."
+        },
+        {
+          "kode": "D",
+          "teks": "Mencari transportasi tercepat menuju kantor untuk segera menuntaskan laporan hingga tuntas."
+        },
+        {
+          "kode": "E",
+          "teks": "Fokus mengurus kendaraan hingga selesai dan tidak masuk kantor dengan memberi surat izin kendala darurat."
+        }
+      ]
+    },
+    {
+      "id": "p02-n087",
+      "nomor": 87,
+      "kategori": "TKP",
+      "sub_materi": "Pelayanan Publik",
+      "pertanyaan": "Seorang warga lansia mendatangi kantor pelayanan Anda 10 menit sebelum jam tutup layanan dengan berkas persyaratan rekomendasi bantuan sosial yang belum lengkap. Warga tersebut tampak sangat membutuhkan bantuan. Tindakan Anda adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Menolak berkas tersebut secara halus dan memintanya melengkapi kekurangan serta datang kembali besok pagi."
+        },
+        {
+          "kode": "B",
+          "teks": "Menerima dan memproses berkas seadanya agar warga merasa senang meskipun berisiko melanggar SOP administrasi."
+        },
+        {
+          "kode": "C",
+          "teks": "Menyapa dengan ramah, memeriksa berkas yang ada, membantu menjelaskan kekurangan secara mendalam, serta memberikan panduan tertulis/kontak bantuan agar besok tinggal menyerahkan sisa kekurangan."
+        },
+        {
+          "kode": "D",
+          "teks": "Tetap melayani dan melengkapi kekurangan berkasnya sendiri agar proses pembuatan rekomendasi selesai hari itu juga."
+        },
+        {
+          "kode": "E",
+          "teks": "Menyarankan warga tersebut untuk meminta bantuan petugas lain yang sedang tidak memegang layanan."
+        }
+      ]
+    },
+    {
+      "id": "p02-n088",
+      "nomor": 88,
+      "kategori": "TKP",
+      "sub_materi": "Adaptasi terhadap Perkembangan Teknologi Informasi dan Komunikasi",
+      "pertanyaan": "Pemerintah meluncurkan platform pemrosesan data berbasis Kecerdasan Buatan (AI) untuk mempercepat verifikasi laporan masyarakat. Namun platform ini memerlukan penanganan privasi data warga yang ketat. Bagaimana Anda menyikapinya?",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Memanfaatkan platform AI tersebut untuk mempercepat pekerjaan setelah memastikan seluruh identitas sensitif warga disamarkan (anonymized) sesuai regulasi etika data."
+        },
+        {
+          "kode": "B",
+          "teks": "Langsung mengunggah seluruh dokumen laporan ke platform AI agar target verifikasi tercapai dengan sangat cepat."
+        },
+        {
+          "kode": "C",
+          "teks": "Menolak mengabaikan cara manual karena menganggap pengolahan data oleh AI sangat rawan bocor."
+        },
+        {
+          "kode": "D",
+          "teks": "Mempelajari fitur-fitur AI tersebut dan meminta persetujuan tertulis pimpinan sebelum memasukkan data instansi."
+        },
+        {
+          "kode": "E",
+          "teks": "Tetap bekerja manual untuk data sensitif dan hanya menggunakan AI pada data yang bersifat umum."
+        }
+      ]
+    },
+    {
+      "id": "p02-n089",
+      "nomor": 89,
+      "kategori": "TKP",
+      "sub_materi": "Sosial Budaya",
+      "pertanyaan": "Dalam tim kerja Anda, baru saja bergabung seorang pegawai mutasi dari daerah terpencil dengan logat dan gaya bicara yang khas. Beberapa rekan sering menirukan logatnya sebagai bahan gurauan saat jam istirahat. Sikap Anda adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Ikut tertawa sekadar menjaga suasana keakraban kelompok tetapi tidak menirukan logat tersebut."
+        },
+        {
+          "kode": "B",
+          "teks": "Mengingatkan rekan-rekan secara sopan agar menghargai latar belakang budaya rekan baru, serta aktif mengajak rekan baru berdiskusi secara inklusif."
+        },
+        {
+          "kode": "C",
+          "teks": "Membela rekan baru tersebut dan menegur keras rekan-rekan di depan umum atas tindakan diskriminatif."
+        },
+        {
+          "kode": "D",
+          "teks": "Mendatangi rekan baru tersebut secara pribadi dan menghiburnya agar tidak dimasukkan ke dalam hati."
+        },
+        {
+          "kode": "E",
+          "teks": "Membicarakan hal ini kepada atasan agar dilakukan pembinaan karakter bagi pegawai kantor."
+        }
+      ]
+    },
+    {
+      "id": "p02-n090",
+      "nomor": 90,
+      "kategori": "TKP",
+      "sub_materi": "Jejaring Kerja",
+      "pertanyaan": "Divisi Anda membutuhkan data valid dari divisi lain untuk menyusun rencana strategis instansi. Namun, kepala divisi tersebut enggan memberikan data secara detail karena merasa itu ranah rahasia divisinya. Sikap Anda adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Melaporkan sikap penolakan kepala divisi tersebut kepada pimpinan tertinggi instansi agar diberi sanksi."
+        },
+        {
+          "kode": "B",
+          "teks": "Menyusun rencana strategis menggunakan estimasi data sendiri tanpa perlu melibatkan divisi lain."
+        },
+        {
+          "kode": "C",
+          "teks": "Melakukan pendekatan personal yang persuasif, menjelaskan urgensi data demi kepentingan organisasi, serta menjamin protokol keamanan data bersama."
+        },
+        {
+          "kode": "D",
+          "teks": "Mengajukan surat permohonan data resmi berjenjang sesuai dengan prosedur birokrasi baku."
+        },
+        {
+          "kode": "E",
+          "teks": "Meminta bantuan rekan setara di divisi tersebut untuk memberikan data secara informal."
+        }
+      ]
+    },
+    {
+      "id": "p02-n091",
+      "nomor": 91,
+      "kategori": "TKP",
+      "sub_materi": "Anti Radikalisme",
+      "pertanyaan": "Anda mendapati seorang staf junior yang baru masuk sering mengunggah narasi di media sosial pribadi yang menyebarkan rasa benci terhadap Pancasila dan mendukung sistem pemerintahan ekstremis. Tindakan Anda adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Mengajaknya berdiskusi secara pribadi dengan pendekatan dialogis, mengklarifikasi alasannya, menjelaskan kesepakatan bangsa dan etika ASN, serta melaporkan ke pimpinan jika tidak ada perubahan sikap."
+        },
+        {
+          "kode": "B",
+          "teks": "Mengajak rekan-rekan lain untuk memblokir akun media sosial staf junior tersebut."
+        },
+        {
+          "kode": "C",
+          "teks": "Menegur keras di media sosialnya agar diketahui publik bahwa aksinya keliru."
+        },
+        {
+          "kode": "D",
+          "teks": "Melaporkan tangkapan layar unggahan tersebut langsung kepada Unit Kerja Presiden/Kepala Instansi."
+        },
+        {
+          "kode": "E",
+          "teks": "Mengingatkan secara langsung bahwa posisi ASN terikat oleh sumpah janji setia kepada Pancasila dan NKRI."
+        }
+      ]
+    },
+    {
+      "id": "p02-n092",
+      "nomor": 92,
+      "kategori": "TKP",
+      "sub_materi": "Profesionalisme",
+      "pertanyaan": "Anda menemukan kekeliruan perhitungan anggaran dalam dokumen proposal proyek yang telah Anda serahkan kepada pimpinan jam lalu. Dokumen tersebut rencananya dibawa pimpinan ke rapat rapat direksi sore ini. Apa yang Anda lakukan?",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Menunggu rapat selesai, jika perhitungannya dipertanyakan baru Anda sampaikan perbaikannya."
+        },
+        {
+          "kode": "B",
+          "teks": "Mengakui kekeliruan kepada pimpinan secara jujur, menyerahkan revisi dokumen yang sudah dikoreksi beserta dampak perhitungannya sebelum rapat dimulai."
+        },
+        {
+          "kode": "C",
+          "teks": "Menghubungi sekretaris pimpinan untuk mengganti dokumen di meja pimpinan secara diam-diam."
+        },
+        {
+          "kode": "D",
+          "teks": "Menyiapkan revisi dokumen dan segera menginformasikannya kepada pimpinan saat jeda rapat."
+        },
+        {
+          "kode": "E",
+          "teks": "Menyalahkan staf pembuat data dasar atas kesalahan angka yang terjadi."
+        }
+      ]
+    },
+    {
+      "id": "p02-n093",
+      "nomor": 93,
+      "kategori": "TKP",
+      "sub_materi": "Pelayanan Publik",
+      "pertanyaan": "Seorang pengguna layanan datang ke counter Anda sambil berteriak marah-marah karena proses perizinannya terlambat dua minggu dari janji waktu pencetakan akibat kelalaian petugas di shift sebelumnya. Reaksi Anda...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Mendengarkan keluhannya dengan tenang, menyampaikan emosi empati, meminta maaf atas keterlambatan, dan langsung berkoordinasi untuk memproses perizinannya saat itu juga."
+        },
+        {
+          "kode": "B",
+          "teks": "Mendengarkan dengan sabar lalu memanggil ke dalam ruang khusus agar suaranya tidak mengganggu pengguna layanan lain."
+        },
+        {
+          "kode": "C",
+          "teks": "Menjelaskan secara jujur bahwa keterlambatan tersebut adalah kekhilafan rekan kerja di shift terdahulu."
+        },
+        {
+          "kode": "D",
+          "teks": "Meminta satpam menenangkan warga tersebut karena dinilai mengganggu ketertiban umum."
+        },
+        {
+          "kode": "E",
+          "teks": "Meminta warga tersebut berbicara dengan nada santun jika ingin dibantu pemrosesan berkasnya."
+        }
+      ]
+    },
+    {
+      "id": "p02-n094",
+      "nomor": 94,
+      "kategori": "TKP",
+      "sub_materi": "Adaptasi terhadap Perkembangan Teknologi Informasi dan Komunikasi",
+      "pertanyaan": "Instansi meluncurkan e-kinerja baru yang terintegrasi. Rekan-rekan senior di unit Anda kesulitan melakukan submit mandiri sehingga berpotensi menurunkan skor agregat kinerja unit. Sebagai pegawai yang paham teknologi, tindakan Anda...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Secara proaktif membuat tutorial singkat berbentuk gambar/video dan mendampingi rekan senior saat pengisian tanpa mengabaikan tugas utama sendiri."
+        },
+        {
+          "kode": "B",
+          "teks": "Bersedia membantu mengisikan data e-kinerja milik senior jika mereka memberikan akun dan password-nya."
+        },
+        {
+          "kode": "C",
+          "teks": "Menuntaskan e-kinerja sendiri terlebih dahulu, lalu menawarkan bantuan kepada senior yang meminta."
+        },
+        {
+          "kode": "D",
+          "teks": "Mengusulkan kepada admin HRD agar diadakan kelas pendampingan khusus bagi pegawai senior."
+        },
+        {
+          "kode": "E",
+          "teks": "Mengabaikan masalah tersebut karena setiap pegawai bertangung jawab atas kinerjanya masing-masing."
+        }
+      ]
+    },
+    {
+      "id": "p02-n095",
+      "nomor": 95,
+      "kategori": "TKP",
+      "sub_materi": "Jejaring Kerja",
+      "pertanyaan": "Dua tim di bawah koordinasi Anda saling melempar kesalahan karena salah satu milestone proyek bersama terlewat. Kondisi ini membuat suasana kerja menjadi tidak kondusif. Langkah utama yang Anda ambil adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Memberikan sanksi teguran kepada kedua ketua tim agar mereka jera dan kembali bekerja."
+        },
+        {
+          "kode": "B",
+          "teks": "Mengumpulkan kedua tim dalam rapat mediasi, mengalihkan fokus dari mencari siapa yang salah menjadi pemecahan masalah bersama, serta menetapkan pembagian peran yang transparan."
+        },
+        {
+          "kode": "C",
+          "teks": "Mengambil alih kendali proyek secara penuh sampai milestone berikutnya berhasil dicapai."
+        },
+        {
+          "kode": "D",
+          "teks": "Mendengarkan alasan masing-masing tim secara terpisah untuk menentukan siapa yang sebenarnya bersalah."
+        },
+        {
+          "kode": "E",
+          "teks": "Melaporkan konflik internal tim ini kepada pihak manajemen agar dicarikan solusi terbaik."
+        }
+      ]
+    },
+    {
+      "id": "p02-n096",
+      "nomor": 96,
+      "kategori": "TKP",
+      "sub_materi": "Pelayanan Publik",
+      "pertanyaan": "Saat Anda bertugas di loket pelayanan terpadu, sistem antrean digital mendadak mengalami kerusakan total sehingga warga membludak dan mulai gelisah. Di saat yang sama, seorang lansia mendekati meja Anda sambil menahan sakit dan meminta agar pengurusan berkasnya didahulukan karena harus segera minum obat. Bagaimana Anda mengatasi situasi ini?",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Meminta lansia tersebut untuk duduk bersabar menunggu sampai sistem digital kembali beroperasi normal agar adil bagi semua pengantre."
+        },
+        {
+          "kode": "B",
+          "teks": "Menanggapi lansia tersebut dengan ramah, memverifikasi berkasnya secara manual secara cepat di tempat terpisah, serta mengarahkan staf lain untuk membagikan nomor antrean manual kepada warga."
+        },
+        {
+          "kode": "C",
+          "teks": "Langsung melayani lansia tersebut di loket utama meskipun diprotes oleh warga lain yang sudah mengantre lebih lama."
+        },
+        {
+          "kode": "D",
+          "teks": "Mengarahkan warga dan lansia tersebut ke bagian pengaduan untuk mendapatkan petunjuk lebih lanjut mengenai kerusakan sistem."
+        },
+        {
+          "kode": "E",
+          "teks": "Mengumumkan terjadinya gangguan teknis, membagikan nomor antrean manual secara transparan, lalu memprioritaskan penanganan lansia sesuai prosedur penanganan khusus."
+        }
+      ]
+    },
+    {
+      "id": "p02-n097",
+      "nomor": 97,
+      "kategori": "TKP",
+      "sub_materi": "Jejaring Kerja",
+      "pertanyaan": "Instansi Anda sedang menjalankan proyek kolaborasi lintas instansi untuk integrasi data kemiskinan dengan tenggat waktu sangat ketat. Namun, tim dari instansi mitra sangat lambat merespons permintaan data karena perbedaan birokrasi internal dan gaya kerja. Sebagai penanggung jawab teknis, tindakan Anda adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Melaporkan keterlambatan instansi mitra kepada pimpinan tertinggi agar diberikan teguran resmi."
+        },
+        {
+          "kode": "B",
+          "teks": "Menghubungi perwakilan tim mitra secara proaktif, menjadwalkan koordinasi informal untuk memahami kendala birokrasi mereka, dan menawarkan bantuan teknis penyepadanan format data."
+        },
+        {
+          "kode": "C",
+          "teks": "Mengerjakan bagian data instansi sendiri terlebih dahulu dan membiarkan bagian mitra sampai mereka siap mengirimkannya."
+        },
+        {
+          "kode": "D",
+          "teks": "Mengirimkan surat penagihan data secara berkala sesuai batas waktu yang disepakati tanpa melakukan komunikasi intensif lainnya."
+        },
+        {
+          "kode": "E",
+          "teks": "Mengambil alih seluruh pengerjaan data instansi mitra agar target waktu dapat tercapai tepat pada waktunya."
+        }
+      ]
+    },
+    {
+      "id": "p02-n098",
+      "nomor": 98,
+      "kategori": "TKP",
+      "sub_materi": "Sosial Budaya",
+      "pertanyaan": "Anda baru saja ditempatkan di unit kerja daerah pelosok dengan latar belakang suku dan kebiasaan yang sangat berbeda dari daerah asal Anda. Saat hendak memulai pembangunan fasilitas publik keliling, tokoh masyarakat setempat meminta kegiatan ditunda seminggu untuk mematuhi ritual tradisi lokal. Sikap Anda adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Menghormati tradisi tersebut dengan melakukan dialog komunikatif bersama tokoh adat untuk menyepakati penyesuaian jadwal tanpa mengganggu target akhir kegiatan."
+        },
+        {
+          "kode": "B",
+          "teks": "Melanjutkan pengerjaan fasilitas publik secara diam-diam agar proyek tidak terbengkalai dan jadwal tetap terpenuhi."
+        },
+        {
+          "kode": "C",
+          "teks": "Menolak penundaan secara tegas karena program pemerintah berlandaskan aturan formal yang lebih tinggi dari tradisi lokal."
+        },
+        {
+          "kode": "D",
+          "teks": "Menyetujui penundaan seminggu penuh tanpa melakukan penyesuaian ulang jadwal kerja proyek."
+        },
+        {
+          "kode": "E",
+          "teks": "Mengonsultasikan hal ini kepada atasan sambil berdiskusi dengan tokoh adat untuk mencari titik tengah yang menghormati tradisi sekaligus menjaga progres pekerjaan."
+        }
+      ]
+    },
+    {
+      "id": "p02-n099",
+      "nomor": 99,
+      "kategori": "TKP",
+      "sub_materi": "Profesionalisme",
+      "pertanyaan": "Anda ditugaskan menyusun bahan presentasi evaluasi kinerja instansi yang sangat krusial untuk rapat esok pagi pukul 08.00. Pada pukul 20.00 malam saat berkas belum selesai, anak Anda di rumah mendadak mengalami demam tinggi. Apa yang akan Anda lakukan?",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Membawa anak ke fasilitas kesehatan, mendampinginya hingga stabil, lalu melanjutkan penyelesaian bahan presentasi hingga tuntas malam itu juga."
+        },
+        {
+          "kode": "B",
+          "teks": "Mewakilkan penanganan anak sepenuhnya kepada pasangan atau keluarga di rumah agar Anda bisa tetap fokus di kantor."
+        },
+        {
+          "kode": "C",
+          "teks": "Meminta izin kepada atasan malam itu juga untuk tidak hadir pada rapat esok hari karena harus fokus mengurus anak."
+        },
+        {
+          "kode": "D",
+          "teks": "Fokus merawat anak dan menyerahkan draf bahan presentasi seadanya yang belum selesai kepada rekan kerja."
+        },
+        {
+          "kode": "E",
+          "teks": "Mengurus anak hingga kondisi darurat tertangani, lalu meminta bantuan rekan satu tim untuk membagi pengerjaan sisa bahan presentasi secara terkoordinasi."
+        }
+      ]
+    },
+    {
+      "id": "p02-n100",
+      "nomor": 100,
+      "kategori": "TKP",
+      "sub_materi": "Anti Radikalisme",
+      "pertanyaan": "Di dalam grup WhatsApp internal kantor yang berisi jajaran staf dan pimpinan, seorang pegawai senior membagikan tautan berita bernada provokatif yang mengajak untuk mendiskreditkan kelompok minoritas tertentu serta mempertanyakan keabsahan Pancasila. Bagaimana respons Anda?",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Mengabaikan pesan tersebut agar tidak memperkeruh suasana dan menimbulkan ketegangan dengan senior."
+        },
+        {
+          "kode": "B",
+          "teks": "Langsung keluar dari grup WhatsApp sebagai bentuk protes terhadap peredaran konten bernada intoleran tersebut."
+        },
+        {
+          "kode": "C",
+          "teks": "Mengomentari pesan tersebut di grup dengan mengingatkan pentingnya menjaga kerukunan dan persatuan bangsa secara santun."
+        },
+        {
+          "kode": "D",
+          "teks": "Melakukan klarifikasi (tabayyun) secara pribadi kepada pegawai tersebut dengan baik-baik, serta melaporkan indikasinya kepada atasan atau admin grup jika konten berulang."
+        },
+        {
+          "kode": "E",
+          "teks": "Menghubungi admin grup dan atasan secara langsung agar pesan tersebut segera dihapus dan pengirimnya diberi teguran."
+        }
+      ]
+    },
+    {
+      "id": "p02-n101",
+      "nomor": 101,
+      "kategori": "TKP",
+      "sub_materi": "Adaptasi terhadap Perkembangan Teknologi Informasi dan Komunikasi",
+      "pertanyaan": "Instansi Anda baru saja mengadopsi platform manajemen dokumen digital berbasis cloud untuk mempercepat proses persetujuan berkas. Namun, beberapa rekan kerja senior merasa kesulitan dan menolak berpindah dari sistem manual. Anda yang ditunjuk sebagai tim teknis pendamping melihat situasi ini. Apa yang Anda lakukan?",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Melaporkan ketidakmampuan para pegawai senior tersebut kepada bagian SDM agar diberikan pelatihan formal paksaan."
+        },
+        {
+          "kode": "B",
+          "teks": "Antusias mendampingi rekan kerja senior secara sabar dengan menyusun petunjuk praktis yang mudah dipahami serta menekankan pentingnya keamanan data."
+        },
+        {
+          "kode": "C",
+          "teks": "Mengerjakan seluruh penginputan dokumen milik senior agar target digitalisasi instansi tercapai tepat waktu."
+        },
+        {
+          "kode": "D",
+          "teks": "Membiarkan senior tetap menggunakan cara manual sementara pegawai muda diwajibkan menggunakan sistem baru."
+        },
+        {
+          "kode": "E",
+          "teks": "Mengadakan sesi berbagi (sharing session) dan sosialisasi cara kerja platform baru secara berkala untuk seluruh anggota unit."
+        }
+      ]
+    },
+    {
+      "id": "p02-n102",
+      "nomor": 102,
+      "kategori": "TKP",
+      "sub_materi": "Pelayanan Publik",
+      "pertanyaan": "Seorang penyandang disabilitas datang ke kantor Anda untuk mengurus surat izin usaha. Namun, terdapat kekuarangan satu berkas persyaratan administrasi akibat salah memahami informasi di website resmi instansi. Jam pelayanan tinggal 15 menit lagi. Sikap Anda adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Meminta pemohon untuk melengkapi berkasnya di rumah dan datang kembali esok hari sesuai jam operasional."
+        },
+        {
+          "kode": "B",
+          "teks": "Melayani pemeriksaan berkas yang ada, membantunya membuat surat pernyataan kekurangan berkas, dan memfasilitasi pengiriman kekurangan berkas secara daring agar tidak perlu kembali ke kantor."
+        },
+        {
+          "kode": "C",
+          "teks": "Membuatkan pengecualian khusus dengan mengabaikan kekurangan berkas tersebut demi membantu penyandang disabilitas."
+        },
+        {
+          "kode": "D",
+          "teks": "Menerima dokumen yang ada dan mencatat kekurangan berkas, serta memberikan arahan rinci mengenai cara pengiriman berkas susulan sebelum jam layanan tutup."
+        },
+        {
+          "kode": "E",
+          "teks": "Membantu memfotokopi dan mencari alternatif pemenuhan berkas yang kurang di lingkungan kantor jika memungkinkan sebelum loket ditutup."
+        }
+      ]
+    },
+    {
+      "id": "p02-n103",
+      "nomor": 103,
+      "kategori": "TKP",
+      "sub_materi": "Jejaring Kerja",
+      "pertanyaan": "Anda ditunjuk memimpin proyek kerja sama antar-bidang. Namun, salah satu kepala bidang terkait dikenal sangat tertutup dan enggan membagikan data internal bidangnya karena alasan kerahasiaan unit. Langkah terbaik yang Anda ambil adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Mengadakan pertemuan khusus untuk menjelaskan tujuan kolaborasi, manfaat bersama, serta menjamin skema perlindungan kerahasiaan data yang disepakati."
+        },
+        {
+          "kode": "B",
+          "teks": "Meminta atasan tertinggi untuk menerbitkan instruksi tertulis agar kabid tersebut wajib menyerahkan data yang diminta."
+        },
+        {
+          "kode": "C",
+          "teks": "Menggunakan data sekunder yang tersedia dari sumber lain tanpa melibatkan bidang tersebut."
+        },
+        {
+          "kode": "D",
+          "teks": "Menyesuaikan target proyek agar tidak memerlukan data dari bidang yang enggan bekerja sama tersebut."
+        },
+        {
+          "kode": "E",
+          "teks": "Mengirimkan draf kesepakatan bersama mengenai penggunaan data agar kedua pihak merasa aman secara hukum."
+        }
+      ]
+    },
+    {
+      "id": "p02-n104",
+      "nomor": 104,
+      "kategori": "TKP",
+      "sub_materi": "Sosial Budaya",
+      "pertanyaan": "Saat menghadiri acara penyuluhan di desa tempat Anda ditugaskan, warga menyajikan makanan khas setempat yang diolah dengan tradisi khusus yang terasa asing dan bertentangan dengan kebiasaan kuliner Anda. Sikap Anda adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Mencicipi makanan tersebut dengan penuh penghargaan serta mengucapkan terima kasih atas sambutan hangat warga."
+        },
+        {
+          "kode": "B",
+          "teks": "Menolak hidangan tersebut secara halus dengan alasan sedang menjalani diet ketat atau alasan kesehatan."
+        },
+        {
+          "kode": "C",
+          "teks": "Menerima hidangan tersebut di piring tetapi tidak memakannya agar tidak menyinggung perasaan tuan rumah."
+        },
+        {
+          "kode": "D",
+          "teks": "Menjelaskan secara jujur kepada warga bahwa makanan tersebut tidak sesuai dengan tradisi kebiasaan asal Anda."
+        },
+        {
+          "kode": "E",
+          "teks": "Memakan hidangan tersebut sedikit saja sebagai formalitas untuk menjaga keharmonisan hubungan sosial."
+        }
+      ]
+    },
+    {
+      "id": "p02-n105",
+      "nomor": 105,
+      "kategori": "TKP",
+      "sub_materi": "Profesionalisme",
+      "pertanyaan": "Satu jam sebelum batas akhir pengiriman laporan strategis ke Kementerian, rekan kerja yang memegang data mentah kunci tiba-tiba pingsan dan harus dilarikan ke rumah sakit. Data tersebut tersimpan di komputer miliknya yang terkunci sandi. Apa tindakan Anda?",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Menunggu kabar dari keluarga atau rekan di rumah sakit sampai mendapatkan kata sandi komputer tersebut."
+        },
+        {
+          "kode": "B",
+          "teks": "Menginformasikan kondisi darurat medis ini kepada atasan, lalu berkoordinasi dengan tim IT instansi untuk membongkar akses data secara sah dan menyelesaikan laporan tepat waktu."
+        },
+        {
+          "kode": "C",
+          "teks": "Mengirimkan laporan seadanya tanpa data kunci milik rekan tersebut disertai catatan alasan penundaan."
+        },
+        {
+          "kode": "D",
+          "teks": "Meminta perpanjangan waktu pengiriman laporan kepada Kementerian karena alasan keadaan memaksa (force majeure)."
+        },
+        {
+          "kode": "E",
+          "teks": "Menghentikan pengerjaan laporan dan mengutamakan menjenguk rekan yang pingsan ke rumah sakit."
+        }
+      ]
+    },
+    {
+      "id": "p02-n106",
+      "nomor": 106,
+      "kategori": "TKP",
+      "sub_materi": "Anti Radikalisme",
+      "pertanyaan": "Seorang pegawai baru di unit Anda sering membagikan pemikiran di media sosial yang mengarah pada penolakan terhadap ideologi Pancasila serta mengajak rekan lain untuk menjauhi kegiatan resmi instansi yang bersifat kebangsaan. Sebagai rekan kerja, apa tindakan Anda?",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Langsung mengunggah bantahan terbuka di media sosial agar publik tahu bahwa paham tersebut salah."
+        },
+        {
+          "kode": "B",
+          "teks": "Menjauhi pegawai tersebut dalam pergaulan sehari-hari agar tidak terpapar paham yang sama."
+        },
+        {
+          "kode": "C",
+          "teks": "Mengajaknya berdiskusi secara personal mengenai nilai persatuan, mendengarkan argumennya, dan melaporkan indikasi ini ke bagian kepegawaian/atasan secara berjenjang."
+        },
+        {
+          "kode": "D",
+          "teks": "Melaporkan akun media sosial pegawai tersebut ke pihak kepolisian atas tuduhan ujaran kebencian."
+        },
+        {
+          "kode": "E",
+          "teks": "Mengingatkan pegawai tersebut secara persuasif agar lebih bijak dalam menggunakan media sosial dan menjaga integritas ASN."
+        }
+      ]
+    },
+    {
+      "id": "p02-n107",
+      "nomor": 107,
+      "kategori": "TKP",
+      "sub_materi": "Adaptasi terhadap Perkembangan Teknologi Informasi dan Komunikasi",
+      "pertanyaan": "Demi mengejar tenggat waktu pembuatan analisis regulasi yang sangat padat, rekan kerja Anda mengunggah draf dokumen internal instansi yang bersifat rahasia ke aplikasi Kecerdasan Buatan (AI) publik gratisan di internet. Mengetahui hal tersebut, respons Anda adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Ikut menggunakan cara yang sama agar pekerjaan Anda juga dapat selesai lebih cepat."
+        },
+        {
+          "kode": "B",
+          "teks": "Menegur rekan tersebut secara pribadi, menjelaskan risiko kebocoran data rahasia pada AI publik, serta membantunya menghapus riwayat dokumen dan mencari solusi alternatif yang aman."
+        },
+        {
+          "kode": "C",
+          "teks": "Melaporkan kecerobohan rekan tersebut langsung kepada pimpinan agar segera dijatuhi sanksi disiplin."
+        },
+        {
+          "kode": "D",
+          "teks": "Mengingatkan rekan tersebut agar tidak mengulanginya lagi di masa mendatang."
+        },
+        {
+          "kode": "E",
+          "teks": "Membiarkan hal tersebut selama tidak ada kebocoran data yang terbukti terjadi."
+        }
+      ]
+    },
+    {
+      "id": "p02-n108",
+      "nomor": 108,
+      "kategori": "TKP",
+      "sub_materi": "Pelayanan Publik",
+      "pertanyaan": "Seorang pemohon izin mendatangi loket pelayanan Anda dengan nada suara tinggi dan marah-marah karena dokumen perizinannya belum selesai diolah secara online melebihi standar waktu pelayanan (SOP). Setelah diverifikasi, keterlambatan disebabkan adanya verifikasi tambahan dari dinas teknis terkait. Bagaimana Anda merespons?",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Mendengarkan keluhan warga dengan tenang dan empati, menjelaskan penyebab keterlambatan secara transparan, serta berkoordinasi langsung dengan dinas teknis untuk mempercepat prosesnya."
+        },
+        {
+          "kode": "B",
+          "teks": "Meminta warga tersebut untuk tenang atau Anda tidak akan melayani pengaduannya sama sekali."
+        },
+        {
+          "kode": "C",
+          "teks": "Menjelaskan bahwa keterlambatan tersebut bukan kesalahan unit Anda melainkan kesalahan dari dinas teknis terkait."
+        },
+        {
+          "kode": "D",
+          "teks": "Menyampaikan permohonan maaf dan memberi nomor kontak dinas teknis agar pemohon dapat menanyakan langsung ke sana."
+        },
+        {
+          "kode": "E",
+          "teks": "Menyampaikan permohonan maaf atas keterlambatan, memberikan tanda terima pengaduan, dan berjanji mengawasi prosesnya hingga selesai."
+        }
+      ]
+    },
+    {
+      "id": "p02-n109",
+      "nomor": 109,
+      "kategori": "TKP",
+      "sub_materi": "Jejaring Kerja",
+      "pertanyaan": "Tim kerja Anda ditugaskan menyelesaikan penanganan krisis sampah wilayah perkotaan yang melibatkan 3 instansi berbeda. Dalam rapat awal, masing-masing instansi saling lempar tanggung jawab dan mempertahankan ego sektoral. Sebagai anggota tim pelaksana, kontribusi Anda adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Mengusulkan pembagian peran dan tanggung jawab yang konkret berdasarkan peta kompetensi tiap instansi serta memfasilitasi pembuatan platform komunikasi bersama."
+        },
+        {
+          "kode": "B",
+          "teks": "Diam menyimak perdebatan rapat dan menunggu keputusan akhir dari pimpinan rapat."
+        },
+        {
+          "kode": "C",
+          "teks": "Menyarankan agar proyek dibatalkan saja sampai ada kesepakatan tegas dari tingkat menteri/gubernur."
+        },
+        {
+          "kode": "D",
+          "teks": "Membuat draf pembagian tugas versi instansi sendiri dan meminta peserta rapat langsung menyetujuinya."
+        },
+        {
+          "kode": "E",
+          "teks": "Mendorong pimpinan rapat untuk membagi tugas secara tegas tanpa perlu mendengar perdebatan antar-instansi."
+        }
+      ]
+    },
+    {
+      "id": "p02-n110",
+      "nomor": 110,
+      "kategori": "TKP",
+      "sub_materi": "Profesionalisme",
+      "pertanyaan": "Anda baru dipromosikan memimpin subbagian yang baru dibentuk. Namun, dua orang bawahan Anda berkinerja sangat rendah dan sering bersikap pasif-agresif karena merasa pernah dilewati dalam promosi jabatan sebelumnya. Sikap Anda sebagai pimpinan baru adalah...",
+      "opsi": [
+        {
+          "kode": "A",
+          "teks": "Memberikan sanksi teguran tertulis langsung agar mereka patuh pada wewenang pimpinan baru."
+        },
+        {
+          "kode": "B",
+          "teks": "Melakukan pendekatan personal (coaching), mendengarkan aspirasi/kekecewaan mereka, lalu menyepakati pemetaan target kerja baru sesuai potensi mereka secara profesional."
+        },
+        {
+          "kode": "C",
+          "teks": "Membiarkan kebiasaan mereka dan mengalihkan sisa beban pekerjaan mereka kepada staf lain yang lebih rajin."
+        },
+        {
+          "kode": "D",
+          "teks": "Mengusulkan pemindahan (mutasi) kedua staf tersebut ke unit lain agar tidak mengganggu kinerja tim."
+        },
+        {
+          "kode": "E",
+          "teks": "Memanggil kedua bawahan tersebut untuk menegaskan aturan kerja instansi dan memberikan target kinerja terukur dengan pengawasan ketat."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+name = "tryout-apippplab"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "public"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "db-tryout-cpns"
+database_id = "0bf7edc8-c1dd-480c-9244-d681bf04e34f"

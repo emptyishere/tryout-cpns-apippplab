@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ruang Ujian CAT — @apippp.lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-main: #F8FAFC;
+      --bg-card: #FFFFFF;
+      --text-primary: #0F172A;
+      --text-secondary: #475569;
+      --brand-red: #DC2626;
+      --brand-orange: #F97316;
+      --green-done: #16A34A;
+      --amber-doubt: #F59E0B;
+      --border-light: #E2E8F0;
+      --radius-lg: 14px;
+      --radius-md: 10px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Gotham', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg-main);
+      color: var(--text-primary);
+      min-height: 100vh;
+    }
+
+    /* Sticky Top Exam Bar */
+    .exam-header {
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border-light);
+      padding: 12px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 30;
+    }
+    .exam-header-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .exam-brand {
+      font-weight: 800;
+      font-size: 0.98rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .timer-box {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: #FEF2F2;
+      border: 1px solid #FECACA;
+      color: var(--brand-red);
+      padding: 7px 14px;
+      border-radius: 99px;
+      font-weight: 800;
+      font-size: 0.95rem;
+      font-variant-numeric: tabular-nums;
+    }
+    .btn-finish {
+      background: var(--brand-red);
+      color: #FFF;
+      border: none;
+      padding: 9px 16px;
+      border-radius: 8px;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.84rem;
+      cursor: pointer;
+    }
+    .btn-finish:hover { background: #B91C1C; }
+
+    /* Workspace Layout */
+    .workspace {
+      max-width: 1200px;
+      margin: 22px auto;
+      padding: 0 18px 50px;
+      display: grid;
+      grid-template-columns: 1fr 330px;
+      gap: 20px;
+      align-items: start;
+    }
+    @media (max-width: 900px) {
+      .workspace { grid-template-columns: 1fr; }
+    }
+
+    /* Question Card */
+    .q-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+    }
+    .q-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 14px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--border-light);
+    }
+    .q-number {
+      font-size: 1.05rem;
+      font-weight: 800;
+    }
+    .q-cat-badge {
+      font-size: 0.75rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: #FFF7ED;
+      color: var(--brand-orange);
+      border: 1px solid #FED7AA;
+    }
+    .q-text {
+      font-size: 0.98rem;
+      line-height: 1.65;
+      margin-bottom: 20px;
+      white-space: pre-line;
+    }
+    .q-image {
+      max-width: 100%;
+      max-height: 260px;
+      border-radius: 8px;
+      border: 1px solid var(--border-light);
+      margin-bottom: 18px;
+      display: block;
+    }
+
+    /* Options A-E */
+    .options-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .option-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 13px 15px;
+      border: 1.5px solid var(--border-light);
+      border-radius: var(--radius-md);
+      cursor: pointer;
+      transition: 0.15s;
+      background: #FFF;
+    }
+    .option-item:hover { border-color: #CBD5E1; background: #F8FAFC; }
+    .option-item.selected {
+      border-color: var(--brand-red);
+      background: #FEF2F2;
+    }
+    .opt-key {
+      min-width: 28px;
+      height: 28px;
+      border-radius: 7px;
+      background: #F1F5F9;
+      color: var(--text-primary);
+      font-weight: 800;
+      font-size: 0.82rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .option-item.selected .opt-key {
+      background: var(--brand-red);
+      color: #FFF;
+    }
+    .opt-text {
+      font-size: 0.93rem;
+      line-height: 1.5;
+      padding-top: 2px;
+    }
+
+    /* Bottom Controls */
+    .q-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 24px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border-light);
+    }
+    .btn-nav {
+      padding: 10px 16px;
+      border-radius: 8px;
+      border: 1px solid var(--border-light);
+      background: #FFF;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+    .btn-nav:disabled { opacity: 0.4; cursor: not-allowed; }
+    .btn-doubt {
+      padding: 10px 16px;
+      border-radius: 8px;
+      border: 1px solid #FDE68A;
+      background: #FFFBEB;
+      color: #B45309;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+    .btn-next {
+      padding: 10px 18px;
+      border-radius: 8px;
+      border: none;
+      background: linear-gradient(135deg, var(--brand-red), var(--brand-orange));
+      color: #FFF;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+
+    /* Navigation Sidebar */
+    .nav-panel {
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 18px;
+      position: sticky;
+      top: 76px;
+    }
+    .cat-filter {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+    .cat-btn {
+      padding: 6px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      border: 1px solid var(--border-light);
+      background: #F8FAFC;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .cat-btn.active {
+      background: var(--text-primary);
+      color: #FFF;
+      border-color: var(--text-primary);
+    }
+    .num-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 6px;
+      max-height: 360px;
+      overflow-y: auto;
+      padding-right: 4px;
+    }
+    .num-box {
+      height: 36px;
+      border-radius: 7px;
+      border: 1.5px solid var(--border-light);
+      background: #FFF;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.8rem;
+      cursor: pointer;
+    }
+    .num-box.answered {
+      background: var(--green-done);
+      border-color: var(--green-done);
+      color: #FFF;
+    }
+    .num-box.doubt {
+      background: var(--amber-doubt);
+      border-color: var(--amber-doubt);
+      color: #FFF;
+    }
+    .num-box.current {
+      border: 2px solid var(--brand-red);
+      box-shadow: 0 0 0 2px rgba(220, 38, 38, 0.2);
+    }
+
+    .legend {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.74rem;
+      color: var(--text-secondary);
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border-light);
+    }
+
+    /* Result Modal */
+    .modal-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.6);
+      z-index: 50;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .modal-card {
+      background: #FFF;
+      border-radius: var(--radius-lg);
+      max-width: 520px;
+      width: 100%;
+      padding: 28px;
+      text-align: center;
+    }
+    .score-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin: 20px 0;
+    }
+    .score-box {
+      background: #F8FAFC;
+      border: 1px solid var(--border-light);
+      padding: 12px 8px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="exam-header">
+    <div class="exam-header-inner">
+      <div class="exam-brand">
+        <span style="color:var(--brand-red)">●</span>
+        <span>apippp.lab CAT</span>
+      </div>
+      <div class="timer-box" id="timer-display">01:40:00</div>
+      <button class="btn-finish" onclick="confirmSubmit()">Selesai Ujian</button>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <!-- AREA SOAL -->
+    <section class="q-card">
+      <div class="q-top">
+        <div class="q-number" id="q-number">Soal No. 1 / 110</div>
+        <span class="q-cat-badge" id="q-category">TWK</span>
+      </div>
+
+      <img id="q-image" class="q-image" style="display:none;" alt="Ilustrasi Soal" />
+      <div class="q-text" id="q-text">Memuat soal ujian...</div>
+      <div class="options-list" id="options-container"></div>
+
+      <div class="q-actions">
+        <button class="btn-nav" id="btn-prev" onclick="goTo(currentIndex - 1)">← Sebelumnya</button>
+        <button class="btn-doubt" onclick="toggleDoubt()">Ragu-Ragu</button>
+        <button class="btn-next" id="btn-next" onclick="goTo(currentIndex + 1)">Simpan & Lanjut →</button>
+      </div>
+    </section>
+
+    <!-- NAVIGASI NOMOR -->
+    <aside class="nav-panel">
+      <div style="display:flex; justify-content:space-between; margin-bottom:10px; font-size:0.82rem; font-weight:700;">
+        <span>Navigasi Soal</span>
+        <span id="progress-count" style="color:var(--green-done);">0 / 110</span>
+      </div>
+
+      <div class="cat-filter">
+        <button class="cat-btn" onclick="goTo(0)">TWK (1-30)</button>
+        <button class="cat-btn" onclick="goTo(30)">TIU (31-65)</button>
+        <button class="cat-btn" onclick="goTo(65)">TKP (66-110)</button>
+      </div>
+
+      <div class="num-grid" id="num-grid"></div>
+
+      <div class="legend">
+        <span><b style="color:var(--green-done)">■</b> Dijawab</span>
+        <span><b style="color:var(--amber-doubt)">■</b> Ragu</span>
+        <span><b style="color:#CBD5E1">□</b> Kosong</span>
+      </div>
+    </aside>
+  </main>
+
+  <!-- MODAL HASIL -->
+  <div class="modal-overlay" id="result-modal">
+    <div class="modal-card">
+      <span id="status-pg-badge" style="font-size:0.78rem; font-weight:800; padding:5px 12px; border-radius:99px;">HASIL TRYOUT</span>
+      <h2 style="font-size:1.8rem; font-weight:800; margin-top:12px;" id="res-total">Total: 0</h2>
+      <div class="score-grid">
+        <div class="score-box">
+          <div style="font-size:0.75rem; color:var(--text-secondary); font-weight:700;">TWK (PG 65)</div>
+          <div style="font-size:1.25rem; font-weight:800;" id="res-twk">0</div>
+        </div>
+        <div class="score-box">
+          <div style="font-size:0.75rem; color:var(--text-secondary); font-weight:700;">TIU (PG 80)</div>
+          <div style="font-size:1.25rem; font-weight:800;" id="res-tiu">0</div>
+        </div>
+        <div class="score-box">
+          <div style="font-size:0.75rem; color:var(--text-secondary); font-weight:700;">TKP (PG 166)</div>
+          <div style="font-size:1.25rem; font-weight:800;" id="res-tkp">0</div>
+        </div>
+      </div>
+      <p id="res-rank" style="font-size:0.9rem; font-weight:600; color:var(--text-secondary); margin-bottom:20px;"></p>
+      <button class="btn-next" style="width:100%; padding:12px;" onclick="window.location.href='/'">Kembali ke Beranda</button>
+    </div>
+  </div>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const paketId = params.get('paket') || '1';
+    const STORAGE_KEY = `cat_state_paket_${paketId}`;
+
+    let questions = [];
+    let currentIndex = 0;
+    let answers = {}; // { questionId: 'A' }
+    let doubts = {};  // { questionId: true }
+    let remainingSeconds = 100 * 60;
+    let timerInterval = null;
+
+    async function initExam() {
+      // Pulihkan state lokal jika halaman sempat ter-refresh
+      const saved = localStorage.getItem(STORAGE_KEY);
+      if (saved) {
+        const parsed = JSON.parse(saved);
+        answers = parsed.answers || {};
+        doubts = parsed.doubts || {};
+        if (parsed.endTime) {
+          remainingSeconds = Math.max(0, Math.floor((parsed.endTime - Date.now()) / 1000));
+        }
+      } else {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({
+          answers: {},
+          doubts: {},
+          endTime: Date.now() + (100 * 60 * 1000)
+        }));
+      }
+
+      try {
+        const res = await fetch(`/api/soal?paket=${encodeURIComponent(paketId)}`);
+        const data = await res.json();
+        questions = Array.isArray(data) ? data : (data.soal || data.results || []);
+        if (!questions.length) throw new Error('Soal kosong');
+
+        renderGrid();
+        renderQuestion(0);
+        startTimer();
+      } catch (err) {
+        document.getElementById('q-text').textContent = 'Gagal memuat paket soal. Pastikan Anda sudah login dan koneksi stabil.';
+      }
+    }
+
+    function saveLocalState() {
+      const existing = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+      localStorage.setItem(STORAGE_KEY, JSON.stringify({
+        ...existing,
+        answers,
+        doubts
+      }));
+    }
+
+    function renderGrid() {
+      const grid = document.getElementById('num-grid');
+      grid.innerHTML = questions.map((q, idx) => {
+        const isAnswered = Boolean(answers[q.id]);
+        const isDoubt = Boolean(doubts[q.id]);
+        const isCurrent = idx === currentIndex;
+        let cls = 'num-box';
+        if (isDoubt) cls += ' doubt';
+        else if (isAnswered) cls += ' answered';
+        if (isCurrent) cls += ' current';
+
+        return `<button class="${cls}" onclick="goTo(${idx})">${idx + 1}</button>`;
+      }).join('');
+
+      const answeredCount = Object.keys(answers).length;
+      document.getElementById('progress-count').textContent = `${answeredCount} / ${questions.length}`;
+    }
+
+    function renderQuestion(idx) {
+      if (idx < 0 || idx >= questions.length) return;
+      currentIndex = idx;
+      const q = questions[idx];
+
+      document.getElementById('q-number').textContent = `Soal No. ${idx + 1} / ${questions.length}`;
+      document.getElementById('q-category').textContent = `${q.kategori}${q.sub_materi ? ' • ' + q.sub_materi : ''}`;
+      document.getElementById('q-text').textContent = q.pertanyaan;
+
+      const imgEl = document.getElementById('q-image');
+      if (q.gambar_url) {
+        imgEl.src = q.gambar_url;
+        imgEl.style.display = 'block';
+      } else {
+        imgEl.style.display = 'none';
+      }
+
+      const opts = typeof q.opsi_json === 'string' ? JSON.parse(q.opsi_json) : (q.opsi || {});
+      const keys = ['A', 'B', 'C', 'D', 'E'];
+      const selectedKey = answers[q.id];
+
+      document.getElementById('options-container').innerHTML = keys.map(k => `
+        <div class="option-item ${selectedKey === k ? 'selected' : ''}" onclick="selectOption('${q.id}', '${k}')">
+          <div class="opt-key">${k}</div>
+          <div class="opt-text">${opts[k] || ''}</div>
+        </div>
+      `).join('');
+
+      document.getElementById('btn-prev').disabled = (idx === 0);
+      document.getElementById('btn-next').textContent = (idx === questions.length - 1) ? 'Selesai Ujian ✓' : 'Simpan & Lanjut →';
+      renderGrid();
+    }
+
+    function selectOption(qId, key) {
+      answers[qId] = key;
+      delete doubts[qId];
+      saveLocalState();
+      renderQuestion(currentIndex);
+    }
+
+    function toggleDoubt() {
+      const q = questions[currentIndex];
+      if (doubts[q.id]) delete doubts[q.id];
+      else doubts[q.id] = true;
+      saveLocalState();
+      renderGrid();
+    }
+
+    function goTo(idx) {
+      if (idx >= questions.length) {
+        confirmSubmit();
+        return;
+      }
+      renderQuestion(idx);
+    }
+
+    function startTimer() {
+      timerInterval = setInterval(() => {
+        remainingSeconds--;
+        if (remainingSeconds <= 0) {
+          clearInterval(timerInterval);
+          submitExam();
+          return;
+        }
+        const h = String(Math.floor(remainingSeconds / 3600)).padStart(2, '0');
+        const m = String(Math.floor((remainingSeconds % 3600) / 60)).padStart(2, '0');
+        const s = String(remainingSeconds % 60).padStart(2, '0');
+        document.getElementById('timer-display').textContent = `${h}:${m}:${s}`;
+      }, 1000);
+    }
+
+    function confirmSubmit() {
+      const answered = Object.keys(answers).length;
+      if (confirm(`Anda telah menjawab ${answered} dari ${questions.length} soal. Yakin ingin mengakhiri ujian sekarang?`)) {
+        submitExam();
+      }
+    }
+
+    async function submitExam() {
+      clearInterval(timerInterval);
+      try {
+        const res = await fetch('/api/submit', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ paket_id: paketId, jawaban: answers })
+        });
+        const result = await res.json();
+        localStorage.removeItem(STORAGE_KEY);
+
+        document.getElementById('res-twk').textContent = result.skor_twk ?? 0;
+        document.getElementById('res-tiu').textContent = result.skor_tiu ?? 0;
+        document.getElementById('res-tkp').textContent = result.skor_tkp ?? 0;
+        document.getElementById('res-total').textContent = `Total Skor: ${result.total_skor ?? 0}`;
+
+        const badge = document.getElementById('status-pg-badge');
+        if (result.lulus_pg) {
+          badge.textContent = 'LULUS PASSING GRADE';
+          badge.style.background = '#DCFCE7';
+          badge.style.color = '#166534';
+        } else {
+          badge.textContent = 'BELUM MEMENUHI PG';
+          badge.style.background = '#FEE2E2';
+          badge.style.color = '#991B1B';
+        }
+
+        if (result.peringkat) {
+          document.getElementById('res-rank').textContent = `Peringkat Nasional Anda: #${result.peringkat} dari ${result.total_peserta} peserta`;
+        }
+        document.getElementById('result-modal').style.display = 'flex';
+      } catch (e) {
+        alert('Terjadi kesalahan saat mengirim jawaban. Jangan tutup halaman ini, coba klik Selesai Ujian sekali lagi.');
+      }
+    }
+
+    window.addEventListener('DOMContentLoaded', initExam);
+  </script>
+</body>
+</html>
