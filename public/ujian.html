@@ -1,8 +1,15 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta property="og:image" content="/og-image.jpg">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111827'/%3E%3Ctext x='13' y='45' font-family='Arial,sans-serif' font-weight='900' font-size='38' fill='%23FFFFFF'%3Ea%3C/text%3E%3Crect x='39' y='36' width='10' height='10' fill='%23EE6036'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
   <title>Ruang Ujian CAT: apippp.lab</title>
   <style>
     @font-face {
@@ -12,6 +19,7 @@
       font-style: normal;
       font-display: swap;
     }
+
     @font-face {
       font-family: 'Gotham';
       src: url('/fonts/GothamMedium.ttf') format('truetype');
@@ -19,6 +27,7 @@
       font-style: normal;
       font-display: swap;
     }
+
     @font-face {
       font-family: 'Gotham';
       src: url('/fonts/GothamBold.ttf') format('truetype');
@@ -49,14 +58,22 @@
       --radius-md: 10px;
     }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
     body {
-      font-family: 'Gotham', -apple-system, BlinkMacSystemFont, sans-serif;
-      font-weight: 400;
-      background: var(--bg-main);
-      color: var(--text-primary);
-      min-height: 100dvh;
-      -webkit-font-smoothing: antialiased;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      /* biarkan properti warna/background/margin lainnya tetap seperti semula */
+    }
+
+    h1,
+    h2,
+    h3,
+    .score-num {
+      font-family: 'Gotham', 'Plus Jakarta Sans', sans-serif;
     }
 
     .exam-header {
@@ -67,6 +84,7 @@
       top: 0;
       z-index: 30;
     }
+
     .exam-header-inner {
       max-width: 1160px;
       margin: 0 auto;
@@ -75,6 +93,7 @@
       align-items: center;
       gap: 10px;
     }
+
     .exam-brand {
       display: flex;
       align-items: center;
@@ -82,6 +101,7 @@
       min-width: 0;
       flex: 1;
     }
+
     .exam-title-h1 {
       font-weight: 500;
       font-size: 0.88rem;
@@ -89,6 +109,7 @@
       overflow: hidden;
       text-overflow: ellipsis;
     }
+
     .timer-box {
       background: #FEF2F2;
       border: 1.5px solid #F87171;
@@ -100,6 +121,7 @@
       font-variant-numeric: tabular-nums;
       flex-shrink: 0;
     }
+
     .btn-finish {
       background: var(--brand-red);
       color: #FFF;
@@ -113,8 +135,15 @@
       cursor: pointer;
       flex-shrink: 0;
     }
-    .btn-finish:hover:not(:disabled) { background: var(--brand-red-dark); }
-    .btn-finish:disabled { opacity: 0.55; cursor: not-allowed; }
+
+    .btn-finish:hover:not(:disabled) {
+      background: var(--brand-red-dark);
+    }
+
+    .btn-finish:disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
+    }
 
     .workspace {
       max-width: 1160px;
@@ -126,12 +155,15 @@
       align-items: start;
     }
 
-    .q-card, .nav-panel, .result-card {
+    .q-card,
+    .nav-panel,
+    .result-card {
       background: var(--bg-card);
       border: 1px solid var(--border-subtle);
       border-radius: var(--radius-lg);
       padding: 20px;
     }
+
     .q-top {
       display: flex;
       justify-content: space-between;
@@ -142,7 +174,12 @@
       margin-bottom: 14px;
       border-bottom: 1px solid var(--border-subtle);
     }
-    .q-number-label { font-weight: 500; font-size: 0.92rem; }
+
+    .q-number-label {
+      font-weight: 500;
+      font-size: 0.92rem;
+    }
+
     .q-cat-badge {
       font-size: 0.78rem;
       font-weight: 500;
@@ -152,6 +189,7 @@
       color: var(--brand-orange-text);
       border: 1px solid #FDBA74;
     }
+
     .q-text {
       font-size: 0.92rem;
       line-height: 1.68;
@@ -159,9 +197,23 @@
       white-space: pre-line;
       color: #18181B;
     }
-    .q-image { max-width: 100%; height: auto; max-height: 260px; border-radius: 8px; border: 1px solid var(--border-subtle); margin-bottom: 14px; display: block; }
 
-    .options-list { display: flex; flex-direction: column; gap: 10px; }
+    .q-image {
+      max-width: 100%;
+      height: auto;
+      max-height: 260px;
+      border-radius: 8px;
+      border: 1px solid var(--border-subtle);
+      margin-bottom: 14px;
+      display: block;
+    }
+
+    .options-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
     .option-btn {
       width: 100%;
       text-align: left;
@@ -177,9 +229,22 @@
       background: #FFF;
       color: var(--text-primary);
     }
-    .option-btn:hover { border-color: #52525B; background: #FAFAFA; }
-    .option-btn:focus-visible { outline: 2px solid var(--brand-red); outline-offset: 2px; }
-    .option-btn[aria-checked="true"] { border-color: var(--brand-red); background: #FEF2F2; }
+
+    .option-btn:hover {
+      border-color: #52525B;
+      background: #FAFAFA;
+    }
+
+    .option-btn:focus-visible {
+      outline: 2px solid var(--brand-red);
+      outline-offset: 2px;
+    }
+
+    .option-btn[aria-checked="true"] {
+      border-color: var(--brand-red);
+      background: #FEF2F2;
+    }
+
     .opt-key {
       min-width: 28px;
       height: 28px;
@@ -194,7 +259,13 @@
       color: var(--text-primary);
       flex-shrink: 0;
     }
-    .option-btn[aria-checked="true"] .opt-key { background: var(--brand-red); border-color: var(--brand-red); color: #FFF; }
+
+    .option-btn[aria-checked="true"] .opt-key {
+      background: var(--brand-red);
+      border-color: var(--brand-red);
+      color: #FFF;
+    }
+
     .opt-text {
       font-size: 0.89rem;
       line-height: 1.55;
@@ -210,7 +281,11 @@
       padding-top: 14px;
       border-top: 1px solid var(--border-subtle);
     }
-    .btn-nav, .btn-doubt, .btn-next, .btn-drawer {
+
+    .btn-nav,
+    .btn-doubt,
+    .btn-next,
+    .btn-drawer {
       min-height: 44px;
       padding: 10px 14px;
       border-radius: 8px;
@@ -219,22 +294,67 @@
       font-size: 0.82rem;
       cursor: pointer;
     }
-    .btn-nav { border: 1.5px solid var(--border-strong); background: #FFF; color: var(--text-primary); }
-    .btn-nav:hover:not(:disabled) { background: #F4F4F5; }
-    .btn-nav:disabled { opacity: 0.45; cursor: not-allowed; }
-    .btn-doubt { border: 1.5px solid var(--amber-solid); background: var(--amber-bg); color: #78350F; }
-    .btn-doubt[aria-pressed="true"] { background: var(--amber-solid); color: #FFF; }
-    .btn-drawer { display: none; border: 1.5px solid var(--border-strong); background: #F4F4F5; color: var(--text-primary); }
+
+    .btn-nav {
+      border: 1.5px solid var(--border-strong);
+      background: #FFF;
+      color: var(--text-primary);
+    }
+
+    .btn-nav:hover:not(:disabled) {
+      background: #F4F4F5;
+    }
+
+    .btn-nav:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .btn-doubt {
+      border: 1.5px solid var(--amber-solid);
+      background: var(--amber-bg);
+      color: #78350F;
+    }
+
+    .btn-doubt[aria-pressed="true"] {
+      background: var(--amber-solid);
+      color: #FFF;
+    }
+
+    .btn-drawer {
+      display: none;
+      border: 1.5px solid var(--border-strong);
+      background: #F4F4F5;
+      color: var(--text-primary);
+    }
+
     .btn-next {
       border: none;
       background: var(--brand-red);
       color: #FFF;
     }
-    .btn-next:hover:not(:disabled) { background: var(--brand-red-dark); }
-    .btn-next:disabled { opacity: 0.55; cursor: not-allowed; }
 
-    .nav-panel { position: sticky; top: 72px; }
-    .cat-filter { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-bottom: 12px; }
+    .btn-next:hover:not(:disabled) {
+      background: var(--brand-red-dark);
+    }
+
+    .btn-next:disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
+    }
+
+    .nav-panel {
+      position: sticky;
+      top: 72px;
+    }
+
+    .cat-filter {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+
     .cat-btn {
       min-height: 44px;
       padding: 8px 4px;
@@ -246,7 +366,11 @@
       border-radius: 6px;
       cursor: pointer;
     }
-    .cat-btn:hover { background: #E4E4E7; }
+
+    .cat-btn:hover {
+      background: #E4E4E7;
+    }
+
     .num-grid {
       display: grid;
       grid-template-columns: repeat(5, 1fr);
@@ -254,6 +378,7 @@
       max-height: 360px;
       overflow-y: auto;
     }
+
     .num-box {
       min-height: 44px;
       border-radius: 6px;
@@ -264,10 +389,39 @@
       font-weight: 500;
       font-size: 0.8rem;
       cursor: pointer;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
     }
-    .num-box.answered { background: var(--green-solid); border-color: var(--green-solid); color: #FFF; }
-    .num-box.doubt { background: var(--amber-solid); border-color: var(--amber-solid); color: #FFF; }
-    .num-box.current { outline: 2.5px solid var(--text-primary); outline-offset: -3px; font-weight: 700; }
+
+    .num-ans-badge {
+      position: absolute;
+      top: 3px;
+      right: 4px;
+      font-size: 0.65rem;
+      font-weight: 700;
+      line-height: 1;
+      opacity: 0.92;
+    }
+
+    .num-box.answered {
+      background: var(--green-solid);
+      border-color: var(--green-solid);
+      color: #FFF;
+    }
+
+    .num-box.doubt {
+      background: var(--amber-solid);
+      border-color: var(--amber-solid);
+      color: #FFF;
+    }
+
+    .num-box.current {
+      outline: 2.5px solid var(--text-primary);
+      outline-offset: -3px;
+      font-weight: 700;
+    }
 
     .drawer-backdrop {
       display: none;
@@ -276,11 +430,22 @@
       background: rgba(24, 24, 27, 0.45);
       z-index: 45;
     }
-    .drawer-backdrop.open { display: block; }
+
+    .drawer-backdrop.open {
+      display: block;
+    }
 
     @media (max-width: 860px) {
-      .workspace { grid-template-columns: 1fr; margin-top: 12px; padding: 0 12px 96px; }
-      .q-card { padding: 16px 14px; }
+      .workspace {
+        grid-template-columns: 1fr;
+        margin-top: 12px;
+        padding: 0 12px 96px;
+      }
+
+      .q-card {
+        padding: 16px 14px;
+      }
+
       .q-actions {
         position: fixed;
         bottom: 0;
@@ -290,9 +455,15 @@
         background: var(--bg-card);
         padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
         z-index: 35;
-        box-shadow: 0 -4px 16px rgba(0,0,0,0.08);
+        box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.08);
       }
-      .btn-drawer { display: inline-flex; align-items: center; justify-content: center; }
+
+      .btn-drawer {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
+
       .nav-panel {
         display: none;
         position: fixed;
@@ -302,16 +473,46 @@
         border-radius: 18px 18px 0 0;
         max-height: 78dvh;
         padding-bottom: calc(16px + env(safe-area-inset-bottom));
-        box-shadow: 0 -10px 30px rgba(0,0,0,0.18);
+        box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.18);
       }
-      .nav-panel.open { display: block; }
-      .num-grid { grid-template-columns: repeat(5, 1fr); max-height: 48dvh; }
+
+      .nav-panel.open {
+        display: block;
+      }
+
+      .num-grid {
+        grid-template-columns: repeat(5, 1fr);
+        max-height: 48dvh;
+      }
     }
 
-    #result-section { display: none; max-width: 900px; margin: 18px auto; padding: 0 12px 60px; }
-    .score-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 16px 0 6px; }
-    @media (max-width: 600px) { .score-grid { grid-template-columns: repeat(2, 1fr); } }
-    .score-box { background: #F4F4F5; border: 1px solid var(--border-subtle); padding: 11px; border-radius: 10px; text-align: center; }
+    #result-section {
+      display: none;
+      max-width: 900px;
+      margin: 18px auto;
+      padding: 0 12px 60px;
+    }
+
+    .score-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin: 16px 0 6px;
+    }
+
+    @media (max-width: 600px) {
+      .score-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .score-box {
+      background: #F4F4F5;
+      border: 1px solid var(--border-subtle);
+      padding: 11px;
+      border-radius: 10px;
+      text-align: center;
+    }
 
     .review-strip-wrap {
       background: var(--bg-card);
@@ -320,6 +521,7 @@
       padding: 13px 14px;
       margin-top: 14px;
     }
+
     .review-strip {
       display: flex;
       gap: 6px;
@@ -327,6 +529,7 @@
       padding-bottom: 6px;
       -webkit-overflow-scrolling: touch;
     }
+
     .rev-pill {
       min-width: 46px;
       min-height: 44px;
@@ -340,10 +543,30 @@
       cursor: pointer;
       flex-shrink: 0;
     }
-    .rev-pill.max { background: var(--green-bg); border-color: var(--green-solid); color: #14532D; }
-    .rev-pill.mid { background: var(--amber-bg); border-color: var(--amber-solid); color: #78350F; }
-    .rev-pill.zero { background: var(--red-bg); border-color: var(--brand-red); color: #991B1B; }
-    .rev-pill.active { outline: 2.5px solid var(--text-primary); outline-offset: -3px; font-weight: 700; }
+
+    .rev-pill.max {
+      background: var(--green-bg);
+      border-color: var(--green-solid);
+      color: #14532D;
+    }
+
+    .rev-pill.mid {
+      background: var(--amber-bg);
+      border-color: var(--amber-solid);
+      color: #78350F;
+    }
+
+    .rev-pill.zero {
+      background: var(--red-bg);
+      border-color: var(--brand-red);
+      color: #991B1B;
+    }
+
+    .rev-pill.active {
+      outline: 2.5px solid var(--text-primary);
+      outline-offset: -3px;
+      font-weight: 700;
+    }
 
     .pembahasan-box {
       background: #FFF7ED;
@@ -358,17 +581,29 @@
     }
 
     @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+
+      *,
+      *::before,
+      *::after {
+        transition: none !important;
+        animation: none !important;
+        scroll-behavior: auto !important;
+      }
     }
   </style>
 </head>
+
 <body>
 
   <header class="exam-header" id="exam-header">
     <div class="exam-header-inner">
-      <div class="exam-brand">
-        <span style="color:var(--brand-red); flex-shrink:0;" aria-hidden="true">●</span>
-        <h1 class="exam-title-h1" id="exam-title">apippp.lab CAT</h1>
+      <div class="exam-brand" style="gap: 10px;">
+        <span
+          style="font-family:'Gotham', sans-serif; font-weight:700; font-size:1.15rem; letter-spacing:-0.03em; color:#111827; line-height:1; flex-shrink:0;">
+          apippp<span style="color:#EE6036;">.lab</span>
+        </span>
+        <span style="color:#D4D4D8; font-weight:400;" aria-hidden="true">|</span>
+        <h1 class="exam-title-h1" id="exam-title" style="color:var(--text-secondary);">Tryout SKD CAT</h1>
       </div>
       <div class="timer-box" id="timer-display" aria-label="Sisa waktu ujian">01:40:00</div>
       <button type="button" class="btn-finish" id="btn-finish-top" onclick="confirmSubmit()">Selesai</button>
@@ -386,17 +621,22 @@
       <div class="options-list" id="options-container" role="radiogroup" aria-label="Pilihan jawaban"></div>
 
       <div class="q-actions">
-        <button type="button" class="btn-nav" id="btn-prev" aria-label="Soal sebelumnya" onclick="goTo(currentIndex - 1)">Sebelumnya</button>
-        <button type="button" class="btn-doubt" id="btn-doubt" aria-pressed="false" onclick="toggleDoubt()">Ragu</button>
-        <button type="button" class="btn-drawer" id="btn-drawer-open" aria-expanded="false" aria-controls="nav-panel" onclick="toggleDrawer(true)">Nomor</button>
+        <button type="button" class="btn-nav" id="btn-prev" aria-label="Soal sebelumnya"
+          onclick="goTo(currentIndex - 1)">Sebelumnya</button>
+        <button type="button" class="btn-doubt" id="btn-doubt" aria-pressed="false"
+          onclick="toggleDoubt()">Ragu</button>
+        <button type="button" class="btn-drawer" id="btn-drawer-open" aria-expanded="false" aria-controls="nav-panel"
+          onclick="toggleDrawer(true)">Nomor</button>
         <button type="button" class="btn-next" id="btn-next" onclick="goTo(currentIndex + 1)">Lanjut</button>
       </div>
     </section>
 
     <div class="drawer-backdrop" id="drawer-backdrop" onclick="toggleDrawer(false)"></div>
     <aside class="nav-panel" id="nav-panel" aria-label="Navigasi nomor soal">
-      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; font-size:0.84rem;">
-        <span style="font-weight:500;">Navigasi Nomor (<span id="progress-count" style="color:var(--green-solid);">0/110</span>)</span>
+      <div
+        style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; font-size:0.84rem;">
+        <span style="font-weight:500;">Navigasi Nomor (<span id="progress-count"
+            style="color:var(--green-solid);">0/110</span>)</span>
         <button type="button" class="btn-drawer" id="btn-drawer-close" onclick="toggleDrawer(false)">Tutup</button>
       </div>
       <div class="cat-filter">
@@ -411,25 +651,50 @@
   <section id="result-section">
     <div class="result-card" style="padding:16px 14px;">
       <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
-        <div>
-          <span id="status-pg-badge" style="font-size:0.76rem; font-weight:500; padding:4px 10px; border-radius:99px;">HASIL</span>
-          <h1 style="font-size:1.25rem; font-weight:700; margin-top:7px;">Rekap Nilai Tryout SKD</h1>
-          <p style="font-size:0.78rem; color:var(--text-secondary); margin-top:2px;">Ambang batas acuan SKD: TWK 65, TIU 80, TKP 166</p>
+        <div id="score-hero-card"
+          style="background:#fff; border:1px solid var(--border-subtle); border-radius:18px; padding:24px; box-shadow:0 4px 20px rgba(0,0,0,0.03);">
+        </div>
+
+        <div
+          style="background:#fff; border:1px solid var(--border-subtle); border-radius:18px; padding:22px 24px; margin-top:16px;">
+          <div style="margin-bottom:14px;">
+            <h3 style="font-size:1.02rem; font-weight:700;">Analisis Performa per Sub-Materi & Rekomendasi Belajar</h3>
+            <p style="font-size:0.82rem; color:var(--text-secondary);">Pemetaan otomatis berdasarkan kisi-kisi SKD pada
+              paket ini</p>
+          </div>
+          <div id="study-recommendation-box" style="margin-bottom:16px;"></div>
+          <div id="topic-analysis-grid"
+            style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:12px;"></div>
         </div>
         <button type="button" class="btn-next" onclick="window.location.href='/'">Kembali ke Beranda</button>
       </div>
 
       <div class="score-grid">
-        <div class="score-box"><div style="font-size:0.76rem; color:var(--text-secondary);">TWK (PG 65)</div><div style="font-size:1.25rem; font-weight:700; margin-top:2px;" id="res-twk">0</div></div>
-        <div class="score-box"><div style="font-size:0.76rem; color:var(--text-secondary);">TIU (PG 80)</div><div style="font-size:1.25rem; font-weight:700; margin-top:2px;" id="res-tiu">0</div></div>
-        <div class="score-box"><div style="font-size:0.76rem; color:var(--text-secondary);">TKP (PG 166)</div><div style="font-size:1.25rem; font-weight:700; margin-top:2px;" id="res-tkp">0</div></div>
-        <div class="score-box" style="background:#FEF2F2; border-color:#F87171;"><div style="font-size:0.76rem; color:var(--brand-red);">TOTAL SKOR</div><div style="font-size:1.25rem; font-weight:700; color:var(--brand-red); margin-top:2px;" id="res-total">0</div></div>
+        <div class="score-box">
+          <div style="font-size:0.76rem; color:var(--text-secondary);">TWK (PG 65)</div>
+          <div style="font-size:1.25rem; font-weight:700; margin-top:2px;" id="res-twk">0</div>
+        </div>
+        <div class="score-box">
+          <div style="font-size:0.76rem; color:var(--text-secondary);">TIU (PG 80)</div>
+          <div style="font-size:1.25rem; font-weight:700; margin-top:2px;" id="res-tiu">0</div>
+        </div>
+        <div class="score-box">
+          <div style="font-size:0.76rem; color:var(--text-secondary);">TKP (PG 166)</div>
+          <div style="font-size:1.25rem; font-weight:700; margin-top:2px;" id="res-tkp">0</div>
+        </div>
+        <div class="score-box" style="background:#FEF2F2; border-color:#F87171;">
+          <div style="font-size:0.76rem; color:var(--brand-red);">TOTAL SKOR</div>
+          <div style="font-size:1.25rem; font-weight:700; color:var(--brand-red); margin-top:2px;" id="res-total">0
+          </div>
+        </div>
       </div>
     </div>
 
     <div class="review-strip-wrap">
-      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px; margin-bottom:8px; font-size:0.8rem; color:var(--text-secondary);">
-        <span style="font-weight:500; color:var(--text-primary);">Nomor Pembahasan (✓ Maksimal, ~ Parsial, ✕ Nol):</span>
+      <div
+        style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px; margin-bottom:8px; font-size:0.8rem; color:var(--text-secondary);">
+        <span style="font-weight:500; color:var(--text-primary);">Nomor Pembahasan (✓ Maksimal, ~ Parsial, ✕
+          Nol):</span>
       </div>
       <div class="review-strip" id="review-strip"></div>
     </div>
@@ -485,6 +750,23 @@
       }
     });
 
+    function shuffleArray(arr) {
+      const copy = [...arr];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    function acakSoalPerKategori(rawSoal) {
+      const twk = shuffleArray(rawSoal.filter(q => q.kategori === 'TWK'));
+      const tiu = shuffleArray(rawSoal.filter(q => q.kategori === 'TIU'));
+      const tkp = shuffleArray(rawSoal.filter(q => q.kategori === 'TKP'));
+      const lainnya = rawSoal.filter(q => !['TWK', 'TIU', 'TKP'].includes(q.kategori));
+      return [...twk, ...tiu, ...tkp, ...lainnya];
+    }
+
     async function initExam() {
       try {
         const authRes = await fetch('/api/auth/me');
@@ -502,18 +784,16 @@
         questions = raw.soal || [];
         if (!questions.length) throw new Error('Daftar soal kosong');
 
-        if (raw.judul) {
-          document.getElementById('exam-title').textContent = raw.judul.replace(/\s*—\s*/g, ': ');
-        }
-        if (raw.durasi_menit) {
-          totalSeconds = Number(raw.durasi_menit) * 60;
-          remainingSeconds = totalSeconds;
-        }
-
         if (isReviewMode) {
           const revRes = await fetch(`/api/riwayat/${paketId}`);
           const revData = await revRes.json();
           if (!revRes.ok) throw new Error(revData.error || 'Riwayat belum ditemukan.');
+
+          // Susun ulang questions mengikuti urutan saat percobaan terakhir dikerjakan (jika ada)
+          if (Array.isArray(revData.order) && revData.order.length) {
+            const qMap = new Map(questions.map(q => [Number(q.nomor), q]));
+            questions = revData.order.map(no => qMap.get(Number(no))).filter(Boolean);
+          }
           renderResult(revData);
           return;
         }
@@ -523,17 +803,24 @@
           const parsed = JSON.parse(saved);
           answers = parsed.answers || {};
           doubts = parsed.doubts || {};
+          if (Array.isArray(parsed.order) && parsed.order.length) {
+            const qMap = new Map(questions.map(q => [Number(q.nomor), q]));
+            questions = parsed.order.map(no => qMap.get(Number(no))).filter(Boolean);
+          } else {
+            questions = acakSoalPerKategori(questions);
+          }
           if (parsed.endTime) {
             remainingSeconds = Math.max(0, Math.floor((parsed.endTime - Date.now()) / 1000));
           }
         } else {
+          questions = acakSoalPerKategori(questions);
           localStorage.setItem(STORAGE_KEY, JSON.stringify({
             answers: {},
             doubts: {},
+            order: questions.map(q => Number(q.nomor)),
             endTime: Date.now() + (totalSeconds * 1000)
           }));
         }
-
         renderGrid();
         renderQuestion(0);
         startTimer();
@@ -544,19 +831,30 @@
 
     function saveLocalState() {
       const existing = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
-      localStorage.setItem(STORAGE_KEY, JSON.stringify({ ...existing, answers, doubts }));
+      localStorage.setItem(STORAGE_KEY, JSON.stringify({...existing, answers, doubts}));
     }
 
     function renderGrid() {
       const grid = document.getElementById('num-grid');
       grid.innerHTML = questions.map((q, idx) => {
         const no = String(q.nomor || idx + 1);
+        const displayNo = idx + 1;
         let cls = 'num-box';
-        let statusTag = '';
-        if (doubts[no]) { cls += ' doubt'; statusTag = '?'; }
-        else if (answers[no]) { cls += ' answered'; statusTag = '✓'; }
+        let badgeHtml = '';
+        let statusLabel = 'belum dijawab';
+
+        if (doubts[no]) {
+          cls += ' doubt';
+          badgeHtml = `<span class="num-ans-badge">?</span>`;
+          statusLabel = 'ragu-ragu';
+        } else if (answers[no]) {
+          cls += ' answered';
+          badgeHtml = `<span class="num-ans-badge">${escapeHTML(answers[no])}</span>`;
+          statusLabel = `dijawab ${escapeHTML(answers[no])}`;
+        }
+
         if (idx === currentIndex) cls += ' current';
-        return `<button type="button" class="${cls}" aria-label="Soal nomor ${no} ${statusTag ? (doubts[no] ? 'ragu-ragu' : 'sudah dijawab') : 'belum dijawab'}" onclick="goTo(${idx}); toggleDrawer(false);">${no}${statusTag}</button>`;
+        return `<button type="button" class="${cls}" aria-label="Soal nomor ${displayNo} ${statusLabel}" onclick="goTo(${idx}); toggleDrawer(false);">${displayNo}${badgeHtml}</button>`;
       }).join('');
 
       document.getElementById('progress-count').textContent = `${Object.keys(answers).length}/${questions.length}`;
@@ -568,7 +866,7 @@
       const q = questions[idx];
       const no = String(q.nomor || idx + 1);
 
-      document.getElementById('q-number').textContent = `Soal No. ${no} / ${questions.length}`;
+      document.getElementById('q-number').textContent = `Soal No. ${idx + 1} / ${questions.length}`;
       document.getElementById('q-category').textContent = `${q.kategori || 'SKD'}${q.sub_materi ? ' • ' + q.sub_materi : ''}`;
       document.getElementById('q-text').textContent = q.pertanyaan || '';
       document.getElementById('btn-doubt').setAttribute('aria-pressed', String(Boolean(doubts[no])));
@@ -619,7 +917,7 @@
       }
       renderQuestion(idx);
       const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      window.scrollTo({ top: 0, behavior: prefersReduced ? 'auto' : 'smooth' });
+      window.scrollTo({top: 0, behavior: prefersReduced ? 'auto' : 'smooth'});
     }
 
     function startTimer() {
@@ -662,10 +960,10 @@
       try {
         const res = await fetch('/api/submit', {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
+          headers: {'Content-Type': 'application/json'},
           body: JSON.stringify({
             paket_id: paketId,
-            jawaban: answers,
+            jawaban: {...answers, _order: questions.map(q => Number(q.nomor))},
             durasi_detik: durasiTerpakai
           })
         });
@@ -692,18 +990,10 @@
       document.getElementById('exam-workspace').style.display = 'none';
       document.getElementById('result-section').style.display = 'block';
 
-      const r = data.ringkasan;
-      document.getElementById('res-twk').textContent = Number(r.skor_twk);
-      document.getElementById('res-tiu').textContent = Number(r.skor_tiu);
-      document.getElementById('res-tkp').textContent = Number(r.skor_tkp);
-      document.getElementById('res-total').textContent = Number(r.total_skor);
+      renderScoreAndAnalysis(data, questions, answers);
 
-      const badge = document.getElementById('status-pg-badge');
-      badge.textContent = r.lulus_pg ? 'LULUS PASSING GRADE' : 'BELUM MEMENUHI PG';
-      badge.style.background = r.lulus_pg ? 'var(--green-bg)' : 'var(--red-bg)';
-      badge.style.color = r.lulus_pg ? '#14532D' : '#991B1B';
-
-      reviewDetails = data.detail || [];
+      const detailMap = new Map((data.detail || []).map(d => [Number(d.nomor), d]));
+      reviewDetails = questions.map(q => detailMap.get(Number(q.nomor))).filter(Boolean);
       showReviewQuestion(0);
     }
 
@@ -713,10 +1003,10 @@
       document.getElementById('review-strip').innerHTML = reviewDetails.map((d, i) => {
         let tone = 'zero';
         let mark = '✕';
-        if (d.poin === 5) { tone = 'max'; mark = '✓'; }
-        else if (d.poin > 0) { tone = 'mid'; mark = '~'; }
+        if (d.poin === 5) {tone = 'max'; mark = '✓';}
+        else if (d.poin > 0) {tone = 'mid'; mark = '~';}
         const activeCls = i === idx ? 'active' : '';
-        return `<button type="button" class="rev-pill ${tone} ${activeCls}" onclick="showReviewQuestion(${i})">${d.nomor}${mark}</button>`;
+        return `<button type="button" class="rev-pill ${tone} ${activeCls}" onclick="showReviewQuestion(${i})">${idx + 1}${mark}</button>`;
       }).join('');
 
       const d = reviewDetails[idx];
@@ -729,8 +1019,8 @@
         let border = 'var(--border-subtle)';
         let bg = '#FFF';
         let statusTag = '';
-        if (isKunci) { border = 'var(--green-solid)'; bg = '#F0FDF4'; statusTag = ' [Kunci]'; }
-        else if (isUser) { border = 'var(--brand-red)'; bg = '#FEF2F2'; statusTag = ' [Pilihan Anda]'; }
+        if (isKunci) {border = 'var(--green-solid)'; bg = '#F0FDF4'; statusTag = ' [Kunci]';}
+        else if (isUser) {border = 'var(--brand-red)'; bg = '#FEF2F2'; statusTag = ' [Pilihan Anda]';}
 
         const poinLabel = (d.subtes === 'TKP' && d.skor_opsi) ? ` (${d.skor_opsi[item.kode] ?? 0} poin)` : '';
         return `
@@ -743,7 +1033,7 @@
 
       document.getElementById('review-detail-card').innerHTML = `
         <div class="q-top">
-          <div class="q-number-label">Pembahasan No. ${Number(d.nomor)} / ${reviewDetails.length}</div>
+          <div class="q-number-label">Pembahasan No. ${Number(idx + 1)} / ${reviewDetails.length}</div>
           <span class="q-cat-badge">${escapeHTML(d.subtes)} • +${Number(d.poin)} Poin</span>
         </div>
         <div style="font-size:0.84rem; margin-bottom:12px; color:var(--text-secondary);">
@@ -763,7 +1053,149 @@
       `;
     }
 
+    function renderScoreAndAnalysis(resultData, soalList, userAnswers = {}) {
+      const ringkasan = resultData.ringkasan || resultData;
+      const twk = Number(ringkasan.skor_twk || 0);
+      const tiu = Number(ringkasan.skor_tiu || 0);
+      const tkp = Number(ringkasan.skor_tkp || 0);
+      const total = Number(ringkasan.total_skor || (twk + tiu + tkp));
+
+      const passTwk = twk >= 65;
+      const passTiu = tiu >= 80;
+      const passTkp = tkp >= 166;
+      const passAll = passTwk && passTiu && passTkp;
+
+      let benar = 0, salah = 0, kosong = 0;
+      const topicMap = {};
+
+      soalList.forEach(q => {
+        const no = String(q.nomor);
+        const kat = q.kategori || 'UMUM';
+        const sub = q.sub_materi || kat;
+        const detail = Array.isArray(resultData.detail)
+          ? resultData.detail.find(d => Number(d.nomor) === Number(q.nomor))
+          : resultData.detail?.[no];
+
+        const ans = userAnswers[no] || detail?.jawaban_user || detail?.jawaban || '';
+
+        if (!topicMap[sub]) {
+          topicMap[sub] = {sub, kat, jumlah: 0, skor: 0, maks: 0, benar: 0};
+        }
+        topicMap[sub].jumlah += 1;
+
+        if (kat === 'TKP') {
+          const poin = Number(detail?.poin || 0);
+          topicMap[sub].skor += poin;
+          topicMap[sub].maks += 5;
+          if (!ans) kosong++;
+          else if (poin >= 4) benar++;
+          else salah++;
+        } else {
+          const isCorrect = detail ? Number(detail.poin) === 5 : (ans && ans === detail?.kunci);
+          topicMap[sub].maks += 5;
+          if (!ans) {
+            kosong++;
+          } else if (isCorrect) {
+            benar++;
+            topicMap[sub].benar += 1;
+            topicMap[sub].skor += 5;
+          } else {
+            salah++;
+          }
+        }
+      });
+
+      const subtesCards = [
+        {label: 'TWK', nama: 'Tes Wawasan Kebangsaan', skor: twk, pg: 65, maks: 150, pass: passTwk},
+        {label: 'TIU', nama: 'Tes Intelegensi Umum', skor: tiu, pg: 80, maks: 175, pass: passTiu},
+        {label: 'TKP', nama: 'Tes Karakteristik Pribadi', skor: tkp, pg: 166, maks: 225, pass: passTkp}
+      ];
+
+      document.getElementById('score-hero-card').innerHTML = `
+        <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:14px; border-bottom:1px solid var(--border-subtle); padding-bottom:18px;">
+          <div>
+            <span style="display:inline-block; font-size:0.75rem; font-weight:700; padding:5px 12px; border-radius:999px; background:${passAll ? '#DCFCE7' : '#FEE2E2'}; color:${passAll ? '#15803D' : '#B91C1C'};">
+              ${passAll ? '✓ MEMENUHI PASSING GRADE SKD' : '✕ BELUM MEMENUHI PASSING GRADE'}
+            </span>
+            <h2 style="font-size:1.35rem; font-weight:700; margin-top:8px;">Hasil Evaluasi Tryout SKD</h2>
+            <p style="font-size:0.84rem; color:var(--text-secondary); margin-top:4px;">
+              Optimal: <strong>${benar}</strong> soal &bull; Kurang Tepat: <strong>${salah}</strong> soal &bull; Kosong: <strong>${kosong}</strong> soal
+            </p>
+          </div>
+          <div style="display:flex; align-items:center; gap:12px; flex-wrap:wrap;">
+            <div style="text-align:right; background:${passAll ? '#F0FDF4' : '#FEF2F2'}; border:1.5px solid ${passAll ? '#86EFAC' : '#FECACA'}; padding:10px 18px; border-radius:14px;">
+              <div style="font-size:0.72rem; font-weight:700; color:${passAll ? '#15803D' : '#DC2626'}; text-transform:uppercase;">Total Skor SKD</div>
+              <div class="score-num" style="font-size:1.75rem; font-weight:700; line-height:1.1; color:${passAll ? '#15803D' : '#DC2626'};">${total} <span style="font-size:0.85rem; font-weight:500; color:var(--text-secondary);">/ 550</span></div>
+            </div>
+            <button type="button" onclick="window.location.href='/'" style="background:#DC2626; color:#fff; border:none; border-radius:12px; padding:12px 18px; font-size:0.84rem; font-weight:600; cursor:pointer;">Kembali ke Beranda</button>
+          </div>
+        </div>
+
+        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(230px, 1fr)); gap:14px; margin-top:18px;">
+          ${subtesCards.map(s => {
+        const pct = Math.min(100, Math.round((s.skor / s.maks) * 100));
+        const pgPct = Math.round((s.pg / s.maks) * 100);
+        return `
+              <div style="background:#FAFAFA; border:1px solid ${s.pass ? '#BBF7D0' : '#FECACA'}; border-radius:14px; padding:14px 16px;">
+                <div style="display:flex; justify-content:space-between; align-items:center;">
+                  <span style="font-size:0.84rem; font-weight:700;">${s.label}</span>
+                  <span style="font-size:0.72rem; font-weight:700; padding:2px 8px; border-radius:999px; background:${s.pass ? '#DCFCE7' : '#FEE2E2'}; color:${s.pass ? '#15803D' : '#B91C1C'};">
+                    ${s.pass ? 'Lulus PG' : `Kurang ${s.pg - s.skor} poin`}
+                  </span>
+                </div>
+                <div style="font-size:0.78rem; color:var(--text-secondary); margin-top:2px;">${s.nama}</div>
+                <div style="display:flex; align-items:baseline; justify-content:space-between; margin-top:10px;">
+                  <span class="score-num" style="font-size:1.45rem; font-weight:700; color:var(--text-primary);">${s.skor}</span>
+                  <span style="font-size:0.78rem; color:var(--text-secondary);">PG: <strong>${s.pg}</strong> / ${s.maks}</span>
+                </div>
+                <div style="position:relative; height:8px; background:#E4E4E7; border-radius:999px; margin-top:8px; overflow:hidden;">
+                  <div style="width:${pct}%; height:100%; background:${s.pass ? '#16A34A' : '#DC2626'}; border-radius:999px;"></div>
+                  <div title="Batas PG ${s.pg}" style="position:absolute; left:${pgPct}%; top:0; bottom:0; width:2px; background:#18181B;"></div>
+                </div>
+              </div>
+            `;
+      }).join('')}
+        </div>
+      `;
+
+      const topics = Object.values(topicMap).map(t => ({
+        ...t,
+        persen: t.maks > 0 ? Math.round((t.skor / t.maks) * 100) : 0
+      })).sort((a, b) => a.persen - b.persen);
+
+      const weakTopics = topics.slice(0, 3);
+      document.getElementById('study-recommendation-box').innerHTML = `
+        <div style="background:#FFF7ED; border:1px solid #FED7AA; border-radius:12px; padding:14px 16px;">
+          <div style="font-size:0.86rem; font-weight:700; color:#C2410C;">Prioritas Fokus Belajar Berikutnya:</div>
+          <p style="font-size:0.84rem; color:#431407; margin-top:4px; line-height:1.55;">
+            Berdasarkan hasil pengerjaanmu, tingkatkan penguasaan pada materi
+            <strong>${weakTopics.map(w => `${escapeHTML(w.sub)} (${w.persen}%)`).join(', ')}</strong>.
+            Pelajari kembali pembahasan nomor-nomor pada topik tersebut di bawah sebelum mengulang paket berikutnya.
+          </p>
+        </div>
+      `;
+
+      document.getElementById('topic-analysis-grid').innerHTML = topics.map(t => {
+        const barColor = t.persen >= 75 ? '#16A34A' : (t.persen >= 50 ? '#EA580C' : '#DC2626');
+        return `
+          <div style="border:1px solid var(--border-subtle); border-radius:12px; padding:12px 14px; background:#fff;">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span style="font-size:0.84rem; font-weight:600;">${escapeHTML(t.sub)}</span>
+              <span style="font-size:0.78rem; font-weight:700; color:${barColor};">${t.persen}%</span>
+            </div>
+            <div style="font-size:0.76rem; color:var(--text-secondary); margin-top:3px;">
+              ${escapeHTML(t.kat)} &bull; ${t.kat === 'TKP' ? `Skor ${t.skor}/${t.maks}` : `Benar ${t.benar}/${t.jumlah} soal`}
+            </div>
+            <div style="height:6px; background:#F4F4F5; border-radius:999px; margin-top:8px; overflow:hidden;">
+              <div style="width:${t.persen}%; height:100%; background:${barColor}; border-radius:999px;"></div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
     window.addEventListener('DOMContentLoaded', initExam);
   </script>
 </body>
+
 </html>

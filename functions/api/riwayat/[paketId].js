@@ -14,7 +14,7 @@ export async function onRequestGet({ request, params, env }) {
       `SELECT skor_twk, skor_tiu, skor_tkp, total_skor, lulus_pg, durasi_detik, jawaban_user_json
        FROM riwayat_tryout
        WHERE user_id = ? AND paket_id = ?
-       ORDER BY total_skor DESC, id DESC LIMIT 1`
+       ORDER BY id DESC LIMIT 1`
     )
       .bind(session.id, paketId)
       .first();
@@ -58,6 +58,7 @@ export async function onRequestGet({ request, params, env }) {
 
     return jsonResponse({
       ok: true,
+      order: jawaban._order || null,
       ringkasan: {
         paket_id: paketId,
         skor_twk: riwayat.skor_twk,
