@@ -8,14 +8,16 @@
   <meta property="og:site_name" content="apippp.lab" />
   <meta property="og:url" content="https://tryout.apippplab.web.id/" />
   <meta property="og:title" content="Tryout CAT SKD CPNS 2026 — apippp.lab" />
-  <meta property="og:description" content="Simulasi CAT SKD CPNS 110 soal (TWK, TIU, TKP) dengan sistem skor BKN, pembahasan lengkap, dan peringkat peserta." />
+  <meta property="og:description"
+    content="Simulasi CAT SKD CPNS 110 soal (TWK, TIU, TKP) dengan sistem skor BKN, pembahasan lengkap, dan peringkat peserta." />
   <meta property="og:image" content="https://tryout.apippplab.web.id/og-image.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Tryout CAT SKD CPNS 2026 — apippp.lab" />
-  <meta name="twitter:description" content="Simulasi CAT SKD CPNS 110 soal (TWK, TIU, TKP) dengan sistem skor BKN, pembahasan lengkap, dan peringkat peserta." />
+  <meta name="twitter:description"
+    content="Simulasi CAT SKD CPNS 110 soal (TWK, TIU, TKP) dengan sistem skor BKN, pembahasan lengkap, dan peringkat peserta." />
   <meta name="twitter:image" content="https://tryout.apippplab.web.id/og-image.jpg" />
   <title>Tryout CAT SKD CPNS 2026: apippp.lab</title>
   <script src="https://accounts.google.com/gsi/client" async defer></script>
@@ -531,8 +533,9 @@
           style="margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border-subtle); text-align: center;">
           <div style="font-size: 0.78rem; color: var(--text-secondary); margin-bottom: 10px;">atau lanjutkan instan
             dengan</div>
-          <div id="g_id_onload" data-client_id="720884261802-jj4ug3ceabhsqo649u19kjn3euld5btq.apps.googleusercontent.com" data-context="signin"
-            data-ux_mode="popup" data-callback="handleGoogleLogin" data-auto_prompt="false">
+          <div id="g_id_onload"
+            data-client_id="720884261802-jj4ug3ceabhsqo649u19kjn3euld5btq.apps.googleusercontent.com"
+            data-context="signin" data-ux_mode="popup" data-callback="handleGoogleLogin" data-auto_prompt="false">
           </div>
           <div class="g_id_signin" data-type="standard" data-shape="rectangular" data-theme="outline"
             data-text="continue_with" data-size="large" data-logo_alignment="left"
@@ -577,9 +580,6 @@
               style="font-size:0.8rem; color:var(--text-secondary); margin-right:6px;">Paket:</label>
             <select id="ranking-select" class="form-input" style="width:auto; padding:8px 12px; font-size:0.86rem;"
               onchange="loadRanking(this.value)">
-              <option value="1">Paket Tryout 01</option>
-              <option value="2">Paket Tryout 02</option>
-              <option value="3">Paket Tryout 03</option>
             </select>
           </div>
         </div>
@@ -608,11 +608,22 @@
   </main>
 
   <script>
-    const DAFTAR_PAKET = [
-      {id: 1, kode: 'public-paket-01', judul: 'Tryout SKD CPNS: Paket 01', ket: '(TWK 30, TIU 35, TKP 45) • 100 Menit'},
-      {id: 2, kode: 'public-paket-02', judul: 'Tryout SKD CPNS: Paket 02', ket: '(TWK 30, TIU 35, TKP 45) • 100 Menit'},
-      {id: 3, kode: 'public-paket-03', judul: 'Tryout SKD CPNS: Paket 03', ket: '(TWK 30, TIU 35, TKP 45) • 100 Menit'}
+    const FALLBACK_PAKET = [
+      {id: 1, kode: 'public-paket-01', judul: 'Tryout SKD CPNS: Paket 01', ket: '(TWK 30, TIU 35, TKP 45) • 100 Menit', jumlah_soal: 110},
+      {id: 2, kode: 'public-paket-02', judul: 'Tryout SKD CPNS: Paket 02', ket: '(TWK 30, TIU 35, TKP 45) • 100 Menit', jumlah_soal: 110},
+      {id: 3, kode: 'public-paket-03', judul: 'Tryout SKD CPNS: Paket 03', ket: '(TWK 30, TIU 35, TKP 45) • 100 Menit', jumlah_soal: 110}
     ];
+
+    async function fetchDaftarPaket() {
+      try {
+        const res = await fetch('/api/paket');
+        if (!res.ok) throw new Error('Gagal mengambil daftar paket');
+        const data = await res.json();
+        return Array.isArray(data.pakets) && data.pakets.length ? data.pakets : FALLBACK_PAKET;
+      } catch {
+        return FALLBACK_PAKET;
+      }
+    }
 
     let authMode = 'login';
 
@@ -739,11 +750,17 @@
       }
     }
 
-    function renderDashboard(user, riwayat, history = []) {
+    async function renderDashboard(user, riwayat, history = []) {
       document.getElementById('auth-section').style.display = 'none';
       document.getElementById('dashboard-section').style.display = 'block';
       document.getElementById('welcome-user').textContent = `Halo, ${user.nama}!`;
       document.getElementById('user-instansi').textContent = `Target Instansi: ${user.instansi_tujuan || 'Umum / Belum diatur'}`;
+      const daftarPaket = await fetchDaftarPaket();
+      const rankSelect = document.getElementById('ranking-select');
+      rankSelect.innerHTML = daftarPaket.map(p => {
+        const pad = String(p.id).padStart(2, '0');
+        return `<option value="${p.id}">Paket Tryout ${pad}</option>`;
+      }).join('');
 
       function renderProgressChart(history) {
         const box = document.getElementById('progress-section');
@@ -798,7 +815,7 @@
       const riwayatMap = {};
       riwayat.forEach(r => {riwayatMap[r.paket_id] = r;});
 
-      document.getElementById('paket-list').innerHTML = DAFTAR_PAKET.map(p => {
+      document.getElementById('paket-list').innerHTML = daftarPaket.map(p => {
         const stat = riwayatMap[p.id];
         return `
           <div class="paket-card">
@@ -826,7 +843,7 @@
 
       renderProgressChart(history);
 
-      loadRanking(1);
+      loadRanking(daftarPaket[0]?.id || 1);
     }
 
 

@@ -5,7 +5,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta property="og:image" content="/og-image.jpg">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111827'/%3E%3Ctext x='13' y='45' font-family='Arial,sans-serif' font-weight='900' font-size='38' fill='%23FFFFFF'%3Ea%3C/text%3E%3Crect x='39' y='36' width='10' height='10' fill='%23EE6036'/%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111827'/%3E%3Ctext x='13' y='45' font-family='Arial,sans-serif' font-weight='900' font-size='38' fill='%23FFFFFF'%3Ea%3C/text%3E%3Crect x='39' y='36' width='10' height='10' fill='%23EE6036'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
@@ -761,7 +762,7 @@
 
     function acakSoalPerKategori(rawSoal) {
       const twk = shuffleArray(rawSoal.filter(q => q.kategori === 'TWK'));
-      const tiu = shuffleArray(rawSoal.filter(q => q.kategori === 'TIU'));
+      const tiu = rawSoal.filter(q => q.kategori === 'TIU').sort((a, b) => Number(a.nomor) - Number(b.nomor));
       const tkp = shuffleArray(rawSoal.filter(q => q.kategori === 'TKP'));
       const lainnya = rawSoal.filter(q => !['TWK', 'TIU', 'TKP'].includes(q.kategori));
       return [...twk, ...tiu, ...tkp, ...lainnya];
@@ -811,6 +812,9 @@
           }
           if (parsed.endTime) {
             remainingSeconds = Math.max(0, Math.floor((parsed.endTime - Date.now()) / 1000));
+          } else {
+            const newEndTime = Date.now() + (totalSeconds * 1000);
+            localStorage.setItem(STORAGE_KEY, JSON.stringify({ ...parsed, endTime: newEndTime }));
           }
         } else {
           questions = acakSoalPerKategori(questions);
@@ -868,25 +872,42 @@
 
       document.getElementById('q-number').textContent = `Soal No. ${idx + 1} / ${questions.length}`;
       document.getElementById('q-category').textContent = `${q.kategori || 'SKD'}${q.sub_materi ? ' • ' + q.sub_materi : ''}`;
-      document.getElementById('q-text').textContent = q.pertanyaan || '';
+      document.getElementById('q-text').innerHTML = q.pertanyaan || '';
       document.getElementById('btn-doubt').setAttribute('aria-pressed', String(Boolean(doubts[no])));
 
       const imgEl = document.getElementById('q-image');
-      if (q.gambar_url) {
+      let svgEl = document.getElementById('q-svg-container');
+      if (!svgEl && imgEl) {
+        svgEl = document.createElement('div');
+        svgEl.id = 'q-svg-container';
+        svgEl.style.margin = '12px 0 16px';
+        imgEl.parentNode.insertBefore(svgEl, imgEl.nextSibling);
+      }
+
+      if (q.gambar_svg && svgEl) {
+        svgEl.innerHTML = q.gambar_svg;
+        svgEl.style.display = 'block';
+        if (imgEl) imgEl.style.display = 'none';
+      } else if (q.gambar_url && imgEl) {
         imgEl.src = q.gambar_url;
         imgEl.alt = q.alt_gambar || `Gambar pendukung soal nomor ${no}`;
         imgEl.style.display = 'block';
+        if (svgEl) {svgEl.innerHTML = ''; svgEl.style.display = 'none';}
       } else {
-        imgEl.style.display = 'none';
+        if (imgEl) imgEl.style.display = 'none';
+        if (svgEl) {svgEl.innerHTML = ''; svgEl.style.display = 'none';}
       }
 
       const selectedKey = answers[no];
       const opsiList = Array.isArray(q.opsi) ? q.opsi : [];
-
       document.getElementById('options-container').innerHTML = opsiList.map(item => `
-        <button type="button" role="radio" class="option-btn" aria-checked="${selectedKey === item.kode}" onclick="selectOption('${escapeHTML(no)}', '${escapeHTML(item.kode)}')">
+        <button type="button" role="radio" class="option-btn" aria-checked="${selectedKey === item.kode}"
+          onclick="selectOption('${escapeHTML(no)}', '${escapeHTML(item.kode)}')">
           <span class="opt-key">${escapeHTML(item.kode)}</span>
-          <span class="opt-text">${escapeHTML(item.teks)}</span>
+          <span class="opt-text">
+            ${item.gambar_svg ? `<div style="margin-bottom:4px;">${item.gambar_svg}</div>` : ''}
+            ${item.gambar_svg ? '' : item.teks}
+          </span>
         </button>
       `).join('');
 
@@ -922,20 +943,33 @@
 
     function startTimer() {
       if (timerInterval) clearInterval(timerInterval);
-      timerInterval = setInterval(() => {
-        remainingSeconds--;
+      const timerEl = document.getElementById('timer')
+        || document.getElementById('timer-display')
+        || document.querySelector('[id*="timer"], .timer-badge');
+
+      const tick = () => {
+        const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+        if (saved.endTime) {
+          remainingSeconds = Math.max(0, Math.floor((saved.endTime - Date.now()) / 1000));
+        } else {
+          remainingSeconds = Math.max(0, remainingSeconds - 1);
+        }
+
+        const hrs = String(Math.floor(remainingSeconds / 3600)).padStart(2, '0');
+        const mins = String(Math.floor((remainingSeconds % 3600) / 60)).padStart(2, '0');
+        const secs = String(remainingSeconds % 60).padStart(2, '0');
+        if (timerEl) timerEl.textContent = `${hrs}:${mins}:${secs}`;
+
         if (remainingSeconds <= 0) {
-          remainingSeconds = 0;
           clearInterval(timerInterval);
           timerInterval = null;
+          alert('Waktu ujian telah habis! Jawaban Anda akan dikirim otomatis.');
           submitExam();
-          return;
         }
-        const h = String(Math.floor(remainingSeconds / 3600)).padStart(2, '0');
-        const m = String(Math.floor((remainingSeconds % 3600) / 60)).padStart(2, '0');
-        const s = String(remainingSeconds % 60).padStart(2, '0');
-        document.getElementById('timer-display').textContent = `${h}:${m}:${s}`;
-      }, 1000);
+      };
+
+      tick();
+      timerInterval = setInterval(tick, 1000);
     }
 
     function confirmSubmit() {
@@ -1006,7 +1040,7 @@
         if (d.poin === 5) {tone = 'max'; mark = '✓';}
         else if (d.poin > 0) {tone = 'mid'; mark = '~';}
         const activeCls = i === idx ? 'active' : '';
-        return `<button type="button" class="rev-pill ${tone} ${activeCls}" onclick="showReviewQuestion(${i})">${idx + 1}${mark}</button>`;
+        return `<button type="button" class="rev-pill ${tone} ${activeCls}" onclick="showReviewQuestion(${i})">${i + 1}${mark}</button>`;
       }).join('');
 
       const d = reviewDetails[idx];
@@ -1024,11 +1058,14 @@
 
         const poinLabel = (d.subtes === 'TKP' && d.skor_opsi) ? ` (${d.skor_opsi[item.kode] ?? 0} poin)` : '';
         return `
-          <div class="option-btn" style="border-color:${border}; background:${bg}; cursor:default;">
-            <span class="opt-key" style="${isKunci ? 'background:var(--green-solid);border-color:var(--green-solid);color:#FFF;' : (isUser ? 'background:var(--brand-red);border-color:var(--brand-red);color:#FFF;' : '')}">${escapeHTML(item.kode)}</span>
-            <span class="opt-text">${escapeHTML(item.teks)}<span style="color:var(--text-secondary); font-size:0.8rem;">${escapeHTML(poinLabel + statusTag)}</span></span>
-          </div>
-        `;
+       <div class="option-btn" style="border-color:${border}; background:${bg}; cursor:default;">
+         <span class="opt-key" style="${isKunci ? 'background:var(--green-solid);border-color:var(--green-solid);color:#FFF;' : (isUser ? 'background:var(--brand-red);border-color:var(--brand-red);color:#FFF;' : '')}">${escapeHTML(item.kode)}</span>
+         <span class="opt-text">
+           ${item.gambar_svg ? `<div>${item.gambar_svg}</div>` : item.teks}
+           <span style="color:var(--text-secondary); font-size:0.8rem;">${escapeHTML(poinLabel + statusTag)}</span>
+         </span>
+       </div>
+     `;
       }).join('');
 
       document.getElementById('review-detail-card').innerHTML = `
@@ -1041,6 +1078,7 @@
           Kunci Terbaik: <strong style="color:var(--green-solid)">${escapeHTML(d.kunci)}</strong>
         </div>
         <div class="q-text">${escapeHTML(q.pertanyaan || '')}</div>
+        ${q.gambar_svg ? `<div style="margin:12px 0 16px;">${q.gambar_svg}</div>` : ''}
         <div class="options-list">${opsiHtml}</div>
         <div class="pembahasan-box">
           <div style="font-weight:500; margin-bottom:5px; color:var(--brand-orange-text);">Pembahasan:</div>
